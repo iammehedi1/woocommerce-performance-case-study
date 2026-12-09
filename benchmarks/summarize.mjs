@@ -1,6 +1,6 @@
 // Turn raw Lighthouse + interaction runs (.tmp/) into committed evidence (benchmarks/results/).
 // Fails if the two variants were not measured under the same conditions or run counts differ.
-import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { conditionKey, median, pctChange } from './stats.mjs';
 
 const OUT = 'benchmarks/results';
@@ -90,6 +90,7 @@ const summary = {
   },
   interaction,
 };
+if (existsSync('.tmp/shots')) cpSync('.tmp/shots', `${OUT}/shots`, { recursive: true });
 writeFileSync(`${OUT}/summary.json`, JSON.stringify(summary, null, 2) + '\n');
 writeFileSync(`${OUT}/lighthouse-runs.json`, JSON.stringify(runs, null, 2) + '\n');
 console.log(JSON.stringify({ medians, deltaPct, interaction: interaction?.medians }, null, 2));
