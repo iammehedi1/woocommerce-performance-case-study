@@ -1,0 +1,97 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      lh_runs:
+        description: Lighthouse runs per variant
+        default: "7"
+      ix_runs:
+        description: Interaction runs per variant
+        default: "5"
+
+permissions:
+  contents: read
+
+jobs:
+  static:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: PHP syntax
+        run: for f in mu-plugins/*.php fixtures/seed.php; do php -l "$f"; done
+      - name: Unit tests (stats + equal-conditions key)
+        run: npm run test:unit
+      - name: Site builds from committed results
+        run: npm run build:site
+      - name: Compose file is valid
+        run: docker compose config -q
+
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      LH_RUNS: ${{ inputs.lh_runs || '7' }}
+      IX_RUNS: ${{ inputs.ix_runs || '5' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pillow
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+
+      - name: Start WooCommerce lab and seed synthetic catalog
+        run: bash scripts/lab-up.sh
+
+      - name: Playwright variant tests (before)
+        run: bash scripts/set-variant.sh before && WCPCS_VARIANT=before npx playwright test --output=test-results/before
+      - name: Playwright variant tests (after)
+        run: bash scripts/set-variant.sh after && WCPCS_VARIANT=after npx playwright test --output=test-results/after
+
+      - name: Markup check (after mode)
+        run: |
+          bash scripts/set-variant.sh after
+          url=$(node -p 'require("./.tmp/seeded.json").product_url')
+          curl -fsS "$url" > .tmp/after.html
+          grep -o '<img[^>]*wp-post-image[^>]*>' .tmp/after.html | head -1
+          grep -q 'id="wcpcs-mobile-variant"' .tmp/after.html
+          grep -o '<img[^>]*wp-post-image[^>]*>' .tmp/after.html | head -1 | grep -q 'fetchpriority="high"'
+          bash scripts/set-variant.sh before
+          curl -fsS "$url" > .tmp/before.html
+          grep -o '<img[^>]*wp-post-image[^>]*>' .tmp/before.html | head -1
+          ! grep -q 'wcpcs-mobile-variant' .tmp/before.html
+
+      - name: Lighthouse CI benchmark (interleaved, mobile, simulated throttling)
+        run: bash benchmarks/run-lighthouse.sh "$LH_RUNS"
+      - name: Interaction benchmark (layout movement during variant selection)
+        run: node benchmarks/interaction.mjs "$IX_RUNS"
+      - name: Summarize and check equal conditions
+        run: node benchmarks/summarize.mjs
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: benchmark-evidence
+          path: |
+            benchmarks/results/
+            .tmp/shots/
+            .tmp/lhr/
+            .tmp/versions.txt
+            .tmp/seeded.json
+            .tmp/*.html
+            playwright-report/
+            test-results/
+          retention-days: 30
+
+      - name: Tear down
+        if: always()
+        run: docker compose --profile tools down -v

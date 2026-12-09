@@ -1,0 +1,52 @@
+# Disposable WooCommerce lab. Runs in GitHub Actions (no local Docker needed).
+# Bound to loopback only; port range 11000-11099 belongs to this project.
+name: woocommerce-performance-case-study
+
+services:
+  db:
+    image: mariadb:lts
+    environment:
+      MARIADB_DATABASE: wp
+      MARIADB_USER: wp
+      MARIADB_PASSWORD: lab-only-not-secret
+      MARIADB_RANDOM_ROOT_PASSWORD: "1"
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 3s
+      retries: 40
+
+  wordpress:
+    image: wordpress:php8.3-apache
+    depends_on:
+      db: { condition: service_healthy }
+    ports:
+      - "127.0.0.1:11000:80"
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_USER: wp
+      WORDPRESS_DB_PASSWORD: lab-only-not-secret
+      WORDPRESS_DB_NAME: wp
+    volumes:
+      - wp:/var/www/html
+      - ./mu-plugins:/var/www/html/wp-content/mu-plugins:ro
+
+  wpcli:
+    image: wordpress:cli-php8.3
+    profiles: ["tools"]
+    user: "33:33" # match www-data in the apache image so uploads stay writable
+    depends_on:
+      db: { condition: service_healthy }
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_USER: wp
+      WORDPRESS_DB_PASSWORD: lab-only-not-secret
+      WORDPRESS_DB_NAME: wp
+      HOME: /tmp
+    volumes:
+      - wp:/var/www/html
+      - ./mu-plugins:/var/www/html/wp-content/mu-plugins:ro
+      - ./fixtures:/fixtures:ro
+      - ./.tmp:/out
+
+volumes:
+  wp:

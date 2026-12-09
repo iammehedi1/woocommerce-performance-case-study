@@ -1,0 +1,20 @@
+{
+  "_note": "Synthetic fixture catalog. Fictional products, generated images, no real store data.",
+  "variable_product": {
+    "name": "Ridgeline Merino Tee",
+    "slug": "ridgeline-merino-tee",
+    "sku": "SYN-RMT",
+    "sizes": { "S": "32.00", "M": "34.00", "L": "36.00", "XL": "38.00" },
+    "colors": {
+      "Slate": { "base": [205, 210, 216], "accent": [62, 72, 84] },
+      "Teal":  { "base": [208, 228, 224], "accent": [28, 110, 104] },
+      "Rust":  { "base": [236, 220, 208], "accent": [150, 70, 40] }
+    }
+  },
+  "simple_products": [
+    { "name": "Summit Wool Beanie", "slug": "summit-wool-beanie", "price": "22.00", "base": [230, 226, 218], "accent": [120, 90, 60] },
+    { "name": "Basecamp Canvas Tote", "slug": "basecamp-canvas-tote", "price": "28.00", "base": [222, 228, 220], "accent": [80, 110, 70] },
+    { "name": "Trail Socks 2-Pack", "slug": "trail-socks-2-pack", "price": "18.00", "base": [226, 222, 232], "accent": [90, 70, 130] },
+    { "name": "Fieldnote Cap", "slug": "fieldnote-cap", "price": "26.00", "base": [232, 224, 214], "accent": [60, 60, 60] }
+  ]
+}

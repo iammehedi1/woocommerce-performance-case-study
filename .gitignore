@@ -1,0 +1,10 @@
+node_modules/
+.venv/
+.tmp/
+.lighthouseci/
+fixtures/images/
+test-results/
+playwright-report/
+dist/
+.DS_Store
+.env
