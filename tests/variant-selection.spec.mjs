@@ -35,7 +35,8 @@ test('keyboard: Tab to attributes, type to choose, Enter adds the right variatio
   await expectSelected(page, v);
   await tabTo(page, () => document.activeElement?.classList.contains('single_add_to_cart_button'));
   await page.keyboard.press('Enter');
-  await expect(page.locator('.woocommerce-message')).toContainText('Ridgeline Merino Tee');
+  // WooCommerce renders the success notice as a block banner (role=alert), not .woocommerce-message
+  await expect(page.getByRole('alert').filter({ hasText: 'has been added to your cart' })).toContainText('Ridgeline Merino Tee');
 });
 
 test('touch: tap attributes, pick options, tap add to cart', async ({ page }, info) => {
@@ -56,7 +57,8 @@ test('touch: tap attributes, pick options, tap add to cart', async ({ page }, in
     }
   }
   await page.locator('.single_add_to_cart_button').tap();
-  await expect(page.locator('.woocommerce-message')).toContainText('Ridgeline Merino Tee');
+  // WooCommerce renders the success notice as a block banner (role=alert), not .woocommerce-message
+  await expect(page.getByRole('alert').filter({ hasText: 'has been added to your cart' })).toContainText('Ridgeline Merino Tee');
 });
 
 test('touch: Clear hides the stale price and disables add to cart', async ({ page }, info) => {
