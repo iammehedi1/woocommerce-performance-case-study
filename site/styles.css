@@ -33,9 +33,8 @@ code { font-size: 0.9em; background: var(--paper-2); padding: 0.05em 0.3em; bord
 .skip { position: absolute; left: 1rem; top: -4rem; padding: 0.75rem 1rem; background: var(--ink); color: var(--paper); z-index: 10; border-radius: 4px; }
 .skip:focus { top: 1rem; }
 
-.wrap { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
-.wrap.wide { max-width: 68rem; }
-.measure { max-width: 40rem; }
+.wrap { max-width: 68rem; margin-inline: auto; padding-inline: 1.25rem; }
+.wrap > :not(.compare, .table-wrap, details, .switch) { max-width: 44rem; }
 
 h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.15; text-wrap: balance; letter-spacing: -0.01em; }
 h1 { font-size: clamp(2.1rem, 5vw, 3.4rem); margin: 0.4rem 0 1rem; letter-spacing: -0.02em; }

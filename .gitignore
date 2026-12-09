@@ -8,3 +8,4 @@ playwright-report/
 dist/
 .DS_Store
 .env
+.impeccable/
