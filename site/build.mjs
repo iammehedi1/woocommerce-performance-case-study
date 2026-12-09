@@ -46,6 +46,7 @@ const excerpt = (start, end) => {
   const lines = plugin.split('\n');
   const s = lines.findIndex((l) => l.includes(start));
   const e = lines.findIndex((l, i) => i > s && l.includes(end));
+  if (s < 0 || e < 0) throw new Error(`excerpt markers not found: ${start} .. ${end}`);
   return { from: s + 1, to: e + 1, code: lines.slice(s, e + 1).join('\n').replace(/^\t{2}/gm, '') };
 };
 const codeBlock = (title, x) => `
@@ -176,7 +177,7 @@ const html = `<!doctype html>
     </ul>
     <p>The mu-plugin is off unless <code>wcpcs_optimize</code> is <code>1</code>. When on, it fixes the image box at the product's tallest image ratio, keeps a slot for the price block and the thumbnail row, gives images a <code>sizes</code> value that matches the real layout, fetches the main image first, and skips zoom on touch or narrow screens.</p>
     ${codeBlock('Image box at the tallest ratio', excerpt('function wcpcs_tallest_ratio', 'return round'))}
-    ${codeBlock('Reserved space', excerpt("$css    = '.woocommerce-product-gallery", "min-height:44px}'"))}
+    ${codeBlock('Reserved space', excerpt("$g      = 'body.single-product", "</style>"))}
     ${codeBlock('No full-size zoom download on phones', excerpt("'wc-single-product',", "'before'"))}
   </section>
 

@@ -92,8 +92,12 @@ add_action(
 				}
 				$ratio  = wcpcs_tallest_ratio( $product );
 				$images = count( array_filter( array_merge( array( $product->get_image_id() ), $product->get_gallery_image_ids() ) ) );
-				$css    = '.woocommerce-product-gallery .woocommerce-product-gallery__image>a{display:block;aspect-ratio:1/' . $ratio . '}'
-					. '.woocommerce-product-gallery .woocommerce-product-gallery__image>a>img{width:100%;height:100%;object-fit:contain}'
+				$g      = 'body.single-product div.product .woocommerce-product-gallery';
+				$css    = $g . ' .woocommerce-product-gallery__image>a{display:block;aspect-ratio:1/' . $ratio . '}'
+					. $g . ' .woocommerce-product-gallery__image>a>img{width:100%;height:100%;object-fit:contain}'
+					// Woo hides the gallery (inline opacity:0) until jQuery + FlexSlider run, which delays the LCP image.
+					// With the slots below the pre-JS layout already matches the slider, so show it at once.
+					. $g . '{opacity:1!important}'
 					// Price/stock block: keep its slot so Add to cart does not jump when a variation is chosen.
 					. '.single_variation_wrap .woocommerce-variation.single_variation{display:block!important;min-height:3.2em}'
 					. '.single_variation_wrap .woocommerce-variation.single_variation[style*="display: none"]>*{visibility:hidden}'
@@ -102,8 +106,9 @@ add_action(
 				if ( $images > 1 ) {
 					// shortcut: matches Storefront's 4-column thumbnail row (14.2857% + 1.618em per row); other themes need their own numbers.
 					$rows = (int) ceil( $images / 4 );
-					$css .= '.woocommerce-product-gallery:not(:has(.flex-viewport)) .woocommerce-product-gallery__image:nth-child(n+2){display:none}'
-						. '.woocommerce-product-gallery:not(:has(.flex-viewport)) .woocommerce-product-gallery__wrapper{margin-bottom:calc(1.618em + ' . $rows . ' * (14.2857142857% + 1.618em))}';
+					$pre  = $g . ':not(:has(.flex-viewport))'; // before FlexSlider has built the slider
+					$css .= $pre . ' .woocommerce-product-gallery__image:nth-child(n+2){display:none}'
+						. $pre . ' .woocommerce-product-gallery__wrapper{margin-bottom:calc(1.618em + ' . $rows . ' * (14.2857142857% + 1.618em))}';
 				}
 				echo '<style id="wcpcs-mobile-variant">' . $css . "</style>\n"; // phpcs:ignore WordPress.Security.EscapeOutput -- built from numbers only.
 			}
