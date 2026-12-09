@@ -1,0 +1,102 @@
+{
+  "label": "Lab measurements on a synthetic WooCommerce fixture. Not field data.",
+  "generatedAt": "2026-12-09T16:04:14.263Z",
+  "environment": {
+    "runner": "GitHub Actions ubuntu26 (Linux)",
+    "ciRun": "https://github.com/iammehedi1/woocommerce-performance-case-study/actions/runs/48342804802",
+    "commit": "3484ff3c67a6e086eeeb78e687cc05bba72decf8",
+    "lighthouseVersion": "13.6.0",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "benchmarkIndexMedian": 3490.25,
+    "stack": [
+      "WordPress version: 7.2",
+      "Database revision: 64486",
+      "TinyMCE version:   4.9110 (49110-20250317)",
+      "Package language:  en_US",
+      "name\tversion\tstatus",
+      "akismet\t5.7.2\tinactive",
+      "hello\t1.7.2\tinactive",
+      "woocommerce\t11.3.1\tactive",
+      "wcpcs-mobile-variant\t\tmust-use",
+      "name\tversion",
+      "ipsum\t1.0"
+    ]
+  },
+  "lighthouse": {
+    "tool": "Lighthouse CI (lhci collect), interleaved before/after rounds",
+    "runsPerVariant": 7,
+    "formFactor": "mobile",
+    "viewport": {
+      "mobile": true,
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75,
+      "disabled": false
+    },
+    "throttlingMethod": "simulate",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.56,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "medians": {
+      "before": {
+        "score": 60,
+        "fcpMs": 2462.8732,
+        "lcpMs": 9233.1952,
+        "cls": 0.2319,
+        "tbtMs": 6,
+        "siMs": 2604.9094,
+        "totalKiB": 1945.5557,
+        "imageKiB": 943.9111,
+        "requests": 62
+      },
+      "after": {
+        "score": 65,
+        "fcpMs": 2467.5493,
+        "lcpMs": 8035.2533,
+        "cls": 0.1621,
+        "tbtMs": 10,
+        "siMs": 2467.5493,
+        "totalKiB": 1278.1436,
+        "imageKiB": 276.123,
+        "requests": 61
+      }
+    },
+    "deltaPct": {
+      "score": 8.3,
+      "fcpMs": 0.2,
+      "lcpMs": -13,
+      "cls": -30.1,
+      "tbtMs": 66.7,
+      "siMs": -5.3,
+      "totalKiB": -34.3,
+      "imageKiB": -70.7,
+      "requests": -1.6
+    }
+  },
+  "interaction": {
+    "method": "Playwright, Chromium, 412x823 @1.75x, isMobile+hasTouch, CPU 4x via CDP, no network throttle; tap select then choose option; 2s settle",
+    "selection": {
+      "size": "m",
+      "color": "teal",
+      "variation_id": 22
+    },
+    "runsPerVariant": 5,
+    "medians": {
+      "before": {
+        "shiftTotal": 0.0242,
+        "addToCartMovedPx": 143.8,
+        "imageBoxHeightChangePx": 91
+      },
+      "after": {
+        "shiftTotal": 0.0166,
+        "addToCartMovedPx": 0,
+        "imageBoxHeightChangePx": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,823 @@
+{
+  "before": [
+    {
+      "file": "run-1.json",
+      "score": 68,
+      "fcpMs": 2452.2889,
+      "lcpMs": 9233.0635,
+      "cls": 0,
+      "tbtMs": 229,
+      "siMs": 2722.030424590641,
+      "totalKiB": 1945.5546875,
+      "imageKiB": 943.9111328125,
+      "requests": 62,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyN…",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": []
+    },
+    {
+      "file": "run-2.json",
+      "score": 60,
+      "fcpMs": 2467.87865,
+      "lcpMs": 9233.484749999998,
+      "cls": 0.23187721926647709,
+      "tbtMs": 6,
+      "siMs": 2525.5543132048624,
+      "totalKiB": 1945.5556640625,
+      "imageKiB": 943.9111328125,
+      "requests": 62,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyN…",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1213,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column"
+        },
+        {
+          "score": 0.1106,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column"
+        }
+      ]
+    },
+    {
+      "file": "run-3.json",
+      "score": 60,
+      "fcpMs": 2452.5447999999997,
+      "lcpMs": 9232.532000000003,
+      "cls": 0.23187721926647709,
+      "tbtMs": 0,
+      "siMs": 2476.2021869705904,
+      "totalKiB": 1945.5556640625,
+      "imageKiB": 943.9111328125,
+      "requests": 62,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyN…",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1213,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column"
+        },
+        {
+          "score": 0.1106,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column"
+        }
+      ]
+    },
+    {
+      "file": "run-4.json",
+      "score": 60,
+      "fcpMs": 2462.8732000000005,
+      "lcpMs": 9231.338,
+      "cls": 0.23187721926647709,
+      "tbtMs": 4,
+      "siMs": 2586.902211818149,
+      "totalKiB": 1945.5556640625,
+      "imageKiB": 943.9111328125,
+      "requests": 62,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyN…",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1213,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column"
+        },
+        {
+          "score": 0.1106,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column"
+        }
+      ]
+    },
+    {
+      "file": "run-5.json",
+      "score": 60,
+      "fcpMs": 2468.9815499999995,
+      "lcpMs": 9233.558249999998,
+      "cls": 0.23187721926647709,
+      "tbtMs": 7,
+      "siMs": 2604.909407982099,
+      "totalKiB": 1945.5556640625,
+      "imageKiB": 943.9111328125,
+      "requests": 62,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyN…",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1213,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column"
+        },
+        {
+          "score": 0.1106,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column"
+        }
+      ]
+    },
+    {
+      "file": "run-6.json",
+      "score": 60,
+      "fcpMs": 2465.4656,
+      "lcpMs": 9233.904000000002,
+      "cls": 0.23187721926647709,
+      "tbtMs": 13,
+      "siMs": 2648.6222974381308,
+      "totalKiB": 1945.5556640625,
+      "imageKiB": 943.9111328125,
+      "requests": 62,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyN…",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1213,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column"
+        },
+        {
+          "score": 0.1106,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column"
+        }
+      ]
+    },
+    {
+      "file": "run-7.json",
+      "score": 60,
+      "fcpMs": 2460.47335,
+      "lcpMs": 9233.195249999997,
+      "cls": 0.23187721926647709,
+      "tbtMs": 0,
+      "siMs": 2617.1696876796177,
+      "totalKiB": 1945.5556640625,
+      "imageKiB": 943.9111328125,
+      "requests": 62,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyN…",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1213,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column"
+        },
+        {
+          "score": 0.1106,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column"
+        }
+      ]
+    }
+  ],
+  "after": [
+    {
+      "file": "run-1.json",
+      "score": 65,
+      "fcpMs": 2467.5493,
+      "lcpMs": 8108.2495,
+      "cls": 0.16209935235758355,
+      "tbtMs": 21.000000000000455,
+      "siMs": 2467.5493,
+      "totalKiB": 1278.14453125,
+      "imageKiB": 276.123046875,
+      "requests": 61,
+      "images": [
+        {
+          "file": "tee-main-600x600.jpg",
+          "kib": 26
+        },
+        {
+          "file": "tee-detail-600x600.jpg",
+          "kib": 27.2
+        },
+        {
+          "file": "tee-back-600x600.jpg",
+          "kib": 25.3
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyN…",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1213,
+          "node": "div.wp-block-column > div.wp-block-woocommerce-product-image-gallery > div.woocommerce-product-gallery > ol.flex-control-nav"
+        },
+        {
+          "score": 0.0408,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column"
+        }
+      ]
+    },
+    {
+      "file": "run-2.json",
+      "score": 66,
+      "fcpMs": 2299.222,
+      "lcpMs": 8034.027500000001,
+      "cls": 0.16209935235758355,
+      "tbtMs": 0,
+      "siMs": 2299.222,
+      "totalKiB": 1278.1435546875,
+      "imageKiB": 276.123046875,
+      "requests": 61,
+      "images": [
+        {
+          "file": "tee-main-600x600.jpg",
+          "kib": 26
+        },
+        {
+          "file": "tee-detail-600x600.jpg",
+          "kib": 27.2
+        },
+        {
+          "file": "tee-back-600x600.jpg",
+          "kib": 25.3
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyN…",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1213,
+          "node": "div.wp-block-column > div.wp-block-woocommerce-product-image-gallery > div.woocommerce-product-gallery > ol.flex-control-nav"
+        },
+        {
+          "score": 0.0408,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column"
+        }
+      ]
+    },
+    {
+      "file": "run-3.json",
+      "score": 65,
+      "fcpMs": 2473.8036,
+      "lcpMs": 8110.573999999999,
+      "cls": 0.16209935235758355,
+      "tbtMs": 9,
+      "siMs": 2473.8036,
+      "totalKiB": 1278.1435546875,
+      "imageKiB": 276.123046875,
+      "requests": 61,
+      "images": [
+        {
+          "file": "tee-main-600x600.jpg",
+          "kib": 26
+        },
+        {
+          "file": "tee-detail-600x600.jpg",
+          "kib": 27.2
+        },
+        {
+          "file": "tee-back-600x600.jpg",
+          "kib": 25.3
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyN…",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1213,
+          "node": "div.wp-block-column > div.wp-block-woocommerce-product-image-gallery > div.woocommerce-product-gallery > ol.flex-control-nav"
+        },
+        {
+          "score": 0.0408,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column"
+        }
+      ]
+    },
+    {
+      "file": "run-4.json",
+      "score": 65,
+      "fcpMs": 2467.3545500000005,
+      "lcpMs": 8035.253250000002,
+      "cls": 0.16209935235758355,
+      "tbtMs": 3,
+      "siMs": 2467.3545500000005,
+      "totalKiB": 1278.1435546875,
+      "imageKiB": 276.123046875,
+      "requests": 61,
+      "images": [
+        {
+          "file": "tee-main-600x600.jpg",
+          "kib": 26
+        },
+        {
+          "file": "tee-detail-600x600.jpg",
+          "kib": 27.2
+        },
+        {
+          "file": "tee-back-600x600.jpg",
+          "kib": 25.3
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyN…",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1213,
+          "node": "div.wp-block-column > div.wp-block-woocommerce-product-image-gallery > div.woocommerce-product-gallery > ol.flex-control-nav"
+        },
+        {
+          "score": 0.0408,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column"
+        }
+      ]
+    },
+    {
+      "file": "run-5.json",
+      "score": 65,
+      "fcpMs": 2472.73085,
+      "lcpMs": 8109.80775,
+      "cls": 0.16209935235758355,
+      "tbtMs": 11,
+      "siMs": 2472.73085,
+      "totalKiB": 1278.14453125,
+      "imageKiB": 276.123046875,
+      "requests": 61,
+      "images": [
+        {
+          "file": "tee-main-600x600.jpg",
+          "kib": 26
+        },
+        {
+          "file": "tee-detail-600x600.jpg",
+          "kib": 27.2
+        },
+        {
+          "file": "tee-back-600x600.jpg",
+          "kib": 25.3
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyN…",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1213,
+          "node": "div.wp-block-column > div.wp-block-woocommerce-product-image-gallery > div.woocommerce-product-gallery > ol.flex-control-nav"
+        },
+        {
+          "score": 0.0408,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column"
+        }
+      ]
+    },
+    {
+      "file": "run-6.json",
+      "score": 65,
+      "fcpMs": 2469.0861999999993,
+      "lcpMs": 8033.632999999998,
+      "cls": 0.16209935235758355,
+      "tbtMs": 19,
+      "siMs": 2469.0861999999993,
+      "totalKiB": 1278.1435546875,
+      "imageKiB": 276.123046875,
+      "requests": 61,
+      "images": [
+        {
+          "file": "tee-main-600x600.jpg",
+          "kib": 26
+        },
+        {
+          "file": "tee-detail-600x600.jpg",
+          "kib": 27.2
+        },
+        {
+          "file": "tee-back-600x600.jpg",
+          "kib": 25.3
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyN…",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1213,
+          "node": "div.wp-block-column > div.wp-block-woocommerce-product-image-gallery > div.woocommerce-product-gallery > ol.flex-control-nav"
+        },
+        {
+          "score": 0.0408,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column"
+        }
+      ]
+    },
+    {
+      "file": "run-7.json",
+      "score": 65,
+      "fcpMs": 2464.1172987916198,
+      "lcpMs": 8031.512356279727,
+      "cls": 0.16209935235758355,
+      "tbtMs": 10,
+      "siMs": 2464.1172987916198,
+      "totalKiB": 1278.1435546875,
+      "imageKiB": 276.123046875,
+      "requests": 61,
+      "images": [
+        {
+          "file": "tee-main-600x600.jpg",
+          "kib": 26
+        },
+        {
+          "file": "tee-detail-600x600.jpg",
+          "kib": 27.2
+        },
+        {
+          "file": "tee-back-600x600.jpg",
+          "kib": 25.3
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyN…",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1213,
+          "node": "div.wp-block-column > div.wp-block-woocommerce-product-image-gallery > div.woocommerce-product-gallery > ol.flex-control-nav"
+        },
+        {
+          "score": 0.0408,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column"
+        }
+      ]
+    }
+  ]
+}

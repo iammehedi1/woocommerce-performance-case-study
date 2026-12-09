@@ -58,6 +58,9 @@ const codeBlock = (title, x) => `
   </figure>`;
 
 let results;
+// Only stated when results exist; the empty state has no numbers to qualify.
+const Lm = summary?.lighthouse.medians.after;
+const clsLimit = !Lm ? '' : `<li>Median load CLS after the change is ${Lm.cls.toFixed(3)}${Lm.cls > 0.1 ? ', still above the 0.1 &ldquo;good&rdquo; threshold. The remaining shift was not traced in this study' : ''}. LCP stays slow (${(Lm.lcpMs / 1000).toFixed(2)} s) under this throttle profile.</li>`;
 if (!summary) {
   results = `<div class="empty" role="status"><h3>No benchmark results committed yet</h3>
     <p>Run the <a href="${REPO}/actions/workflows/ci.yml">CI workflow</a>, download the <code>benchmark-evidence</code> artifact and commit <code>benchmarks/results/</code>. The page rebuilds from those files.</p></div>`;
@@ -199,6 +202,7 @@ const html = `<!doctype html>
     <ul>
       <li>Lab data on a synthetic catalog in a CI container, not field data from real shoppers.</li>
       <li>Simulated throttling estimates timings from an unthrottled load; treat small millisecond differences as noise.</li>
+${clsLimit}
       <li>The thumbnail-row reservation is tuned to Storefront's four-column gallery. Other themes need their own numbers.</li>
       <li>The native select's option list is operating-system UI. The touch test taps the control, then chooses the option the way the picker would.</li>
       <li>The fixed image box letterboxes shorter photos inside the tallest ratio instead of cropping them.</li>

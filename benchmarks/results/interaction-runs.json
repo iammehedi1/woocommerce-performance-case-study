@@ -1,0 +1,150 @@
+{
+  "method": "Playwright, Chromium, 412x823 @1.75x, isMobile+hasTouch, CPU 4x via CDP, no network throttle; tap select then choose option; 2s settle",
+  "selection": {
+    "size": "m",
+    "color": "teal",
+    "variation_id": 22
+  },
+  "runs": [
+    {
+      "run": 1,
+      "variant": "before",
+      "shiftTotal": 0.0241,
+      "shiftEntries": 10,
+      "shiftSources": [
+        "taxonomy-product_cat wp-block-post-terms",
+        "wp-block-woocommerce-product-details alignwide is-style-minimal",
+        "woocommerce-variation-add-to-cart variations_button woocommerce-variation-add-to-cart-enabled",
+        "wp-block-woocommerce-product-meta"
+      ],
+      "addToCartMovedPx": 143.8,
+      "imageBoxHeightChangePx": 91
+    },
+    {
+      "run": 1,
+      "variant": "after",
+      "shiftTotal": 0.0166,
+      "shiftEntries": 3,
+      "shiftSources": [
+        "taxonomy-product_cat wp-block-post-terms",
+        "wp-block-woocommerce-product-details alignwide is-style-minimal",
+        "woocommerce-variation-add-to-cart variations_button woocommerce-variation-add-to-cart-enabled",
+        "wp-block-woocommerce-product-meta"
+      ],
+      "addToCartMovedPx": 0,
+      "imageBoxHeightChangePx": 0
+    },
+    {
+      "run": 2,
+      "variant": "after",
+      "shiftTotal": 0.0166,
+      "shiftEntries": 3,
+      "shiftSources": [
+        "taxonomy-product_cat wp-block-post-terms",
+        "wp-block-woocommerce-product-details alignwide is-style-minimal",
+        "woocommerce-variation-add-to-cart variations_button woocommerce-variation-add-to-cart-enabled",
+        "wp-block-woocommerce-product-meta"
+      ],
+      "addToCartMovedPx": 0,
+      "imageBoxHeightChangePx": 0
+    },
+    {
+      "run": 2,
+      "variant": "before",
+      "shiftTotal": 0.0242,
+      "shiftEntries": 10,
+      "shiftSources": [
+        "taxonomy-product_cat wp-block-post-terms",
+        "wp-block-woocommerce-product-details alignwide is-style-minimal",
+        "woocommerce-variation-add-to-cart variations_button woocommerce-variation-add-to-cart-enabled",
+        "wp-block-woocommerce-product-meta"
+      ],
+      "addToCartMovedPx": 143.8,
+      "imageBoxHeightChangePx": 91
+    },
+    {
+      "run": 3,
+      "variant": "before",
+      "shiftTotal": 0.0242,
+      "shiftEntries": 10,
+      "shiftSources": [
+        "taxonomy-product_cat wp-block-post-terms",
+        "wp-block-woocommerce-product-details alignwide is-style-minimal",
+        "woocommerce-variation-add-to-cart variations_button woocommerce-variation-add-to-cart-enabled",
+        "wp-block-woocommerce-product-meta"
+      ],
+      "addToCartMovedPx": 143.8,
+      "imageBoxHeightChangePx": 91
+    },
+    {
+      "run": 3,
+      "variant": "after",
+      "shiftTotal": 0.0197,
+      "shiftEntries": 5,
+      "shiftSources": [
+        "taxonomy-product_cat wp-block-post-terms",
+        "wp-block-woocommerce-product-details alignwide is-style-minimal",
+        "woocommerce-variation-add-to-cart variations_button woocommerce-variation-add-to-cart-enabled",
+        "wp-block-woocommerce-product-meta"
+      ],
+      "addToCartMovedPx": 0,
+      "imageBoxHeightChangePx": 0
+    },
+    {
+      "run": 4,
+      "variant": "after",
+      "shiftTotal": 0.0181,
+      "shiftEntries": 4,
+      "shiftSources": [
+        "taxonomy-product_cat wp-block-post-terms",
+        "wp-block-woocommerce-product-details alignwide is-style-minimal",
+        "woocommerce-variation-add-to-cart variations_button woocommerce-variation-add-to-cart-enabled",
+        "wp-block-woocommerce-product-meta"
+      ],
+      "addToCartMovedPx": 0,
+      "imageBoxHeightChangePx": 0
+    },
+    {
+      "run": 4,
+      "variant": "before",
+      "shiftTotal": 0.0242,
+      "shiftEntries": 10,
+      "shiftSources": [
+        "taxonomy-product_cat wp-block-post-terms",
+        "wp-block-woocommerce-product-details alignwide is-style-minimal",
+        "woocommerce-variation-add-to-cart variations_button woocommerce-variation-add-to-cart-enabled",
+        "wp-block-woocommerce-product-meta"
+      ],
+      "addToCartMovedPx": 143.8,
+      "imageBoxHeightChangePx": 91
+    },
+    {
+      "run": 5,
+      "variant": "before",
+      "shiftTotal": 0.0242,
+      "shiftEntries": 10,
+      "shiftSources": [
+        "taxonomy-product_cat wp-block-post-terms",
+        "wp-block-woocommerce-product-details alignwide is-style-minimal",
+        "woocommerce-variation-add-to-cart variations_button woocommerce-variation-add-to-cart-enabled",
+        "wp-block-woocommerce-product-meta"
+      ],
+      "addToCartMovedPx": 143.8,
+      "imageBoxHeightChangePx": 91
+    },
+    {
+      "run": 5,
+      "variant": "after",
+      "shiftTotal": 0.0166,
+      "shiftEntries": 3,
+      "shiftSources": [
+        "taxonomy-product_cat wp-block-post-terms",
+        "wp-block-woocommerce-product-details alignwide is-style-minimal",
+        "woocommerce-variation-add-to-cart variations_button woocommerce-variation-add-to-cart-enabled",
+        "wp-block-woocommerce-product-meta"
+      ],
+      "addToCartMovedPx": 0,
+      "imageBoxHeightChangePx": 0
+    }
+  ]
+}

@@ -10,7 +10,28 @@ One mobile workflow on a WooCommerce variable product (pick a size and a color, 
 ## Result
 
 <!-- results:start -->
-Results are filled in from `benchmarks/results/summary.json` once the CI benchmark has run.
+Lab measurements on a synthetic WooCommerce fixture (CI run [48342804802](https://github.com/iammehedi1/woocommerce-performance-case-study/actions/runs/48342804802), commit `3484ff3`). Medians, before vs after the mu-plugin.
+
+Lighthouse 13.6.0, mobile 412x823 @1.75x, simulated throttling (150 ms RTT, 1.6 Mbps, 4x CPU), 7 interleaved runs per variant:
+
+| Metric | Before | After | Change |
+| --- | --- | --- | --- |
+| Performance score | 60 | 65 | +5 |
+| Largest Contentful Paint | 9.23 s | 8.04 s | -13% |
+| Cumulative Layout Shift | 0.232 | 0.162 | -30% |
+| Image transfer | 944 KiB | 276 KiB | -71% |
+| Total transfer | 1946 KiB | 1278 KiB | -34% |
+| Total Blocking Time | 6 ms | 10 ms | +4 ms (noise level) |
+
+Interaction run (Playwright, tap size M then color Teal, CPU 4x, 5 runs per variant):
+
+| Measure | Before | After |
+| --- | --- | --- |
+| Add to cart button moved | 144 px | 0 px |
+| Main image box height change | 91 px | 0 px |
+| Layout shift during selection | 0.024 | 0.017 |
+
+The win is real but partial: load CLS is still above the 0.1 "good" threshold and LCP stays slow under this throttle profile. The remaining shift was not traced.
 <!-- results:end -->
 
 ## What is in here
