@@ -47,7 +47,9 @@ const excerpt = (start, end) => {
   const s = lines.findIndex((l) => l.includes(start));
   const e = lines.findIndex((l, i) => i > s && l.includes(end));
   if (s < 0 || e < 0) throw new Error(`excerpt markers not found: ${start} .. ${end}`);
-  return { from: s + 1, to: e + 1, code: lines.slice(s, e + 1).join('\n').replace(/^\t{2}/gm, '') };
+  const block = lines.slice(s, e + 1);
+  const indent = Math.min(...block.filter((l) => l.trim()).map((l) => l.match(/^\t*/)[0].length));
+  return { from: s + 1, to: e + 1, code: block.map((l) => l.slice(indent)).join('\n') };
 };
 const codeBlock = (title, x) => `
   <figure class="code">
