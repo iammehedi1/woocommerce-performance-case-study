@@ -10,7 +10,13 @@ const BASE = '/woocommerce-performance-case-study/';
 const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.json': 'application/json', '.jpg': 'image/jpeg', '.png': 'image/png', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.txt': 'text/plain' };
 
 createServer(async (req, res) => {
-  const path = decodeURIComponent(new URL(req.url, 'http://x').pathname);
+  let path;
+  try {
+    path = decodeURIComponent(new URL(req.url, 'http://x').pathname);
+  } catch {
+    res.writeHead(400).end();
+    return;
+  }
   if (!path.startsWith(BASE)) { res.writeHead(404).end(); return; }
   let rel = normalize(path.slice(BASE.length));
   if (rel.startsWith('..')) { res.writeHead(400).end(); return; }

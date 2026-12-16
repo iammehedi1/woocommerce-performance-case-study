@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased
+
+### Fixed
+
+- **`wcpcs_tallest_ratio()` ignored landscape images.** It started at 1.0, so a product whose images are all wider than tall reserved a square box instead of the tallest height/width ratio. It now returns the tallest ratio and falls back to 1.0 only when no image has dimensions or the rounded ratio is zero. PHP test covers landscape and missing-dimension cases.
+- **`wcpcs_thumbnail_row()` fallback and non-scalar filter values.** Empty or fully sanitized filter output now falls back to the active theme's geometry instead of the block-theme defaults, and non-scalar filter values are ignored without a PHP warning. PHP test covers both.
+- **`scripts/serve-dist.mjs` crashed on malformed percent-encoding.** An invalid UTF-8 escape raised an unhandled `URIError` and stopped the local server. It now returns `400` and keeps serving. Node test covers a malformed request followed by a valid one, including startup and exit error paths.
+- **`benchmarks/summarize.mjs` path traversal and destructive cleanup.** `LAB_THEME` was used directly in the results path and `rmSync` ran before input validation, so a path-like theme or a failed equal-conditions/count gate could delete results. `LAB_THEME` is now restricted to a slug, all inputs (Lighthouse conditions and counts, interaction counts, CLS-trace counts) are validated before the results directory is replaced, and `versions.txt` handles CRLF. Node test covers traversal, every gate failing while existing results survive, trace count mismatch, and CRLF normalization.
+- **Metadata version.** `package.json` and `package-lock.json` said 2.0.0 while the latest release was 2.1.0 (tag `v2.1.0`, CHANGELOG 2.1.0). Both package and both lockfile root version fields now say 2.1.0; a unit test checks them against the latest released CHANGELOG heading.
+- **`site/lib.mjs` `ticks()` collapsed narrow ranges.** Fixed 10-decimal rounding turned small and large-offset narrow ranges into duplicate ticks; it now rounds relative to the step's decimal order. Unit tests cover both the tiny range and a 1e10-offset narrow range.
+
 ## 2.1.0 (2026-12-16)
 
 ### Fixed

@@ -24,11 +24,11 @@ jobs:
       - run: npm ci
       - name: PHP syntax
         run: for f in mu-plugins/*.php fixtures/seed.php; do php -l "$f"; done
-      - name: PHP unit test (thumbnail-row geometry, filter sanitizing)
+      - name: PHP unit test (image ratio, thumbnail-row geometry, filter sanitizing)
         run: php tests/php/thumbnail-row-test.php
       - name: shellcheck
         run: shellcheck scripts/*.sh benchmarks/*.sh
-      - name: Unit tests (statistics, equal-conditions key, site helpers)
+      - name: Unit tests (statistics, summarizer gates, site helpers, dev server)
         run: npm run test:unit
       - name: Site builds from committed results; README results block is current
         run: npm run build:site && git diff --exit-code README.md

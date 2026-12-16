@@ -5,10 +5,8 @@ import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, write
 import { bootstrapMedianDiff, conditionKey, mannWhitney, median, pctChange, quantile } from './stats.mjs';
 
 const THEME = process.env.LAB_THEME || 'storefront';
+if (!/^[a-z0-9][a-z0-9_-]*$/i.test(THEME)) throw new Error(`Invalid LAB_THEME: ${THEME}`);
 const OUT = `benchmarks/results/${THEME}`;
-rmSync(OUT, { recursive: true, force: true });
-mkdirSync(`${OUT}/filmstrip`, { recursive: true });
-mkdirSync(`${OUT}/lhr`, { recursive: true });
 const read = (p) => JSON.parse(readFileSync(p, 'utf8'));
 const VARIANTS = ['before', 'after'];
 
@@ -58,6 +56,22 @@ if (variants.before.length !== variants.after.length || variants.before.length <
   throw new Error(`Need >=5 runs per variant and equal counts, got ${variants.before.length}/${variants.after.length}`);
 }
 
+const ix = existsSync('.tmp/interaction-runs.json') ? read('.tmp/interaction-runs.json') : null;
+if (ix) {
+  const by = (v) => ix.runs.filter((r) => r.variant === v);
+  if (by('before').length !== by('after').length) throw new Error('Interaction run counts differ');
+}
+const tr = existsSync('.tmp/cls-trace.json') ? read('.tmp/cls-trace.json') : null;
+if (tr) {
+  const b = tr.loads.filter((l) => l.variant === 'before').length;
+  const a = tr.loads.filter((l) => l.variant === 'after').length;
+  if (b !== a) throw new Error(`CLS-trace run counts differ: ${b}/${a}`);
+}
+
+rmSync(OUT, { recursive: true, force: true });
+mkdirSync(`${OUT}/filmstrip`, { recursive: true });
+mkdirSync(`${OUT}/lhr`, { recursive: true });
+
 const METRICS = ['score', 'fcpMs', 'lcpMs', 'cls', 'tbtMs', 'siMs', 'totalKiB', 'imageKiB', 'requests', 'observedLcpMs', 'observedCls'];
 const describe = (vals) => ({
   median: median(vals), q1: quantile(vals, 0.25), q3: quantile(vals, 0.75), min: quantile(vals, 0), max: quantile(vals, 1),
@@ -94,11 +108,9 @@ for (const v of VARIANTS) {
 }
 
 let interaction = null;
-if (existsSync('.tmp/interaction-runs.json')) {
-  const ix = read('.tmp/interaction-runs.json');
+if (ix) {
   const im = ['shiftTotal', 'addToCartMovedPx', 'imageBoxHeightChangePx'];
   const by = (v) => ix.runs.filter((r) => r.variant === v);
-  if (by('before').length !== by('after').length) throw new Error('Interaction run counts differ');
   interaction = {
     method: ix.method,
     selection: ix.selection,
@@ -110,8 +122,7 @@ if (existsSync('.tmp/interaction-runs.json')) {
 }
 
 let clsTrace = null;
-if (existsSync('.tmp/cls-trace.json')) {
-  const tr = read('.tmp/cls-trace.json');
+if (tr) {
   // Re-derive each load's CLS from its raw entries (see cls-trace.mjs on hadRecentInput).
   for (const l of tr.loads) l.cls = +l.shifts.reduce((a, x) => a + x.value, 0).toFixed(4);
   const by = (v) => tr.loads.filter((l) => l.variant === v);
@@ -146,7 +157,7 @@ const summary = {
     lighthouseVersion: first.lighthouseVersion,
     userAgent: first.environment.hostUserAgent,
     benchmarkIndexMedian: median([...variants.before, ...variants.after].map((r) => r.lhr.environment.benchmarkIndex)),
-    stack: existsSync('.tmp/versions.txt') ? readFileSync('.tmp/versions.txt', 'utf8').trim().split('\n') : [],
+    stack: existsSync('.tmp/versions.txt') ? readFileSync('.tmp/versions.txt', 'utf8').trim().split(/\r?\n/) : [],
   },
   lighthouse: {
     tool: 'Lighthouse CI (lhci collect), interleaved before/after rounds',

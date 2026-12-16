@@ -1,5 +1,31 @@
 # Release notes
 
+## Unreleased
+
+Audit hardening pass. No benchmark numbers or committed evidence changed.
+
+### Fixed
+
+- `wcpcs_tallest_ratio()` ignored landscape images because it started at 1.0; it now returns the tallest height/width ratio (after rounding) and falls back to 1.0 only when no attachment has dimensions or the rounded ratio is zero.
+- `wcpcs_thumbnail_row()` now falls back to the active theme geometry when filter output is empty or sanitized to empty, and ignores non-scalar filter values without a PHP warning.
+- `scripts/serve-dist.mjs` returns `400` for malformed percent-encoding instead of throwing an unhandled `URIError` and stopping the server.
+- `benchmarks/summarize.mjs` validates `LAB_THEME` as a slug, validates Lighthouse/interaction/CLS-trace inputs before replacing `benchmarks/results/<theme>/`, checks CLS-trace before/after run counts, and splits `versions.txt` on CRLF or LF.
+- `package.json` and `package-lock.json` now carry the 2.1.0 version already in the CHANGELOG and tag (including both root lockfile version fields).
+- `site/lib.mjs` `ticks()` no longer collapses tiny or large-offset narrow ranges into duplicate ticks; it rounds relative to the step's decimal order.
+
+### Checks run
+
+Locally (macOS, Node 24.24.0, PHP 8.6.0, no Docker):
+- `npm run test:unit`: 22/22 pass (statistics, summarizer gates, page helpers, package and lockfile version, dev server)
+- `php -l mu-plugins/*.php fixtures/seed.php tests/php/*.php`: no syntax errors
+- `php tests/php/thumbnail-row-test.php`: 19/19 pass
+- `.venv/bin/shellcheck scripts/*.sh benchmarks/*.sh`: pass
+- `.venv/bin/actionlint`: pass
+- `npm run build:site`: built `dist/index.html` (storefront, ipsum); README unchanged by the build
+- `node scripts/verify-site.mjs http://127.0.0.1:11001/woocommerce-performance-case-study/`: desktop 1440x900 and mobile 390x844 ok (assets, no overflow, skip link, theme and before/after switches by keyboard with focus ring, alt text)
+
+Not run locally: `docker compose config -q` (Docker is not installed), and the CI `lab` job (Playwright purchase path, CLS trace, Lighthouse CI, interaction benchmark, summarize against a real lab). `npm ci` was not rerun locally; `package-lock.json` changed only in the top-level version metadata.
+
 ## v2.1.0: load CLS under 0.1 on both themes
 
 Lab run [49858797684](https://github.com/iammehedi1/woocommerce-performance-case-study/actions/runs/49858797684) on commit d7c28fc. The committed `benchmarks/results/` are that run's artifacts, copied unchanged; README tables are generated from them.

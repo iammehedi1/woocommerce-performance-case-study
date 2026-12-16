@@ -18,7 +18,7 @@ function wcpcs_enabled() {
 	return '1' === (string) get_option( 'wcpcs_optimize', '0' );
 }
 
-/** Tallest height/width ratio among the product, gallery and variation images. */
+/** Tallest height/width ratio among the product, gallery and variation images; 1.0 when none has dimensions. */
 function wcpcs_tallest_ratio( WC_Product $product ) {
 	$ids = array_merge( array( $product->get_image_id() ), $product->get_gallery_image_ids() );
 	if ( $product->is_type( 'variable' ) ) {
@@ -27,14 +27,15 @@ function wcpcs_tallest_ratio( WC_Product $product ) {
 			$ids[] = $child ? $child->get_image_id() : 0;
 		}
 	}
-	$ratio = 1.0;
+	$ratio = 0.0;
 	foreach ( array_unique( array_filter( $ids ) ) as $id ) {
 		$meta = wp_get_attachment_metadata( $id );
 		if ( ! empty( $meta['width'] ) && ! empty( $meta['height'] ) ) {
 			$ratio = max( $ratio, $meta['height'] / $meta['width'] );
 		}
 	}
-	return round( $ratio, 4 );
+	$rounded = round( $ratio, 4 );
+	return $rounded > 0 ? $rounded : 1.0;
 }
 
 /**
@@ -51,13 +52,18 @@ function wcpcs_thumbnail_row( $columns ) {
 		// woocommerce.css, used by block themes and classic themes that keep it: li 25% wide, square image, no gaps.
 		$row = array( '0px', '25%' );
 	}
-	$row = (array) apply_filters( 'wcpcs_thumbnail_row', $row, $columns );
+	$defaults = $row;
+	$row      = (array) apply_filters( 'wcpcs_thumbnail_row', $row, $columns );
 	// Lengths only: the values are printed inside a <style> element.
-	return array_map(
+	$clean = array_map(
 		static function ( $v ) {
-			return preg_replace( '/[^0-9a-z.%+*\/() -]/i', '', (string) $v );
+			return is_scalar( $v ) ? preg_replace( '/[^0-9a-z.%+*\/() -]/i', '', (string) $v ) : '';
 		},
-		array( $row[0] ?? '0px', $row[1] ?? '25%' )
+		array( $row[0] ?? $defaults[0], $row[1] ?? $defaults[1] )
+	);
+	return array(
+		'' !== $clean[0] ? $clean[0] : $defaults[0],
+		'' !== $clean[1] ? $clean[1] : $defaults[1],
 	);
 }
 

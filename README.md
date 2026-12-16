@@ -20,7 +20,7 @@ The lab needs Docker, so the [Lab workflow](.github/workflows/lab.yml) on GitHub
 
 ```sh
 npm ci
-npm run test:unit                       # statistics (checked against scipy), page helpers
+npm run test:unit                       # statistics, summarizer gates, page helpers, dev server
 php tests/php/thumbnail-row-test.php    # plugin geometry, gallery CSS + filter sanitizing, no WordPress needed
 npm run build:site                      # dist/ from the committed results; also regenerates the README block below
 node scripts/serve-dist.mjs 11001       # http://127.0.0.1:11001/woocommerce-performance-case-study/
@@ -117,10 +117,13 @@ Decisions that are not obvious:
 
 | Check | Where | Versions |
 | --- | --- | --- |
-| Statistics unit tests (Mann-Whitney, quantile, bootstrap) against scipy/NumPy reference values | local + CI `static` | Node 22 (CI), Node 23 (local) |
-| Page helper tests (strip plots, formatting) | local + CI `static` | same |
-| PHP lint, plugin geometry, gallery CSS and filter-sanitizing test | local + CI `static` | PHP 8.6 local, runner PHP in CI |
-| shellcheck, actionlint | local + CI `static` (shellcheck) | shellcheck-py, actionlint-py |
+| Statistics unit tests (Mann-Whitney, quantile, bootstrap) against scipy/NumPy reference values | local + CI `static` | Node 22 (CI), Node 24 (local) |
+| Summarizer gate tests (path-safe theme, validation before cleanup, trace counts, CRLF stack) | local + CI `static` | same |
+| Page helper tests (strip plots, formatting, package version) | local + CI `static` | same |
+| Dev server test (malformed URL, path handling) | local + CI `static` | same |
+| PHP lint, plugin geometry (image ratio, thumbnail row), gallery CSS and filter-sanitizing test | local + CI `static` | PHP 8.6 local, runner PHP in CI |
+| shellcheck | local + CI `static` | shellcheck-py |
+| actionlint | local | actionlint-py |
 | Built page under the Pages subpath: assets, no horizontal scroll at 390 px, keyboard path | local + CI `static` | Playwright Chromium |
 | Playwright purchase path: keyboard, touch, Clear, 44 px targets, both variants | CI `lab` only (Docker) | WordPress 7.2.0, WooCommerce 11.3.2, Storefront 4.6.2 / Ipsum 1.0, PHP 8.3, MariaDB LTS |
 | Lighthouse CI, CLS trace, interaction benchmark | CI `lab` only | Lighthouse version and Chrome recorded in each `summary.json` |

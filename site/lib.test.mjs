@@ -1,5 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { esc, formatP, signed, stripPlot, ticks } from './lib.mjs';
 
 test('esc covers HTML metacharacters', () => {
@@ -25,6 +26,12 @@ test('ticks are nice, ordered and inside the range', () => {
   const t = ticks(0.155, 0.241);
   assert.ok(t.every((v, i) => i === 0 || v > t[i - 1]));
   assert.ok(t[0] >= 0.155 && t.at(-1) <= 0.241);
+  const tiny = ticks(1e-12, 2e-12);
+  assert.ok(tiny.length >= 2);
+  assert.ok(tiny.every((v, i) => i === 0 || v > tiny[i - 1]));
+  const largeOffset = ticks(1e10, 1e10 + 1e-3);
+  assert.ok(largeOffset.length >= 2);
+  assert.ok(largeOffset.every((v, i) => i === 0 || v > largeOffset[i - 1]));
   assert.deepEqual(ticks(5, 5), [5]);
 });
 
@@ -40,4 +47,14 @@ test('strip plot draws one dot per run, two medians, a labelled reference and an
 test('strip plot survives identical values in both variants', () => {
   const svg = stripPlot({ id: 'q', metric: 'score', label: 'Score', before: [65, 65], after: [65, 65] });
   assert.doesNotMatch(svg, /NaN|Infinity/);
+});
+
+test('package version matches the latest released CHANGELOG entry', () => {
+  const pkg = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
+  const lock = JSON.parse(readFileSync(new URL('../package-lock.json', import.meta.url), 'utf8'));
+  const changelog = readFileSync(new URL('../CHANGELOG.md', import.meta.url), 'utf8');
+  const version = changelog.match(/^## (\d+\.\d+\.\d+)/m)?.[1];
+  assert.equal(pkg.version, version);
+  assert.equal(lock.version, version);
+  assert.equal(lock.packages[''].version, version);
 });

@@ -296,7 +296,7 @@ const html = `<!doctype html>
       <li>The zoom script preloads the full-size original on every device, though a phone never hover-zooms.</li>
     </ul>
     <p>The mu-plugin is off unless <code>wcpcs_optimize</code> is <code>1</code>. When on, it fixes the image box at the product's tallest image ratio, keeps a slot for the price block and the thumbnail row, gives images a <code>sizes</code> value that matches the real layout, fetches the main image first, and skips zoom on touch or narrow screens.</p>
-    ${codeBlock('Image box at the tallest ratio', excerpt('function wcpcs_tallest_ratio', 'return round'))}
+    ${codeBlock('Image box at the tallest ratio', excerpt('function wcpcs_tallest_ratio', 'return $rounded > 0'))}
     ${codeBlock('Gallery CSS: image box, thumbnail row, slide layout', excerpt('function wcpcs_gallery_css', 'return $css;'))}
     ${codeBlock('No full-size zoom download on phones', excerpt("'wc-single-product',", "'before'"))}
   </section>
