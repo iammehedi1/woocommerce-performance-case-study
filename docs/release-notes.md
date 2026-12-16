@@ -37,7 +37,9 @@ Failed runs during the round (fixed): CI 49773046458 (shellcheck SC2129 in `lab-
 ### Publication and verification
 
 - Identity checked as `iammehedi1` before every push; scrub grep run (hits are loopback, placeholders and the lab-only DB password).
-- Pages: recorded in the final report after the release commit deploys.
+- Release commit `722cfa3` (tag `v2.0.0`): CI https://github.com/iammehedi1/woocommerce-performance-case-study/actions/runs/49845670116 success; Pages https://github.com/iammehedi1/woocommerce-performance-case-study/actions/runs/49845670069 success. A confirmation Lab run on `main` (49845670000) started with the push; its numbers are not the committed ones.
+- Published URL verified: `curl` 200 for the page, stylesheet, summary JSON, median-run LHR, filmstrip frame and screenshots; `node scripts/verify-site.mjs https://iammehedi1.github.io/woocommerce-performance-case-study/` ok at 1440x900 and 390x844 (both themes, keyboard path, focus ring, no overflow).
+- `impeccable detect` on the live page: 4 line-length notes (wide table captions, kept) and the cream background (kept as designed).
 
 ### Next
 
