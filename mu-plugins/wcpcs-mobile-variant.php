@@ -37,6 +37,30 @@ function wcpcs_tallest_ratio( WC_Product $product ) {
 	return round( $ratio, 4 );
 }
 
+/**
+ * Thumbnail row geometry before FlexSlider builds it: [space above the first row, height of one row],
+ * as CSS lengths where % is a share of the gallery width. Filter `wcpcs_thumbnail_row` for other themes.
+ */
+function wcpcs_thumbnail_row( $columns ) {
+	if ( 'storefront' === get_template() ) {
+		// Storefront: .flex-viewport margin-bottom 1.618em; each li is N% wide (by column count) + 1.618em below.
+		// shortcut: ignores Storefront's full-width page template, which uses wider thumbnails.
+		$widths = array( 2 => 42.8571428571, 3 => 23.8095238, 4 => 14.2857142857, 5 => 8.5714285714 );
+		$row    = array( '1.618em', ( $widths[ $columns ] ?? $widths[4] ) . '% + 1.618em' );
+	} else {
+		// woocommerce.css, used by block themes and classic themes that keep it: li 25% wide, square image, no gaps.
+		$row = array( '0px', '25%' );
+	}
+	$row = (array) apply_filters( 'wcpcs_thumbnail_row', $row, $columns );
+	// Lengths only: the values are printed inside a <style> element.
+	return array_map(
+		static function ( $v ) {
+			return preg_replace( '/[^0-9a-z.%+*\/() -]/i', '', (string) $v );
+		},
+		array( $row[0] ?? '0px', $row[1] ?? '25%' )
+	);
+}
+
 add_action(
 	'wp',
 	function () {
@@ -103,14 +127,26 @@ add_action(
 					. '.single_variation_wrap .woocommerce-variation.single_variation[style*="display: none"]>*{visibility:hidden}'
 					// Touch targets for the attribute selects (WCAG 2.5.8).
 					. '.single-product div.product table.variations select{min-height:44px}';
+				// FlexSlider widens its slide container to (slides * 200)% and only sizes each slide 100 ms
+				// later (jquery.flexslider.js setup(), "init" timeout). In that window every slide is as
+				// wide as the container, the image box grows to match, and the page below drops off screen
+				// and comes back: the load CLS that remained in round 1. Size the slides from the gallery's
+				// own width up front; FlexSlider's inline width later sets the same value.
+				$css .= $g . '{container-type:inline-size}'
+					. $g . ' .flex-viewport .woocommerce-product-gallery__image{width:100cqi}';
 				if ( $images > 1 ) {
-					// shortcut: matches Storefront's 4-column thumbnail row (14.2857% + 1.618em per row); other themes need their own numbers.
-					$rows = (int) ceil( $images / 4 );
-					$pre  = $g . ':not(:has(.flex-viewport))'; // before FlexSlider has built the slider
+					$columns = (int) apply_filters( 'woocommerce_product_thumbnails_columns', 4 );
+					$row     = wcpcs_thumbnail_row( max( 1, $columns ) );
+					$rows    = (int) ceil( $images / max( 1, $columns ) );
+					$pre     = $g . ':not(:has(.flex-viewport))'; // before FlexSlider has built the slider
+					// Reserve the thumbnail row with a pseudo-element: padding on it never collapses with the
+					// gallery's margins, and it is not the wrapper Woo puts `transition: all` on.
 					$css .= $pre . ' .woocommerce-product-gallery__image:nth-child(n+2){display:none}'
-						. $pre . ' .woocommerce-product-gallery__wrapper{margin-bottom:calc(1.618em + ' . $rows . ' * (14.2857142857% + 1.618em))}';
+						. $pre . '::after{content:"";display:block;padding-bottom:calc(' . $row[0] . ' + ' . $rows . ' * (' . $row[1] . '))}'
+						// Thumbnails are inserted without width/height; the default gallery thumbnail is a square crop.
+						. $g . ' .flex-control-thumbs img{aspect-ratio:1/1;object-fit:cover}';
 				}
-				echo '<style id="wcpcs-mobile-variant">' . $css . "</style>\n"; // phpcs:ignore WordPress.Security.EscapeOutput -- built from numbers only.
+				echo '<style id="wcpcs-mobile-variant">' . $css . "</style>\n"; // phpcs:ignore WordPress.Security.EscapeOutput -- numbers and filtered CSS lengths only.
 			}
 		);
 	}

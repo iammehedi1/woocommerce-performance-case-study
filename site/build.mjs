@@ -129,7 +129,7 @@ function timeline(t, variant) {
   const keep = new Set(['DOMContentLoaded', 'load', 'flexslider:viewport', 'flexslider:thumbnails', 'font', 'lcp']);
   const items = [
     ...L.events.filter((e) => keep.has(e.type) || (e.type === 'img' && /tee-|wp-post-image|gallery/.test(JSON.stringify(e.detail)))).map((e) => ({ t: e.t, kind: 'event', text: `${e.type}${e.detail ? ` ${typeof e.detail === 'string' ? e.detail : e.detail.file || e.detail.node || e.detail.items || ''}` : ''}` })),
-    ...L.shifts.filter((s) => !s.hadRecentInput).map((s) => ({ t: s.t, kind: 'shift', text: `layout shift ${s.value.toFixed(4)}: ${s.sources.map((x) => `${x.node} y ${x.prev?.[1]}→${x.curr?.[1]}, h ${x.prev?.[3]}→${x.curr?.[3]}`).join('; ')}` })),
+    ...L.shifts.map((s) => ({ t: s.t, kind: 'shift', text: `layout shift ${s.value.toFixed(4)}: ${s.sources.map((x) => `${x.node} y ${x.prev?.[1]}→${x.curr?.[1]}, h ${x.prev?.[3]}→${x.curr?.[3]}`).join('; ')}` })),
   ].sort((a, b) => a.t - b.t);
   return `<figure class="timeline">
     <figcaption>${variant === 'before' ? 'Before' : 'After'}, ${esc(t.name)}: the traced load with the median CLS (${L.cls.toFixed(3)}). Times in ms from navigation start, unthrottled.</figcaption>

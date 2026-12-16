@@ -82,7 +82,9 @@ async function load(variant) {
     };
   });
   await ctx.close();
-  const cls = trace.shifts.filter((s) => !s.hadRecentInput).reduce((a, s) => a + s.value, 0);
+  // No input happens during these loads, yet Chrome flags every entry hadRecentInput in this
+  // Playwright setup (cause not established). Sum them all: the totals match Lighthouse's CLS.
+  const cls = trace.shifts.reduce((a, s) => a + s.value, 0);
   return { variant, cls: +cls.toFixed(4), ...trace };
 }
 

@@ -116,7 +116,7 @@ if (existsSync('.tmp/cls-trace.json')) {
   // Which node moved, summed over every load of a variant: the attribution table on the page.
   const attribution = (v) => {
     const acc = {};
-    for (const l of by(v)) for (const s of l.shifts.filter((x) => !x.hadRecentInput)) {
+    for (const l of by(v)) for (const s of l.shifts) { // see cls-trace.mjs on hadRecentInput
       const node = s.sources[0]?.node || '?';
       (acc[node] ||= { node, total: 0, entries: 0 }).total += s.value / by(v).length;
       acc[node].entries++;

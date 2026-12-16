@@ -24,6 +24,8 @@ jobs:
       - run: npm ci
       - name: PHP syntax
         run: for f in mu-plugins/*.php fixtures/seed.php; do php -l "$f"; done
+      - name: PHP unit test (thumbnail-row geometry, filter sanitizing)
+        run: php tests/php/thumbnail-row-test.php
       - name: shellcheck
         run: shellcheck scripts/*.sh benchmarks/*.sh
       - name: Unit tests (statistics, equal-conditions key, site helpers)
