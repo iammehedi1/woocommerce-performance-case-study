@@ -142,10 +142,11 @@ Decisions that are not obvious:
 
 ## Related tools
 
-- [woo-cache-check](https://github.com/iammehedi1/woo-cache-check): catches WooCommerce page-cache leaks (shared carts, cached `Set-Cookie`).
-- [wp-hosting-doctor](https://github.com/iammehedi1/wp-hosting-doctor): read-only WP-CLI checks for autoload size, object cache, cron and memory limits.
-- [wp-incident-lab](https://github.com/iammehedi1/wp-incident-lab): Compose lab that reproduces a WordPress 504 from a saturated PHP-FPM pool.
-- [request-path-inspector](https://github.com/iammehedi1/request-path-inspector): DevTools panel for redirect chains, cache headers and timing.
+- [woo-cache-check](https://github.com/iammehedi1/woo-cache-check): GitHub Action and CLI that tests WooCommerce page-cache leaks; use it to confirm a store's cache is not leaking sessions while tuning storefront performance.
+- [request-path-inspector](https://github.com/iammehedi1/request-path-inspector): DevTools panel and HAR analyzer for cache layers, redirect chains and cold versus warm loads; use it to inspect the request path behind the measured page loads.
+- [slowlog-lens](https://github.com/iammehedi1/slowlog-lens): WordPress-aware PHP-FPM slowlog analyzer; use it when measured page latency comes from server PHP time and you need the plugin responsible.
+- [wp-hosting-doctor](https://github.com/iammehedi1/wp-hosting-doctor): Read-only WP-CLI checks for autoload size, object cache, cron and PHP limits; use it to rule out hosting-level problems before changing storefront code.
+- [wp-incident-lab](https://github.com/iammehedi1/wp-incident-lab): Docker lab that reproduces five WordPress outages, including a 504 from a saturated PHP-FPM pool; use it when a performance regression is a capacity or database incident rather than a layout shift.
 
 ## License
 
