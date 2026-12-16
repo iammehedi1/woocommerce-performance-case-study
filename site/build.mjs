@@ -3,12 +3,12 @@
 // from the results. Every number on the page is read from those files at build time.
 import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { esc, fmt, formatP, ms, signed, stripPlot } from './lib.mjs';
+import { writeFindings } from './findings.mjs';
 
 const R = 'benchmarks/results';
 const REPO = 'https://github.com/iammehedi1/woocommerce-performance-case-study';
 const read = (p) => (existsSync(p) ? JSON.parse(readFileSync(p, 'utf8')) : null);
 const plugin = readFileSync('mu-plugins/wcpcs-mobile-variant.php', 'utf8');
-const findings = read('site/findings.json') || {};
 
 const THEMES = [
   { id: 'storefront', name: 'Storefront', kind: 'classic theme' },
@@ -19,6 +19,8 @@ const THEMES = [
   runs: read(`${R}/${t.id}/lighthouse-runs.json`),
   trace: read(`${R}/${t.id}/cls-trace.json`),
 })).filter((t) => t.summary && t.runs);
+// Narrative written by hand; every number in it is read from the same results.
+const findings = writeFindings(THEMES);
 
 rmSync('dist', { recursive: true, force: true });
 mkdirSync('dist/assets', { recursive: true });
@@ -72,7 +74,7 @@ function statsTable(t, metrics, caption) {
   return `<div class="table-wrap" tabindex="0" role="region" aria-label="${esc(caption)}">
     <table class="stats">
       <caption>${esc(caption)}</caption>
-      <thead><tr><th scope="col">Metric</th><th scope="col">Before</th><th scope="col">After</th><th scope="col">Median change [95% CI]</th><th scope="col">p</th><th scope="col">Reading</th></tr></thead>
+      <thead><tr><th scope="col">Metric</th><th scope="col">Before</th><th scope="col">After</th><th scope="col">Median change [95% CI]</th><th scope="col">p</th><th scope="col" class="left">Reading</th></tr></thead>
       <tbody>${rows}</tbody>
     </table></div>`;
 }
@@ -83,6 +85,7 @@ const PLOTS = [
   { m: 'observedLcpMs' },
   { m: 'imageKiB' },
   { m: 'score' },
+  { m: 'totalKiB' },
 ];
 function plots(t) {
   return `<div class="plots">${PLOTS.map(({ m, ref }) => `
@@ -113,10 +116,10 @@ function filmstrip(t) {
 function attribution(t) {
   const C = t.summary.clsTrace;
   if (!C) return '';
-  const rows = ['before', 'after'].flatMap((v) => (C.attribution[v].length ? C.attribution[v] : [{ node: 'no shift recorded', total: 0, entries: 0 }]).slice(0, 4).map((a, i) => `<tr>${i === 0 ? `<th scope="rowgroup" rowspan="${Math.max(1, Math.min(4, C.attribution[v].length))}">${v === 'before' ? 'Before' : 'After'}</th>` : ''}<td><code>${esc(a.node)}</code></td><td class="num">${a.total.toFixed(4)}</td><td class="num">${a.entries}</td></tr>`)).join('');
+  const rows = ['before', 'after'].flatMap((v) => (C.attribution[v].length ? C.attribution[v] : [{ node: 'no shift recorded', total: 0, entries: 0 }]).slice(0, 4).map((a, i) => `<tr>${i === 0 ? `<th scope="rowgroup" rowspan="${Math.max(1, Math.min(4, C.attribution[v].length))}">${v === 'before' ? 'Before' : 'After'}</th>` : ''}<td class="el"><code title="${esc(a.node)}">${esc(a.node.split(' > ').slice(-2).join(' > '))}</code></td><td class="num">${a.total.toFixed(4)}</td><td class="num">${a.entries}</td></tr>`)).join('');
   return `<div class="table-wrap" tabindex="0" role="region" aria-label="Layout shift by moved element, ${esc(t.name)}"><table class="attr">
     <caption>Which element moved during load, ${esc(t.name)}. Mean CLS contribution per load over ${C.loadsPerVariant} traced loads per variant; median traced CLS ${C.medianCls.before.toFixed(3)} before, ${C.medianCls.after.toFixed(3)} after.</caption>
-    <thead><tr><th scope="col">Variant</th><th scope="col">Element (first shift source)</th><th scope="col">CLS per load</th><th scope="col">Entries</th></tr></thead>
+    <thead><tr><th scope="col">Variant</th><th scope="col" class="left">Element that moved (last two path steps)</th><th scope="col">CLS per load</th><th scope="col">Entries</th></tr></thead>
     <tbody>${rows}</tbody></table></div>`;
 }
 
@@ -132,7 +135,7 @@ function timeline(t, variant) {
     ...L.shifts.map((s) => ({ t: s.t, kind: 'shift', text: `layout shift ${s.value.toFixed(4)}: ${s.sources.map((x) => `${x.node} y ${x.prev?.[1]}→${x.curr?.[1]}, h ${x.prev?.[3]}→${x.curr?.[3]}`).join('; ')}` })),
   ].sort((a, b) => a.t - b.t);
   return `<figure class="timeline">
-    <figcaption>${variant === 'before' ? 'Before' : 'After'}, ${esc(t.name)}: the traced load with the median CLS (${L.cls.toFixed(3)}). Times in ms from navigation start, unthrottled.</figcaption>
+    <figcaption>${variant === 'before' ? 'Before' : 'After'}, ${esc(t.name)}: the traced load with the median CLS (${L.cls.toFixed(3)}). Times in ms from navigation start, unthrottled; ▲ marks a layout shift, and a rect of 0 means the element was outside the viewport.</figcaption>
     <pre tabindex="0" aria-label="Load timeline, ${variant}, ${esc(t.name)}"><code>${items.map((i) => `${String(Math.round(i.t)).padStart(5)}  ${i.kind === 'shift' ? '▲ ' : '  '}${esc(i.text)}`).join('\n')}</code></pre>
   </figure>`;
 }
@@ -218,6 +221,21 @@ function conditions() {
   </dl>`;
 }
 
+function glance() {
+  if (!THEMES.length) return '';
+  const rows = [
+    ['Load CLS', (t, v) => fmt.cls(t.summary.lighthouse.medians[v].cls)],
+    ['LCP, simulated', (t, v) => ms(t.summary.lighthouse.medians[v].lcpMs)],
+    ['Image transfer', (t, v) => fmt.imageKiB(t.summary.lighthouse.medians[v].imageKiB)],
+    ['Add to cart moved', (t, v) => (t.summary.interaction ? `${Math.round(t.summary.interaction.medians[v].addToCartMovedPx)} px` : 'n/a')],
+  ];
+  return `<div class="glance table-wrap" tabindex="0" role="region" aria-label="Medians at a glance"><table>
+    <caption>Medians, before → after. Lab, synthetic fixture.</caption>
+    <thead><tr><th scope="col">Measure</th>${THEMES.map((t) => `<th scope="col" class="left">${esc(t.name)}</th>`).join('')}</tr></thead>
+    <tbody>${rows.map(([label, f]) => `<tr><th scope="row">${label}</th>${THEMES.map((t) => `<td class="num">${f(t, 'before')} → <strong>${f(t, 'after')}</strong></td>`).join('')}</tr>`).join('')}</tbody>
+  </table></div>`;
+}
+
 const primary = THEMES[0];
 const PM = primary?.summary.lighthouse.medians;
 const PI = primary?.summary.interaction?.medians;
@@ -237,8 +255,10 @@ const html = `<!doctype html>
   <div class="wrap">
     <p class="badges"><span class="badge">Synthetic fixture</span> <span class="badge">Lab measurement</span> <span class="badge">Two themes</span></p>
     <h1>Keeping a mobile variable product still</h1>
+    <div class="mast-grid"><div class="mast-text">
     <p class="lede">A WooCommerce product page with sizes, colors and mixed-ratio photos, measured before and after a ${plugin.trimEnd().split('\n').length}-line mu-plugin that reserves space and right-sizes images. Same store, same URL, same runner; one option flips the change on. Measured on a classic theme and on a block theme.</p>
     ${findings.verdict ? `<div class="verdict">${findings.verdict}</div>` : PM ? `<p class="verdict">${PI ? `Add to cart moved <strong class="num">${Math.round(PI.before.addToCartMovedPx)} px</strong> before and <strong class="num">${Math.round(PI.after.addToCartMovedPx)} px</strong> after. ` : ''}On ${esc(primary.name)}, median CLS went from <strong class="num">${PM.before.cls.toFixed(3)}</strong> to <strong class="num">${PM.after.cls.toFixed(3)}</strong> and LCP from <strong class="num">${ms(PM.before.lcpMs)}</strong> to <strong class="num">${ms(PM.after.lcpMs)}</strong>.</p>` : ''}
+    </div>${glance()}</div>
     <nav aria-label="On this page"><ul>
       <li><a href="#revision">What changed</a></li><li><a href="#results">Results</a></li><li><a href="#method">Method</a></li><li><a href="#change">The change</a></li><li><a href="#tests">Tests</a></li><li><a href="#limits">Limits</a></li>
     </ul></nav>

@@ -112,6 +112,8 @@ if (existsSync('.tmp/interaction-runs.json')) {
 let clsTrace = null;
 if (existsSync('.tmp/cls-trace.json')) {
   const tr = read('.tmp/cls-trace.json');
+  // Re-derive each load's CLS from its raw entries (see cls-trace.mjs on hadRecentInput).
+  for (const l of tr.loads) l.cls = +l.shifts.reduce((a, x) => a + x.value, 0).toFixed(4);
   const by = (v) => tr.loads.filter((l) => l.variant === v);
   // Which node moved, summed over every load of a variant: the attribution table on the page.
   const attribution = (v) => {
