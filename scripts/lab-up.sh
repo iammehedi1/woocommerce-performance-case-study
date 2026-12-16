@@ -1,8 +1,12 @@
 #!/usr/bin/env bash
 # Build the disposable WooCommerce lab: containers, WordPress, WooCommerce,
-# Storefront, synthetic catalog. Needs Docker (used in GitHub Actions).
+# a theme, synthetic catalog. Needs Docker (used in GitHub Actions).
+# LAB_THEME=storefront (classic theme, default) or ipsum (the block theme
+# WordPress ships as its default). The script fails if that theme is not the
+# active one at the end: round 1 silently measured Ipsum while labelled Storefront.
 set -euo pipefail
 cd "$(dirname "$0")/.."
+LAB_THEME="${LAB_THEME:-storefront}"
 
 BASE_URL="http://127.0.0.1:11000"
 wp() { docker compose run --rm -T wpcli wp "$@"; }
@@ -11,7 +15,7 @@ mkdir -p .tmp && chmod 777 .tmp
 python3 fixtures/make_images.py fixtures/images
 
 docker compose up -d db wordpress
-for i in $(seq 1 60); do
+for _ in $(seq 1 60); do
   curl -fsS -o /dev/null "$BASE_URL/wp-admin/install.php" && break
   sleep 2
 done
@@ -22,7 +26,9 @@ wp core install --url="$BASE_URL" --title="Synthetic Outfitters (lab)" \
   --admin_email=lab@example.test --skip-email
 wp rewrite structure '/%postname%/' --hard
 wp plugin install woocommerce --activate
-wp theme install storefront --activate
+if [[ "$LAB_THEME" != ipsum ]]; then wp theme install "$LAB_THEME"; fi
+wp theme activate "$LAB_THEME"
+wp theme list --fields=name,status,version
 wp option update woocommerce_coming_soon no
 wp option update woocommerce_store_pages_only no
 wp option update woocommerce_currency USD
@@ -35,6 +41,12 @@ wp eval-file /fixtures/seed.php
 wp core version --extra > .tmp/versions.txt
 wp plugin list --fields=name,version,status >> .tmp/versions.txt
 wp theme list --status=active --fields=name,version >> .tmp/versions.txt
+echo "lab theme: $LAB_THEME" >> .tmp/versions.txt
 cat .tmp/versions.txt
+active="$(wp theme list --status=active --field=name | tr -d '\r')"
+if [[ "$active" != "$LAB_THEME" ]]; then
+  echo "::error::active theme is '$active', expected '$LAB_THEME'" >&2
+  exit 1
+fi
 cat .tmp/seeded.json
 curl -fsS -o /dev/null -w 'product page HTTP %{http_code}\n' "$(python3 -c 'import json;print(json.load(open(".tmp/seeded.json"))["product_url"])')"

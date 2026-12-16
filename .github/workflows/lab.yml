@@ -1,0 +1,113 @@
+name: Lab
+
+# The WooCommerce lab: WordPress + WooCommerce + one theme per matrix cell in Docker
+# Compose, Playwright tests, Lighthouse CI, interaction and CLS-trace benchmarks.
+# Runs when lab inputs change, or on demand. Results are committed from the artifact.
+on:
+  push:
+    branches: [main]
+    paths:
+      - mu-plugins/**
+      - fixtures/**
+      - tests/**
+      - benchmarks/*.mjs
+      - benchmarks/*.sh
+      - benchmarks/lighthouserc.json
+      - scripts/lab-up.sh
+      - scripts/set-variant.sh
+      - compose.yaml
+      - playwright.config.mjs
+      - package-lock.json
+      - .github/workflows/lab.yml
+  workflow_dispatch:
+    inputs:
+      lh_runs:
+        description: Lighthouse runs per variant
+        default: "15"
+      ix_runs:
+        description: Interaction runs per variant
+        default: "7"
+      trace_runs:
+        description: CLS-trace loads per variant
+        default: "5"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        theme: [storefront, ipsum]
+    env:
+      LAB_THEME: ${{ matrix.theme }}
+      LH_RUNS: ${{ inputs.lh_runs || '15' }}
+      IX_RUNS: ${{ inputs.ix_runs || '7' }}
+      TRACE_RUNS: ${{ inputs.trace_runs || '5' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pillow
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+
+      - name: Start WooCommerce lab (${{ matrix.theme }}) and seed synthetic catalog
+        run: bash scripts/lab-up.sh
+
+      - name: Playwright variant tests (before)
+        run: bash scripts/set-variant.sh before && WCPCS_VARIANT=before npx playwright test --output=test-results/before
+      - name: Playwright variant tests (after)
+        run: bash scripts/set-variant.sh after && WCPCS_VARIANT=after npx playwright test --output=test-results/after
+
+      - name: Markup check
+        run: |
+          url=$(node -p 'require("./.tmp/seeded.json").product_url')
+          bash scripts/set-variant.sh after
+          curl -fsS "$url" > .tmp/after.html
+          grep -o '<img[^>]*wp-post-image[^>]*>' .tmp/after.html | head -1
+          grep -q 'id="wcpcs-mobile-variant"' .tmp/after.html
+          grep -o '<img[^>]*wp-post-image[^>]*>' .tmp/after.html | head -1 | grep -q 'fetchpriority="high"'
+          bash scripts/set-variant.sh before
+          curl -fsS "$url" > .tmp/before.html
+          grep -o '<img[^>]*wp-post-image[^>]*>' .tmp/before.html | head -1
+          ! grep -q 'wcpcs-mobile-variant' .tmp/before.html
+
+      - name: CLS trace (which node moved, and what happened just before)
+        run: node benchmarks/cls-trace.mjs "$TRACE_RUNS"
+      - name: Lighthouse CI benchmark (interleaved, mobile, simulated throttling)
+        run: bash benchmarks/run-lighthouse.sh "$LH_RUNS"
+      - name: Interaction benchmark (layout movement during variant selection)
+        run: node benchmarks/interaction.mjs "$IX_RUNS"
+      - name: Summarize, statistics, equal-conditions gate
+        run: node benchmarks/summarize.mjs
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: benchmark-evidence-${{ matrix.theme }}
+          include-hidden-files: true
+          path: |
+            benchmarks/results/
+            .tmp/shots/
+            .tmp/lhr/
+            .tmp/cls-trace.json
+            .tmp/versions.txt
+            .tmp/seeded.json
+            .tmp/*.html
+            playwright-report/
+            test-results/
+          retention-days: 30
+
+      - name: Tear down
+        if: always()
+        run: docker compose --profile tools down -v
