@@ -10,7 +10,7 @@
     "bench:lighthouse": "bash benchmarks/run-lighthouse.sh",
     "bench:interaction": "node benchmarks/interaction.mjs",
     "summarize": "node benchmarks/summarize.mjs",
-    "test:unit": "node --test benchmarks/stats.test.mjs",
+    "test:unit": "node --test benchmarks/stats.test.mjs site/lib.test.mjs",
     "build:site": "node site/build.mjs"
   },
   "license": "MIT",

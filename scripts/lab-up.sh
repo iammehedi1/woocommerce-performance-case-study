@@ -7,6 +7,9 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 LAB_THEME="${LAB_THEME:-storefront}"
+# Pinned so a rerun measures the same code. Bump deliberately and say so in the release notes.
+WC_VERSION="${WC_VERSION:-11.3.2}"
+STOREFRONT_VERSION="${STOREFRONT_VERSION:-4.6.2}"
 
 BASE_URL="http://127.0.0.1:11000"
 wp() { docker compose run --rm -T wpcli wp "$@"; }
@@ -25,8 +28,12 @@ wp core install --url="$BASE_URL" --title="Synthetic Outfitters (lab)" \
   --admin_user=labadmin --admin_password="$(openssl rand -hex 16)" \
   --admin_email=lab@example.test --skip-email
 wp rewrite structure '/%postname%/' --hard
-wp plugin install woocommerce --activate
-if [[ "$LAB_THEME" != ipsum ]]; then wp theme install "$LAB_THEME"; fi
+wp plugin install woocommerce --version="$WC_VERSION" --activate
+# By slug, `wp theme install storefront` exits 0 without installing anything on this
+# WordPress/WP-CLI pair, so install from the wordpress.org zip URL instead.
+if [[ "$LAB_THEME" == storefront ]]; then
+  wp theme install "https://downloads.wordpress.org/theme/storefront.$STOREFRONT_VERSION.zip"
+fi
 wp theme activate "$LAB_THEME"
 wp theme list --fields=name,status,version
 wp option update woocommerce_coming_soon no
@@ -38,10 +45,12 @@ wp option update wcpcs_optimize 0
 
 wp eval-file /fixtures/seed.php
 
-wp core version --extra > .tmp/versions.txt
-wp plugin list --fields=name,version,status >> .tmp/versions.txt
-wp theme list --status=active --fields=name,version >> .tmp/versions.txt
-echo "lab theme: $LAB_THEME" >> .tmp/versions.txt
+{
+  wp core version --extra
+  wp plugin list --fields=name,version,status
+  wp theme list --status=active --fields=name,version
+  echo "lab theme: $LAB_THEME"
+} > .tmp/versions.txt
 cat .tmp/versions.txt
 active="$(wp theme list --status=active --field=name | tr -d '\r')"
 if [[ "$active" != "$LAB_THEME" ]]; then

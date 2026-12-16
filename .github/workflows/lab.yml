@@ -30,6 +30,9 @@ on:
       trace_runs:
         description: CLS-trace loads per variant
         default: "5"
+      themes:
+        description: JSON list of themes to measure
+        default: '["storefront", "ipsum"]'
 
 permissions:
   contents: read
@@ -45,7 +48,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        theme: [storefront, ipsum]
+        theme: ${{ fromJSON(inputs.themes || '["storefront", "ipsum"]') }}
     env:
       LAB_THEME: ${{ matrix.theme }}
       LH_RUNS: ${{ inputs.lh_runs || '15' }}
