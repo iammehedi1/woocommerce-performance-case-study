@@ -1,6 +1,6 @@
 # Release notes
 
-## Unreleased
+## v2.1.1: audit hardening (2026-12-17)
 
 Audit hardening pass. No benchmark numbers or committed evidence changed.
 
