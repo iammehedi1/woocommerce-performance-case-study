@@ -1,0 +1,2231 @@
+{
+  "method": "Playwright Chromium, 412x823 @1.75x, isMobile+hasTouch, no CPU or network throttling (as Lighthouse simulate collects), layout-shift + LCP observers and a DOM/event timeline registered before any page script; 2.5 s settle after networkidle",
+  "loads": [
+    {
+      "run": 1,
+      "variant": "before",
+      "cls": 0.277,
+      "shifts": [
+        {
+          "t": 278.4,
+          "value": 0.13311,
+          "hadRecentInput": true,
+          "sources": [
+            {
+              "node": "main#wp--skip-link--target > div.wp-block-columns.alignwide > div.wp-block-column.wp-block-column-is-layout-flow",
+              "prev": [
+                24,
+                699,
+                364,
+                124
+              ],
+              "curr": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "t": 386.4,
+          "value": 0.14385,
+          "hadRecentInput": true,
+          "sources": [
+            {
+              "node": "main#wp--skip-link--target > div.wp-block-columns.alignwide > div.wp-block-column.wp-block-column-is-layout-flow",
+              "prev": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "curr": [
+                24,
+                689,
+                364,
+                134
+              ]
+            }
+          ]
+        }
+      ],
+      "events": [
+        {
+          "t": 211.5,
+          "type": "img",
+          "detail": {
+            "file": "tee-main-768x768.jpg",
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image > a > img.wp-post-image"
+          }
+        },
+        {
+          "t": 211.6,
+          "type": "img",
+          "detail": {
+            "file": "tee-detail-768x768.jpg",
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image > a > img"
+          }
+        },
+        {
+          "t": 211.6,
+          "type": "img",
+          "detail": {
+            "file": "tee-back-768x768.jpg",
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image > a > img"
+          }
+        },
+        {
+          "t": 235.2,
+          "type": "img",
+          "detail": {
+            "file": "basecamp-canvas-tote-768x768.jpg",
+            "node": "li.wc-block-product.post-32 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 235.3,
+          "type": "img",
+          "detail": {
+            "file": "summit-wool-beanie-768x768.jpg",
+            "node": "li.wc-block-product.post-30 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 235.3,
+          "type": "img",
+          "detail": {
+            "file": "fieldnote-cap-768x768.jpg",
+            "node": "li.wc-block-product.post-36 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 244.3,
+          "type": "DOMContentLoaded"
+        },
+        {
+          "t": 245,
+          "type": "load"
+        },
+        {
+          "t": 273.6,
+          "type": "flexslider:viewport"
+        },
+        {
+          "t": 273.7,
+          "type": "flexslider:thumbnails",
+          "detail": {
+            "items": 3
+          }
+        },
+        {
+          "t": 281,
+          "type": "font",
+          "detail": "Manrope, Inter, Inter"
+        },
+        {
+          "t": 281,
+          "type": "img",
+          "detail": {
+            "file": "tee-main-768x768.jpg",
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img.flex-active"
+          }
+        },
+        {
+          "t": 281.1,
+          "type": "img",
+          "detail": {
+            "file": "tee-detail-768x768.jpg",
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img"
+          }
+        },
+        {
+          "t": 281.2,
+          "type": "img",
+          "detail": {
+            "file": "tee-back-768x768.jpg",
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img"
+          }
+        },
+        {
+          "t": 287.3,
+          "type": "lcp",
+          "detail": {
+            "node": "div.wp-block-group.wp-block-group-is-layout-flow > div.wp-block-group.alignfull > div.wp-block-group.is-nowrap > p.wp-block-site-title",
+            "size": 3382,
+            "url": null
+          }
+        },
+        {
+          "t": 287.3,
+          "type": "lcp",
+          "detail": {
+            "node": "main#wp--skip-link--target > div.wp-block-columns.alignwide > div.wp-block-column.wp-block-column-is-layout-flow > h1.wp-block-post-title",
+            "size": 7968,
+            "url": null
+          }
+        },
+        {
+          "t": 389.7,
+          "type": "img",
+          "detail": {
+            "file": "trail-socks-2-pack-768x768.jpg",
+            "node": "li.wc-block-product.post-34 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 472.5,
+          "type": "gallery:style",
+          "detail": "opacity: 1; transition: opacity 0.25s ease-in-out;"
+        },
+        {
+          "t": 786.3,
+          "type": "lcp",
+          "detail": {
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img.flex-active",
+            "size": 8245,
+            "url": "tee-main-768x768.jpg"
+          }
+        }
+      ],
+      "theme": [
+        "wp-theme-ipsum",
+        "theme-ipsum",
+        "theme-has-button-styles"
+      ],
+      "final": {
+        "gallery": [
+          174,
+          455
+        ],
+        "viewport": [
+          174,
+          364
+        ],
+        "thumbs": [
+          538,
+          91
+        ],
+        "addToCart": [
+          1071,
+          57
+        ],
+        "summary": [
+          689,
+          497
+        ]
+      }
+    },
+    {
+      "run": 1,
+      "variant": "after",
+      "cls": 0.1073,
+      "shifts": [
+        {
+          "t": 276.6,
+          "value": 0.02607,
+          "hadRecentInput": true,
+          "sources": [
+            {
+              "node": "main#wp--skip-link--target > div.wp-block-columns.alignwide > div.wp-block-column.wp-block-column-is-layout-flow",
+              "prev": [
+                24,
+                780,
+                364,
+                43
+              ],
+              "curr": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "t": 376.2,
+          "value": 0.08124,
+          "hadRecentInput": true,
+          "sources": [
+            {
+              "node": "div.wp-block-column.wp-block-column-is-layout-flow > div.wp-block-woocommerce-product-image-gallery > div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs",
+              "prev": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "curr": [
+                24,
+                629,
+                364,
+                91
+              ]
+            },
+            {
+              "node": "main#wp--skip-link--target > div.wp-block-columns.alignwide > div.wp-block-column.wp-block-column-is-layout-flow",
+              "prev": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "curr": [
+                24,
+                780,
+                364,
+                43
+              ]
+            }
+          ]
+        }
+      ],
+      "events": [
+        {
+          "t": 209.8,
+          "type": "img",
+          "detail": {
+            "file": "tee-main-600x600.jpg",
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image > a > img.wp-post-image"
+          }
+        },
+        {
+          "t": 210,
+          "type": "img",
+          "detail": {
+            "file": "tee-detail-600x600.jpg",
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image > a > img"
+          }
+        },
+        {
+          "t": 210,
+          "type": "img",
+          "detail": {
+            "file": "tee-back-600x600.jpg",
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image > a > img"
+          }
+        },
+        {
+          "t": 236.3,
+          "type": "img",
+          "detail": {
+            "file": "summit-wool-beanie-768x768.jpg",
+            "node": "li.wc-block-product.post-30 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 236.3,
+          "type": "img",
+          "detail": {
+            "file": "fieldnote-cap-768x768.jpg",
+            "node": "li.wc-block-product.post-36 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 236.3,
+          "type": "img",
+          "detail": {
+            "file": "basecamp-canvas-tote-768x768.jpg",
+            "node": "li.wc-block-product.post-32 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 248.7,
+          "type": "DOMContentLoaded"
+        },
+        {
+          "t": 249.3,
+          "type": "load"
+        },
+        {
+          "t": 259.1,
+          "type": "font",
+          "detail": "Manrope, Inter, Inter"
+        },
+        {
+          "t": 275.6,
+          "type": "flexslider:viewport"
+        },
+        {
+          "t": 275.6,
+          "type": "flexslider:thumbnails",
+          "detail": {
+            "items": 3
+          }
+        },
+        {
+          "t": 277.7,
+          "type": "img",
+          "detail": {
+            "file": "tee-main-600x600.jpg",
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img.flex-active"
+          }
+        },
+        {
+          "t": 277.7,
+          "type": "img",
+          "detail": {
+            "file": "tee-detail-600x600.jpg",
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img"
+          }
+        },
+        {
+          "t": 277.8,
+          "type": "img",
+          "detail": {
+            "file": "tee-back-600x600.jpg",
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img"
+          }
+        },
+        {
+          "t": 283.3,
+          "type": "lcp",
+          "detail": {
+            "node": "div.wp-block-group.wp-block-group-is-layout-flow > div.wp-block-group.alignfull > div.wp-block-group.is-nowrap > p.wp-block-site-title",
+            "size": 3382,
+            "url": null
+          }
+        },
+        {
+          "t": 284.5,
+          "type": "lcp",
+          "detail": {
+            "node": "main#wp--skip-link--target > div.wp-block-columns.alignwide > div.wp-block-column.wp-block-column-is-layout-flow > h1.wp-block-post-title",
+            "size": 7968,
+            "url": null
+          }
+        },
+        {
+          "t": 309.2,
+          "type": "lcp",
+          "detail": {
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image.flex-active-slide > a > img.wp-post-image",
+            "size": 132496,
+            "url": "tee-main-600x600.jpg"
+          }
+        },
+        {
+          "t": 381.7,
+          "type": "img",
+          "detail": {
+            "file": "trail-socks-2-pack-768x768.jpg",
+            "node": "li.wc-block-product.post-34 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 475.2,
+          "type": "gallery:style",
+          "detail": "opacity: 1; transition: opacity 0.25s ease-in-out;"
+        }
+      ],
+      "theme": [
+        "wp-theme-ipsum",
+        "theme-ipsum",
+        "theme-has-button-styles"
+      ],
+      "final": {
+        "gallery": [
+          174,
+          546
+        ],
+        "viewport": [
+          174,
+          455
+        ],
+        "thumbs": [
+          629,
+          91
+        ],
+        "addToCart": [
+          1248,
+          57
+        ],
+        "summary": [
+          780,
+          583
+        ]
+      }
+    },
+    {
+      "run": 2,
+      "variant": "after",
+      "cls": 0.1073,
+      "shifts": [
+        {
+          "t": 263.6,
+          "value": 0.02607,
+          "hadRecentInput": true,
+          "sources": [
+            {
+              "node": "main#wp--skip-link--target > div.wp-block-columns.alignwide > div.wp-block-column.wp-block-column-is-layout-flow",
+              "prev": [
+                24,
+                780,
+                364,
+                43
+              ],
+              "curr": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "t": 370.3,
+          "value": 0.08124,
+          "hadRecentInput": true,
+          "sources": [
+            {
+              "node": "div.wp-block-column.wp-block-column-is-layout-flow > div.wp-block-woocommerce-product-image-gallery > div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs",
+              "prev": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "curr": [
+                24,
+                629,
+                364,
+                91
+              ]
+            },
+            {
+              "node": "main#wp--skip-link--target > div.wp-block-columns.alignwide > div.wp-block-column.wp-block-column-is-layout-flow",
+              "prev": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "curr": [
+                24,
+                780,
+                364,
+                43
+              ]
+            }
+          ]
+        }
+      ],
+      "events": [
+        {
+          "t": 205.4,
+          "type": "img",
+          "detail": {
+            "file": "tee-main-600x600.jpg",
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image > a > img.wp-post-image"
+          }
+        },
+        {
+          "t": 205.4,
+          "type": "img",
+          "detail": {
+            "file": "tee-detail-600x600.jpg",
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image > a > img"
+          }
+        },
+        {
+          "t": 205.5,
+          "type": "img",
+          "detail": {
+            "file": "tee-back-600x600.jpg",
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image > a > img"
+          }
+        },
+        {
+          "t": 229.8,
+          "type": "img",
+          "detail": {
+            "file": "basecamp-canvas-tote-768x768.jpg",
+            "node": "li.wc-block-product.post-32 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 229.8,
+          "type": "img",
+          "detail": {
+            "file": "fieldnote-cap-768x768.jpg",
+            "node": "li.wc-block-product.post-36 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 229.8,
+          "type": "img",
+          "detail": {
+            "file": "summit-wool-beanie-768x768.jpg",
+            "node": "li.wc-block-product.post-30 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 238.7,
+          "type": "DOMContentLoaded"
+        },
+        {
+          "t": 239.6,
+          "type": "load"
+        },
+        {
+          "t": 262.4,
+          "type": "flexslider:viewport"
+        },
+        {
+          "t": 262.4,
+          "type": "flexslider:thumbnails",
+          "detail": {
+            "items": 3
+          }
+        },
+        {
+          "t": 263.3,
+          "type": "font",
+          "detail": "Manrope, Inter, Inter"
+        },
+        {
+          "t": 264.6,
+          "type": "img",
+          "detail": {
+            "file": "tee-main-600x600.jpg",
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img.flex-active"
+          }
+        },
+        {
+          "t": 264.7,
+          "type": "img",
+          "detail": {
+            "file": "tee-detail-600x600.jpg",
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img"
+          }
+        },
+        {
+          "t": 264.7,
+          "type": "img",
+          "detail": {
+            "file": "tee-back-600x600.jpg",
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img"
+          }
+        },
+        {
+          "t": 273.7,
+          "type": "lcp",
+          "detail": {
+            "node": "div.wp-block-group.wp-block-group-is-layout-flow > div.wp-block-group.alignfull > div.wp-block-group.is-nowrap > p.wp-block-site-title",
+            "size": 3382,
+            "url": null
+          }
+        },
+        {
+          "t": 273.7,
+          "type": "lcp",
+          "detail": {
+            "node": "main#wp--skip-link--target > div.wp-block-columns.alignwide > div.wp-block-column.wp-block-column-is-layout-flow > h1.wp-block-post-title",
+            "size": 7968,
+            "url": null
+          }
+        },
+        {
+          "t": 303.6,
+          "type": "lcp",
+          "detail": {
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image.flex-active-slide > a > img.wp-post-image",
+            "size": 132496,
+            "url": "tee-main-600x600.jpg"
+          }
+        },
+        {
+          "t": 375.2,
+          "type": "img",
+          "detail": {
+            "file": "trail-socks-2-pack-768x768.jpg",
+            "node": "li.wc-block-product.post-34 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 462.2,
+          "type": "gallery:style",
+          "detail": "opacity: 1; transition: opacity 0.25s ease-in-out;"
+        }
+      ],
+      "theme": [
+        "wp-theme-ipsum",
+        "theme-ipsum",
+        "theme-has-button-styles"
+      ],
+      "final": {
+        "gallery": [
+          174,
+          546
+        ],
+        "viewport": [
+          174,
+          455
+        ],
+        "thumbs": [
+          629,
+          91
+        ],
+        "addToCart": [
+          1248,
+          57
+        ],
+        "summary": [
+          780,
+          583
+        ]
+      }
+    },
+    {
+      "run": 2,
+      "variant": "before",
+      "cls": 0.277,
+      "shifts": [
+        {
+          "t": 261.4,
+          "value": 0.13311,
+          "hadRecentInput": true,
+          "sources": [
+            {
+              "node": "main#wp--skip-link--target > div.wp-block-columns.alignwide > div.wp-block-column.wp-block-column-is-layout-flow",
+              "prev": [
+                24,
+                699,
+                364,
+                124
+              ],
+              "curr": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "t": 360.4,
+          "value": 0.14385,
+          "hadRecentInput": true,
+          "sources": [
+            {
+              "node": "main#wp--skip-link--target > div.wp-block-columns.alignwide > div.wp-block-column.wp-block-column-is-layout-flow",
+              "prev": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "curr": [
+                24,
+                689,
+                364,
+                134
+              ]
+            }
+          ]
+        }
+      ],
+      "events": [
+        {
+          "t": 178.8,
+          "type": "img",
+          "detail": {
+            "file": "tee-main-768x768.jpg",
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image > a > img.wp-post-image"
+          }
+        },
+        {
+          "t": 178.8,
+          "type": "img",
+          "detail": {
+            "file": "tee-detail-768x768.jpg",
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image > a > img"
+          }
+        },
+        {
+          "t": 178.8,
+          "type": "img",
+          "detail": {
+            "file": "tee-back-768x768.jpg",
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image > a > img"
+          }
+        },
+        {
+          "t": 218.5,
+          "type": "img",
+          "detail": {
+            "file": "fieldnote-cap-768x768.jpg",
+            "node": "li.wc-block-product.post-36 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 218.5,
+          "type": "img",
+          "detail": {
+            "file": "basecamp-canvas-tote-768x768.jpg",
+            "node": "li.wc-block-product.post-32 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 218.5,
+          "type": "img",
+          "detail": {
+            "file": "summit-wool-beanie-768x768.jpg",
+            "node": "li.wc-block-product.post-30 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 228.8,
+          "type": "DOMContentLoaded"
+        },
+        {
+          "t": 229.5,
+          "type": "load"
+        },
+        {
+          "t": 256.1,
+          "type": "flexslider:viewport"
+        },
+        {
+          "t": 256.2,
+          "type": "flexslider:thumbnails",
+          "detail": {
+            "items": 3
+          }
+        },
+        {
+          "t": 260.2,
+          "type": "font",
+          "detail": "Manrope, Inter, Inter"
+        },
+        {
+          "t": 262.3,
+          "type": "img",
+          "detail": {
+            "file": "tee-main-768x768.jpg",
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img.flex-active"
+          }
+        },
+        {
+          "t": 262.4,
+          "type": "img",
+          "detail": {
+            "file": "tee-detail-768x768.jpg",
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img"
+          }
+        },
+        {
+          "t": 262.4,
+          "type": "img",
+          "detail": {
+            "file": "tee-back-768x768.jpg",
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img"
+          }
+        },
+        {
+          "t": 268.3,
+          "type": "lcp",
+          "detail": {
+            "node": "div.wp-block-group.wp-block-group-is-layout-flow > div.wp-block-group.alignfull > div.wp-block-group.is-nowrap > p.wp-block-site-title",
+            "size": 3382,
+            "url": null
+          }
+        },
+        {
+          "t": 268.4,
+          "type": "lcp",
+          "detail": {
+            "node": "main#wp--skip-link--target > div.wp-block-columns.alignwide > div.wp-block-column.wp-block-column-is-layout-flow > h1.wp-block-post-title",
+            "size": 7968,
+            "url": null
+          }
+        },
+        {
+          "t": 363.8,
+          "type": "img",
+          "detail": {
+            "file": "trail-socks-2-pack-768x768.jpg",
+            "node": "li.wc-block-product.post-34 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 455.1,
+          "type": "gallery:style",
+          "detail": "opacity: 1; transition: opacity 0.25s ease-in-out;"
+        },
+        {
+          "t": 743.7,
+          "type": "lcp",
+          "detail": {
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img.flex-active",
+            "size": 8245,
+            "url": "tee-main-768x768.jpg"
+          }
+        }
+      ],
+      "theme": [
+        "wp-theme-ipsum",
+        "theme-ipsum",
+        "theme-has-button-styles"
+      ],
+      "final": {
+        "gallery": [
+          174,
+          455
+        ],
+        "viewport": [
+          174,
+          364
+        ],
+        "thumbs": [
+          538,
+          91
+        ],
+        "addToCart": [
+          1071,
+          57
+        ],
+        "summary": [
+          689,
+          497
+        ]
+      }
+    },
+    {
+      "run": 3,
+      "variant": "before",
+      "cls": 0.277,
+      "shifts": [
+        {
+          "t": 277.2,
+          "value": 0.13311,
+          "hadRecentInput": true,
+          "sources": [
+            {
+              "node": "main#wp--skip-link--target > div.wp-block-columns.alignwide > div.wp-block-column.wp-block-column-is-layout-flow",
+              "prev": [
+                24,
+                699,
+                364,
+                124
+              ],
+              "curr": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "t": 375.8,
+          "value": 0.14385,
+          "hadRecentInput": true,
+          "sources": [
+            {
+              "node": "main#wp--skip-link--target > div.wp-block-columns.alignwide > div.wp-block-column.wp-block-column-is-layout-flow",
+              "prev": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "curr": [
+                24,
+                689,
+                364,
+                134
+              ]
+            }
+          ]
+        }
+      ],
+      "events": [
+        {
+          "t": 213.4,
+          "type": "img",
+          "detail": {
+            "file": "tee-main-768x768.jpg",
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image > a > img.wp-post-image"
+          }
+        },
+        {
+          "t": 213.4,
+          "type": "img",
+          "detail": {
+            "file": "tee-detail-768x768.jpg",
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image > a > img"
+          }
+        },
+        {
+          "t": 213.5,
+          "type": "img",
+          "detail": {
+            "file": "tee-back-768x768.jpg",
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image > a > img"
+          }
+        },
+        {
+          "t": 236.3,
+          "type": "img",
+          "detail": {
+            "file": "summit-wool-beanie-768x768.jpg",
+            "node": "li.wc-block-product.post-30 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 236.3,
+          "type": "img",
+          "detail": {
+            "file": "fieldnote-cap-768x768.jpg",
+            "node": "li.wc-block-product.post-36 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 236.3,
+          "type": "img",
+          "detail": {
+            "file": "basecamp-canvas-tote-768x768.jpg",
+            "node": "li.wc-block-product.post-32 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 244.4,
+          "type": "DOMContentLoaded"
+        },
+        {
+          "t": 245.1,
+          "type": "load"
+        },
+        {
+          "t": 254.6,
+          "type": "font",
+          "detail": "Manrope, Inter, Inter"
+        },
+        {
+          "t": 270.7,
+          "type": "flexslider:viewport"
+        },
+        {
+          "t": 270.7,
+          "type": "flexslider:thumbnails",
+          "detail": {
+            "items": 3
+          }
+        },
+        {
+          "t": 279,
+          "type": "img",
+          "detail": {
+            "file": "tee-main-768x768.jpg",
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img.flex-active"
+          }
+        },
+        {
+          "t": 279.1,
+          "type": "img",
+          "detail": {
+            "file": "tee-detail-768x768.jpg",
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img"
+          }
+        },
+        {
+          "t": 279.2,
+          "type": "img",
+          "detail": {
+            "file": "tee-back-768x768.jpg",
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img"
+          }
+        },
+        {
+          "t": 284.1,
+          "type": "lcp",
+          "detail": {
+            "node": "div.wp-block-group.wp-block-group-is-layout-flow > div.wp-block-group.alignfull > div.wp-block-group.is-nowrap > p.wp-block-site-title",
+            "size": 3382,
+            "url": null
+          }
+        },
+        {
+          "t": 284.1,
+          "type": "lcp",
+          "detail": {
+            "node": "main#wp--skip-link--target > div.wp-block-columns.alignwide > div.wp-block-column.wp-block-column-is-layout-flow > h1.wp-block-post-title",
+            "size": 7968,
+            "url": null
+          }
+        },
+        {
+          "t": 378.9,
+          "type": "img",
+          "detail": {
+            "file": "trail-socks-2-pack-768x768.jpg",
+            "node": "li.wc-block-product.post-34 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 469.2,
+          "type": "gallery:style",
+          "detail": "opacity: 1; transition: opacity 0.25s ease-in-out;"
+        },
+        {
+          "t": 775.7,
+          "type": "lcp",
+          "detail": {
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img.flex-active",
+            "size": 8245,
+            "url": "tee-main-768x768.jpg"
+          }
+        }
+      ],
+      "theme": [
+        "wp-theme-ipsum",
+        "theme-ipsum",
+        "theme-has-button-styles"
+      ],
+      "final": {
+        "gallery": [
+          174,
+          455
+        ],
+        "viewport": [
+          174,
+          364
+        ],
+        "thumbs": [
+          538,
+          91
+        ],
+        "addToCart": [
+          1071,
+          57
+        ],
+        "summary": [
+          689,
+          497
+        ]
+      }
+    },
+    {
+      "run": 3,
+      "variant": "after",
+      "cls": 0.1073,
+      "shifts": [
+        {
+          "t": 261.2,
+          "value": 0.02607,
+          "hadRecentInput": true,
+          "sources": [
+            {
+              "node": "main#wp--skip-link--target > div.wp-block-columns.alignwide > div.wp-block-column.wp-block-column-is-layout-flow",
+              "prev": [
+                24,
+                780,
+                364,
+                43
+              ],
+              "curr": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "t": 365.1,
+          "value": 0.08124,
+          "hadRecentInput": true,
+          "sources": [
+            {
+              "node": "div.wp-block-column.wp-block-column-is-layout-flow > div.wp-block-woocommerce-product-image-gallery > div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs",
+              "prev": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "curr": [
+                24,
+                629,
+                364,
+                91
+              ]
+            },
+            {
+              "node": "main#wp--skip-link--target > div.wp-block-columns.alignwide > div.wp-block-column.wp-block-column-is-layout-flow",
+              "prev": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "curr": [
+                24,
+                780,
+                364,
+                43
+              ]
+            }
+          ]
+        }
+      ],
+      "events": [
+        {
+          "t": 198.7,
+          "type": "img",
+          "detail": {
+            "file": "tee-main-600x600.jpg",
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image > a > img.wp-post-image"
+          }
+        },
+        {
+          "t": 198.9,
+          "type": "img",
+          "detail": {
+            "file": "tee-detail-600x600.jpg",
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image > a > img"
+          }
+        },
+        {
+          "t": 198.9,
+          "type": "img",
+          "detail": {
+            "file": "tee-back-600x600.jpg",
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image > a > img"
+          }
+        },
+        {
+          "t": 218.8,
+          "type": "img",
+          "detail": {
+            "file": "basecamp-canvas-tote-768x768.jpg",
+            "node": "li.wc-block-product.post-32 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 218.8,
+          "type": "img",
+          "detail": {
+            "file": "fieldnote-cap-768x768.jpg",
+            "node": "li.wc-block-product.post-36 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 218.8,
+          "type": "img",
+          "detail": {
+            "file": "summit-wool-beanie-768x768.jpg",
+            "node": "li.wc-block-product.post-30 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 229.2,
+          "type": "DOMContentLoaded"
+        },
+        {
+          "t": 234.8,
+          "type": "load"
+        },
+        {
+          "t": 260.3,
+          "type": "flexslider:viewport"
+        },
+        {
+          "t": 260.3,
+          "type": "flexslider:thumbnails",
+          "detail": {
+            "items": 3
+          }
+        },
+        {
+          "t": 262.1,
+          "type": "img",
+          "detail": {
+            "file": "tee-main-600x600.jpg",
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img.flex-active"
+          }
+        },
+        {
+          "t": 262.3,
+          "type": "img",
+          "detail": {
+            "file": "tee-detail-600x600.jpg",
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img"
+          }
+        },
+        {
+          "t": 262.3,
+          "type": "img",
+          "detail": {
+            "file": "tee-back-600x600.jpg",
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img"
+          }
+        },
+        {
+          "t": 266.9,
+          "type": "font",
+          "detail": "Manrope, Inter, Inter"
+        },
+        {
+          "t": 268,
+          "type": "lcp",
+          "detail": {
+            "node": "div.wp-block-group.wp-block-group-is-layout-flow > div.wp-block-group.alignfull > div.wp-block-group.is-nowrap > p.wp-block-site-title",
+            "size": 3382,
+            "url": null
+          }
+        },
+        {
+          "t": 298.8,
+          "type": "lcp",
+          "detail": {
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image.flex-active-slide > a > img.wp-post-image",
+            "size": 132496,
+            "url": "tee-main-600x600.jpg"
+          }
+        },
+        {
+          "t": 369.5,
+          "type": "img",
+          "detail": {
+            "file": "trail-socks-2-pack-768x768.jpg",
+            "node": "li.wc-block-product.post-34 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 460.1,
+          "type": "gallery:style",
+          "detail": "opacity: 1; transition: opacity 0.25s ease-in-out;"
+        }
+      ],
+      "theme": [
+        "wp-theme-ipsum",
+        "theme-ipsum",
+        "theme-has-button-styles"
+      ],
+      "final": {
+        "gallery": [
+          174,
+          546
+        ],
+        "viewport": [
+          174,
+          455
+        ],
+        "thumbs": [
+          629,
+          91
+        ],
+        "addToCart": [
+          1248,
+          57
+        ],
+        "summary": [
+          780,
+          583
+        ]
+      }
+    },
+    {
+      "run": 4,
+      "variant": "after",
+      "cls": 0.1073,
+      "shifts": [
+        {
+          "t": 251.3,
+          "value": 0.02607,
+          "hadRecentInput": true,
+          "sources": [
+            {
+              "node": "main#wp--skip-link--target > div.wp-block-columns.alignwide > div.wp-block-column.wp-block-column-is-layout-flow",
+              "prev": [
+                24,
+                780,
+                364,
+                43
+              ],
+              "curr": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "t": 356.9,
+          "value": 0.08124,
+          "hadRecentInput": true,
+          "sources": [
+            {
+              "node": "div.wp-block-column.wp-block-column-is-layout-flow > div.wp-block-woocommerce-product-image-gallery > div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs",
+              "prev": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "curr": [
+                24,
+                629,
+                364,
+                91
+              ]
+            },
+            {
+              "node": "main#wp--skip-link--target > div.wp-block-columns.alignwide > div.wp-block-column.wp-block-column-is-layout-flow",
+              "prev": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "curr": [
+                24,
+                780,
+                364,
+                43
+              ]
+            }
+          ]
+        }
+      ],
+      "events": [
+        {
+          "t": 196.4,
+          "type": "img",
+          "detail": {
+            "file": "tee-main-600x600.jpg",
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image > a > img.wp-post-image"
+          }
+        },
+        {
+          "t": 196.5,
+          "type": "img",
+          "detail": {
+            "file": "tee-detail-600x600.jpg",
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image > a > img"
+          }
+        },
+        {
+          "t": 196.5,
+          "type": "img",
+          "detail": {
+            "file": "tee-back-600x600.jpg",
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image > a > img"
+          }
+        },
+        {
+          "t": 219.6,
+          "type": "img",
+          "detail": {
+            "file": "basecamp-canvas-tote-768x768.jpg",
+            "node": "li.wc-block-product.post-32 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 219.7,
+          "type": "img",
+          "detail": {
+            "file": "summit-wool-beanie-768x768.jpg",
+            "node": "li.wc-block-product.post-30 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 219.8,
+          "type": "img",
+          "detail": {
+            "file": "fieldnote-cap-768x768.jpg",
+            "node": "li.wc-block-product.post-36 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 227.3,
+          "type": "DOMContentLoaded"
+        },
+        {
+          "t": 227.9,
+          "type": "load"
+        },
+        {
+          "t": 250.2,
+          "type": "flexslider:viewport"
+        },
+        {
+          "t": 250.2,
+          "type": "flexslider:thumbnails",
+          "detail": {
+            "items": 3
+          }
+        },
+        {
+          "t": 251,
+          "type": "font",
+          "detail": "Manrope, Inter, Inter"
+        },
+        {
+          "t": 252.6,
+          "type": "img",
+          "detail": {
+            "file": "tee-main-600x600.jpg",
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img.flex-active"
+          }
+        },
+        {
+          "t": 252.7,
+          "type": "img",
+          "detail": {
+            "file": "tee-detail-600x600.jpg",
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img"
+          }
+        },
+        {
+          "t": 252.7,
+          "type": "img",
+          "detail": {
+            "file": "tee-back-600x600.jpg",
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img"
+          }
+        },
+        {
+          "t": 258.8,
+          "type": "lcp",
+          "detail": {
+            "node": "div.wp-block-group.wp-block-group-is-layout-flow > div.wp-block-group.alignfull > div.wp-block-group.is-nowrap > p.wp-block-site-title",
+            "size": 3382,
+            "url": null
+          }
+        },
+        {
+          "t": 258.8,
+          "type": "lcp",
+          "detail": {
+            "node": "main#wp--skip-link--target > div.wp-block-columns.alignwide > div.wp-block-column.wp-block-column-is-layout-flow > h1.wp-block-post-title",
+            "size": 7968,
+            "url": null
+          }
+        },
+        {
+          "t": 290,
+          "type": "lcp",
+          "detail": {
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image.flex-active-slide > a > img.wp-post-image",
+            "size": 132496,
+            "url": "tee-main-600x600.jpg"
+          }
+        },
+        {
+          "t": 360.9,
+          "type": "img",
+          "detail": {
+            "file": "trail-socks-2-pack-768x768.jpg",
+            "node": "li.wc-block-product.post-34 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 450,
+          "type": "gallery:style",
+          "detail": "opacity: 1; transition: opacity 0.25s ease-in-out;"
+        }
+      ],
+      "theme": [
+        "wp-theme-ipsum",
+        "theme-ipsum",
+        "theme-has-button-styles"
+      ],
+      "final": {
+        "gallery": [
+          174,
+          546
+        ],
+        "viewport": [
+          174,
+          455
+        ],
+        "thumbs": [
+          629,
+          91
+        ],
+        "addToCart": [
+          1248,
+          57
+        ],
+        "summary": [
+          780,
+          583
+        ]
+      }
+    },
+    {
+      "run": 4,
+      "variant": "before",
+      "cls": 0.277,
+      "shifts": [
+        {
+          "t": 254.8,
+          "value": 0.13311,
+          "hadRecentInput": true,
+          "sources": [
+            {
+              "node": "main#wp--skip-link--target > div.wp-block-columns.alignwide > div.wp-block-column.wp-block-column-is-layout-flow",
+              "prev": [
+                24,
+                699,
+                364,
+                124
+              ],
+              "curr": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "t": 361.7,
+          "value": 0.14385,
+          "hadRecentInput": true,
+          "sources": [
+            {
+              "node": "main#wp--skip-link--target > div.wp-block-columns.alignwide > div.wp-block-column.wp-block-column-is-layout-flow",
+              "prev": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "curr": [
+                24,
+                689,
+                364,
+                134
+              ]
+            }
+          ]
+        }
+      ],
+      "events": [
+        {
+          "t": 195.9,
+          "type": "img",
+          "detail": {
+            "file": "tee-main-768x768.jpg",
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image > a > img.wp-post-image"
+          }
+        },
+        {
+          "t": 195.9,
+          "type": "img",
+          "detail": {
+            "file": "tee-detail-768x768.jpg",
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image > a > img"
+          }
+        },
+        {
+          "t": 196,
+          "type": "img",
+          "detail": {
+            "file": "tee-back-768x768.jpg",
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image > a > img"
+          }
+        },
+        {
+          "t": 212.9,
+          "type": "img",
+          "detail": {
+            "file": "basecamp-canvas-tote-768x768.jpg",
+            "node": "li.wc-block-product.post-32 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 219.5,
+          "type": "img",
+          "detail": {
+            "file": "summit-wool-beanie-768x768.jpg",
+            "node": "li.wc-block-product.post-30 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 219.5,
+          "type": "img",
+          "detail": {
+            "file": "fieldnote-cap-768x768.jpg",
+            "node": "li.wc-block-product.post-36 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 227.4,
+          "type": "DOMContentLoaded"
+        },
+        {
+          "t": 228.1,
+          "type": "load"
+        },
+        {
+          "t": 252.5,
+          "type": "flexslider:viewport"
+        },
+        {
+          "t": 252.6,
+          "type": "flexslider:thumbnails",
+          "detail": {
+            "items": 3
+          }
+        },
+        {
+          "t": 256.6,
+          "type": "font",
+          "detail": "Manrope, Inter, Inter"
+        },
+        {
+          "t": 257.1,
+          "type": "img",
+          "detail": {
+            "file": "tee-main-768x768.jpg",
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img.flex-active"
+          }
+        },
+        {
+          "t": 257.2,
+          "type": "img",
+          "detail": {
+            "file": "tee-detail-768x768.jpg",
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img"
+          }
+        },
+        {
+          "t": 257.2,
+          "type": "img",
+          "detail": {
+            "file": "tee-back-768x768.jpg",
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img"
+          }
+        },
+        {
+          "t": 264.3,
+          "type": "lcp",
+          "detail": {
+            "node": "div.wp-block-group.wp-block-group-is-layout-flow > div.wp-block-group.alignfull > div.wp-block-group.is-nowrap > p.wp-block-site-title",
+            "size": 3382,
+            "url": null
+          }
+        },
+        {
+          "t": 264.8,
+          "type": "lcp",
+          "detail": {
+            "node": "main#wp--skip-link--target > div.wp-block-columns.alignwide > div.wp-block-column.wp-block-column-is-layout-flow > h1.wp-block-post-title",
+            "size": 7968,
+            "url": null
+          }
+        },
+        {
+          "t": 366.2,
+          "type": "img",
+          "detail": {
+            "file": "trail-socks-2-pack-768x768.jpg",
+            "node": "li.wc-block-product.post-34 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 451.5,
+          "type": "gallery:style",
+          "detail": "opacity: 1; transition: opacity 0.25s ease-in-out;"
+        },
+        {
+          "t": 761.5,
+          "type": "lcp",
+          "detail": {
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img.flex-active",
+            "size": 8245,
+            "url": "tee-main-768x768.jpg"
+          }
+        }
+      ],
+      "theme": [
+        "wp-theme-ipsum",
+        "theme-ipsum",
+        "theme-has-button-styles"
+      ],
+      "final": {
+        "gallery": [
+          174,
+          455
+        ],
+        "viewport": [
+          174,
+          364
+        ],
+        "thumbs": [
+          538,
+          91
+        ],
+        "addToCart": [
+          1071,
+          57
+        ],
+        "summary": [
+          689,
+          497
+        ]
+      }
+    },
+    {
+      "run": 5,
+      "variant": "before",
+      "cls": 0.277,
+      "shifts": [
+        {
+          "t": 249.3,
+          "value": 0.13311,
+          "hadRecentInput": true,
+          "sources": [
+            {
+              "node": "main#wp--skip-link--target > div.wp-block-columns.alignwide > div.wp-block-column.wp-block-column-is-layout-flow",
+              "prev": [
+                24,
+                699,
+                364,
+                124
+              ],
+              "curr": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "t": 341.2,
+          "value": 0.14385,
+          "hadRecentInput": true,
+          "sources": [
+            {
+              "node": "main#wp--skip-link--target > div.wp-block-columns.alignwide > div.wp-block-column.wp-block-column-is-layout-flow",
+              "prev": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "curr": [
+                24,
+                689,
+                364,
+                134
+              ]
+            }
+          ]
+        }
+      ],
+      "events": [
+        {
+          "t": 176,
+          "type": "img",
+          "detail": {
+            "file": "tee-main-768x768.jpg",
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image > a > img.wp-post-image"
+          }
+        },
+        {
+          "t": 176.1,
+          "type": "img",
+          "detail": {
+            "file": "tee-detail-768x768.jpg",
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image > a > img"
+          }
+        },
+        {
+          "t": 176.1,
+          "type": "img",
+          "detail": {
+            "file": "tee-back-768x768.jpg",
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image > a > img"
+          }
+        },
+        {
+          "t": 211.9,
+          "type": "img",
+          "detail": {
+            "file": "basecamp-canvas-tote-768x768.jpg",
+            "node": "li.wc-block-product.post-32 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 211.9,
+          "type": "img",
+          "detail": {
+            "file": "fieldnote-cap-768x768.jpg",
+            "node": "li.wc-block-product.post-36 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 211.9,
+          "type": "img",
+          "detail": {
+            "file": "summit-wool-beanie-768x768.jpg",
+            "node": "li.wc-block-product.post-30 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 214.4,
+          "type": "DOMContentLoaded"
+        },
+        {
+          "t": 218.8,
+          "type": "load"
+        },
+        {
+          "t": 242.5,
+          "type": "flexslider:viewport"
+        },
+        {
+          "t": 242.6,
+          "type": "flexslider:thumbnails",
+          "detail": {
+            "items": 3
+          }
+        },
+        {
+          "t": 249,
+          "type": "font",
+          "detail": "Manrope, Inter, Inter"
+        },
+        {
+          "t": 250.2,
+          "type": "img",
+          "detail": {
+            "file": "tee-main-768x768.jpg",
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img.flex-active"
+          }
+        },
+        {
+          "t": 250.3,
+          "type": "img",
+          "detail": {
+            "file": "tee-detail-768x768.jpg",
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img"
+          }
+        },
+        {
+          "t": 250.3,
+          "type": "img",
+          "detail": {
+            "file": "tee-back-768x768.jpg",
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img"
+          }
+        },
+        {
+          "t": 252.4,
+          "type": "lcp",
+          "detail": {
+            "node": "div.wp-block-group.wp-block-group-is-layout-flow > div.wp-block-group.alignfull > div.wp-block-group.is-nowrap > p.wp-block-site-title",
+            "size": 3382,
+            "url": null
+          }
+        },
+        {
+          "t": 256.7,
+          "type": "lcp",
+          "detail": {
+            "node": "main#wp--skip-link--target > div.wp-block-columns.alignwide > div.wp-block-column.wp-block-column-is-layout-flow > h1.wp-block-post-title",
+            "size": 7968,
+            "url": null
+          }
+        },
+        {
+          "t": 344.4,
+          "type": "img",
+          "detail": {
+            "file": "trail-socks-2-pack-768x768.jpg",
+            "node": "li.wc-block-product.post-34 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 441.2,
+          "type": "gallery:style",
+          "detail": "opacity: 1; transition: opacity 0.25s ease-in-out;"
+        },
+        {
+          "t": 757.1,
+          "type": "lcp",
+          "detail": {
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img.flex-active",
+            "size": 8245,
+            "url": "tee-main-768x768.jpg"
+          }
+        }
+      ],
+      "theme": [
+        "wp-theme-ipsum",
+        "theme-ipsum",
+        "theme-has-button-styles"
+      ],
+      "final": {
+        "gallery": [
+          174,
+          455
+        ],
+        "viewport": [
+          174,
+          364
+        ],
+        "thumbs": [
+          538,
+          91
+        ],
+        "addToCart": [
+          1071,
+          57
+        ],
+        "summary": [
+          689,
+          497
+        ]
+      }
+    },
+    {
+      "run": 5,
+      "variant": "after",
+      "cls": 0.1073,
+      "shifts": [
+        {
+          "t": 274.1,
+          "value": 0.02607,
+          "hadRecentInput": true,
+          "sources": [
+            {
+              "node": "main#wp--skip-link--target > div.wp-block-columns.alignwide > div.wp-block-column.wp-block-column-is-layout-flow",
+              "prev": [
+                24,
+                780,
+                364,
+                43
+              ],
+              "curr": [
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "t": 380,
+          "value": 0.08124,
+          "hadRecentInput": true,
+          "sources": [
+            {
+              "node": "div.wp-block-column.wp-block-column-is-layout-flow > div.wp-block-woocommerce-product-image-gallery > div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs",
+              "prev": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "curr": [
+                24,
+                629,
+                364,
+                91
+              ]
+            },
+            {
+              "node": "main#wp--skip-link--target > div.wp-block-columns.alignwide > div.wp-block-column.wp-block-column-is-layout-flow",
+              "prev": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "curr": [
+                24,
+                780,
+                364,
+                43
+              ]
+            }
+          ]
+        }
+      ],
+      "events": [
+        {
+          "t": 216.2,
+          "type": "img",
+          "detail": {
+            "file": "tee-main-600x600.jpg",
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image > a > img.wp-post-image"
+          }
+        },
+        {
+          "t": 216.3,
+          "type": "img",
+          "detail": {
+            "file": "tee-detail-600x600.jpg",
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image > a > img"
+          }
+        },
+        {
+          "t": 216.3,
+          "type": "img",
+          "detail": {
+            "file": "tee-back-600x600.jpg",
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image > a > img"
+          }
+        },
+        {
+          "t": 239.7,
+          "type": "img",
+          "detail": {
+            "file": "basecamp-canvas-tote-768x768.jpg",
+            "node": "li.wc-block-product.post-32 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 239.7,
+          "type": "img",
+          "detail": {
+            "file": "fieldnote-cap-768x768.jpg",
+            "node": "li.wc-block-product.post-36 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 239.7,
+          "type": "img",
+          "detail": {
+            "file": "summit-wool-beanie-768x768.jpg",
+            "node": "li.wc-block-product.post-30 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 248.4,
+          "type": "DOMContentLoaded"
+        },
+        {
+          "t": 249.2,
+          "type": "load"
+        },
+        {
+          "t": 272.4,
+          "type": "flexslider:viewport"
+        },
+        {
+          "t": 272.4,
+          "type": "flexslider:thumbnails",
+          "detail": {
+            "items": 3
+          }
+        },
+        {
+          "t": 273.1,
+          "type": "font",
+          "detail": "Manrope, Inter, Inter"
+        },
+        {
+          "t": 275.7,
+          "type": "img",
+          "detail": {
+            "file": "tee-main-600x600.jpg",
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img.flex-active"
+          }
+        },
+        {
+          "t": 275.8,
+          "type": "img",
+          "detail": {
+            "file": "tee-detail-600x600.jpg",
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img"
+          }
+        },
+        {
+          "t": 275.8,
+          "type": "img",
+          "detail": {
+            "file": "tee-back-600x600.jpg",
+            "node": "div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs > li > img"
+          }
+        },
+        {
+          "t": 281.4,
+          "type": "lcp",
+          "detail": {
+            "node": "div.wp-block-group.wp-block-group-is-layout-flow > div.wp-block-group.alignfull > div.wp-block-group.is-nowrap > p.wp-block-site-title",
+            "size": 3382,
+            "url": null
+          }
+        },
+        {
+          "t": 281.7,
+          "type": "lcp",
+          "detail": {
+            "node": "main#wp--skip-link--target > div.wp-block-columns.alignwide > div.wp-block-column.wp-block-column-is-layout-flow > h1.wp-block-post-title",
+            "size": 7968,
+            "url": null
+          }
+        },
+        {
+          "t": 313.5,
+          "type": "lcp",
+          "detail": {
+            "node": "div.woocommerce-product-gallery__wrapper > div.woocommerce-product-gallery__image.flex-active-slide > a > img.wp-post-image",
+            "size": 132496,
+            "url": "tee-main-600x600.jpg"
+          }
+        },
+        {
+          "t": 384.8,
+          "type": "img",
+          "detail": {
+            "file": "trail-socks-2-pack-768x768.jpg",
+            "node": "li.wc-block-product.post-34 > div.wc-block-components-product-image.wc-block-grid__product-image > a > img.attachment-large.size-large"
+          }
+        },
+        {
+          "t": 472.3,
+          "type": "gallery:style",
+          "detail": "opacity: 1; transition: opacity 0.25s ease-in-out;"
+        }
+      ],
+      "theme": [
+        "wp-theme-ipsum",
+        "theme-ipsum",
+        "theme-has-button-styles"
+      ],
+      "final": {
+        "gallery": [
+          174,
+          546
+        ],
+        "viewport": [
+          174,
+          455
+        ],
+        "thumbs": [
+          629,
+          91
+        ],
+        "addToCart": [
+          1248,
+          57
+        ],
+        "summary": [
+          780,
+          583
+        ]
+      }
+    }
+  ]
+}

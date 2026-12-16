@@ -1,0 +1,521 @@
+{
+  "label": "Lab measurements on a synthetic WooCommerce fixture. Not field data.",
+  "theme": "storefront",
+  "generatedAt": "2026-12-16T12:07:52.113Z",
+  "environment": {
+    "runner": "GitHub Actions ubuntu26 (Linux)",
+    "ciRun": "https://github.com/iammehedi1/woocommerce-performance-case-study/actions/runs/49790536781",
+    "commit": "cf5818c9bd9bb65786ba35d5a2a78450b256751b",
+    "lighthouseVersion": "13.6.0",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "benchmarkIndexMedian": 2493,
+    "stack": [
+      "WordPress version: 7.2",
+      "Database revision: 64486",
+      "TinyMCE version:   4.9110 (49110-20250317)",
+      "Package language:  en_US",
+      "name\tversion\tstatus",
+      "akismet\t5.7.2\tinactive",
+      "hello\t1.7.2\tinactive",
+      "woocommerce\t11.3.2\tactive",
+      "wcpcs-mobile-variant\t\tmust-use",
+      "name\tversion",
+      "storefront\t4.6.2",
+      "lab theme: storefront"
+    ]
+  },
+  "lighthouse": {
+    "tool": "Lighthouse CI (lhci collect), interleaved before/after rounds",
+    "runsPerVariant": 15,
+    "formFactor": "mobile",
+    "viewport": {
+      "mobile": true,
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75,
+      "disabled": false
+    },
+    "throttlingMethod": "simulate",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.56,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "medians": {
+      "before": {
+        "score": 85,
+        "fcpMs": 1848.2389,
+        "lcpMs": 3770.5693,
+        "cls": 0.108,
+        "tbtMs": 9,
+        "siMs": 2039.1926,
+        "totalKiB": 1197.4932,
+        "imageKiB": 894.2832,
+        "requests": 48,
+        "observedLcpMs": 325,
+        "observedCls": 0.108
+      },
+      "after": {
+        "score": 85,
+        "fcpMs": 1806.6946,
+        "lcpMs": 3844.7645,
+        "cls": 0.1037,
+        "tbtMs": 11,
+        "siMs": 1806.6946,
+        "totalKiB": 572.1084,
+        "imageKiB": 268.4717,
+        "requests": 47,
+        "observedLcpMs": 304,
+        "observedCls": 0.1037
+      }
+    },
+    "deltaPct": {
+      "score": 0,
+      "fcpMs": -2.2,
+      "lcpMs": 2,
+      "cls": -4,
+      "tbtMs": 22.2,
+      "siMs": -11.4,
+      "totalKiB": -52.2,
+      "imageKiB": -70,
+      "requests": -2.1,
+      "observedLcpMs": -6.5,
+      "observedCls": -4
+    },
+    "distributions": {
+      "before": {
+        "score": {
+          "median": 85,
+          "q1": 84,
+          "q3": 85,
+          "min": 82,
+          "max": 85
+        },
+        "fcpMs": {
+          "median": 1848.23895,
+          "q1": 1804.9608000000003,
+          "q3": 1849.7055500000001,
+          "min": 1803.4743000000003,
+          "max": 1908.299
+        },
+        "lcpMs": {
+          "median": 3770.569349999999,
+          "q1": 3769.6181999999994,
+          "q3": 3771.365849999999,
+          "min": 3767.5325000000003,
+          "max": 3776.637149999999
+        },
+        "cls": {
+          "median": 0.10804406979563376,
+          "q1": 0.10804406979563376,
+          "q3": 0.10804406979563376,
+          "min": 0,
+          "max": 0.10804406979563376
+        },
+        "tbtMs": {
+          "median": 9,
+          "q1": 5,
+          "q3": 10,
+          "min": 0,
+          "max": 271.29349999999977
+        },
+        "siMs": {
+          "median": 2039.1925519837507,
+          "q1": 1982.3262272121463,
+          "q3": 2097.4370411420196,
+          "min": 1936.6832393474115,
+          "max": 2612.800595247045
+        },
+        "totalKiB": {
+          "median": 1197.4931640625,
+          "q1": 1197.04736328125,
+          "q3": 1197.78369140625,
+          "min": 1197.04296875,
+          "max": 1198.544921875
+        },
+        "imageKiB": {
+          "median": 894.283203125,
+          "q1": 893.8212890625,
+          "q3": 894.5908203125,
+          "min": 893.8212890625,
+          "max": 895.361328125
+        },
+        "requests": {
+          "median": 48,
+          "q1": 48,
+          "q3": 48,
+          "min": 48,
+          "max": 48
+        },
+        "observedLcpMs": {
+          "median": 325,
+          "q1": 301,
+          "q3": 331.5,
+          "min": 290,
+          "max": 682
+        },
+        "observedCls": {
+          "median": 0.10804406979563376,
+          "q1": 0.10804406979563376,
+          "q3": 0.10804406979563376,
+          "min": 0,
+          "max": 0.10804406979563376
+        }
+      },
+      "after": {
+        "score": {
+          "median": 85,
+          "q1": 85,
+          "q3": 85,
+          "min": 85,
+          "max": 89
+        },
+        "fcpMs": {
+          "median": 1806.6946499999997,
+          "q1": 1805.9328,
+          "q3": 1826.159225,
+          "min": 1805.4025500000007,
+          "max": 1860.47655
+        },
+        "lcpMs": {
+          "median": 3844.76445,
+          "q1": 3836.9259250000014,
+          "q3": 3845.371225,
+          "min": 3255.4859,
+          "max": 3846.289450000001
+        },
+        "cls": {
+          "median": 0.10372645368597098,
+          "q1": 0.10372645368597098,
+          "q3": 0.10372645368597098,
+          "min": 0.010095678295426036,
+          "max": 0.10372645368597098
+        },
+        "tbtMs": {
+          "median": 11,
+          "q1": 7,
+          "q3": 13.5,
+          "min": 0,
+          "max": 19
+        },
+        "siMs": {
+          "median": 1806.6946499999997,
+          "q1": 1805.9328,
+          "q3": 1826.159225,
+          "min": 1805.4025500000007,
+          "max": 1860.47655
+        },
+        "totalKiB": {
+          "median": 572.1083984375,
+          "q1": 571.81787109375,
+          "q3": 572.8681640625,
+          "min": 571.369140625,
+          "max": 572.8701171875
+        },
+        "imageKiB": {
+          "median": 268.4716796875,
+          "q1": 268.1640625,
+          "q3": 269.2421875,
+          "min": 267.7021484375,
+          "max": 269.2421875
+        },
+        "requests": {
+          "median": 47,
+          "q1": 47,
+          "q3": 47,
+          "min": 47,
+          "max": 47
+        },
+        "observedLcpMs": {
+          "median": 304,
+          "q1": 285,
+          "q3": 337.5,
+          "min": 274,
+          "max": 399
+        },
+        "observedCls": {
+          "median": 0.10372645368597098,
+          "q1": 0.10372645368597098,
+          "q3": 0.10372645368597098,
+          "min": 0.010095678295426036,
+          "max": 0.10372645368597098
+        }
+      }
+    },
+    "tests": {
+      "score": {
+        "diff": 0,
+        "ciLo": 0,
+        "ciHi": 1,
+        "p": 0.004221801280166342,
+        "U": 58.5,
+        "test": "normal approximation, tie-corrected",
+        "probBeforeGreater": 0.26
+      },
+      "fcpMs": {
+        "diff": -41.54430000000025,
+        "ciLo": -43.35059999999976,
+        "ciHi": 2.0794499999997242,
+        "p": 0.5392985395846969,
+        "U": 128,
+        "test": "exact",
+        "probBeforeGreater": 0.5688888888888889
+      },
+      "lcpMs": {
+        "diff": 74.19510000000128,
+        "ciLo": 70.6484000000014,
+        "ciHi": 75.30269999999928,
+        "p": 0.0005777812847961984,
+        "U": 33,
+        "test": "exact",
+        "probBeforeGreater": 0.14666666666666667
+      },
+      "cls": {
+        "diff": -0.004317616109662775,
+        "ciLo": -0.004317616109662775,
+        "ciHi": -0.004317616109662775,
+        "p": 0.000006638345836608669,
+        "U": 210,
+        "test": "normal approximation, tie-corrected",
+        "probBeforeGreater": 0.9333333333333333
+      },
+      "tbtMs": {
+        "diff": 2,
+        "ciLo": -2,
+        "ciHi": 7,
+        "p": 0.16302899327089995,
+        "U": 78.5,
+        "test": "normal approximation, tie-corrected",
+        "probBeforeGreater": 0.3488888888888889
+      },
+      "siMs": {
+        "diff": -232.49790198375104,
+        "ciLo": -300.89155702054404,
+        "ciHi": -165.5846797979275,
+        "p": 1.28934500757877e-8,
+        "U": 225,
+        "test": "exact",
+        "probBeforeGreater": 1
+      },
+      "totalKiB": {
+        "diff": -625.384765625,
+        "ciLo": -625.9599609375,
+        "ciHi": -624.6240234375,
+        "p": 0.000003294804662143704,
+        "U": 225,
+        "test": "normal approximation, tie-corrected",
+        "probBeforeGreater": 1
+      },
+      "imageKiB": {
+        "diff": -625.8115234375,
+        "ciLo": -626.4267578125,
+        "ciHi": -625.041015625,
+        "p": 0.000002748085464047429,
+        "U": 225,
+        "test": "normal approximation, tie-corrected",
+        "probBeforeGreater": 1
+      },
+      "requests": {
+        "diff": -1,
+        "ciLo": -1,
+        "ciHi": -1,
+        "p": 8.283852921607524e-8,
+        "U": 225,
+        "test": "normal approximation, tie-corrected",
+        "probBeforeGreater": 1
+      },
+      "observedLcpMs": {
+        "diff": -21,
+        "ciLo": -41,
+        "ciHi": 35,
+        "p": 0.2538056523301602,
+        "U": 140.5,
+        "test": "normal approximation, tie-corrected",
+        "probBeforeGreater": 0.6244444444444445
+      },
+      "observedCls": {
+        "diff": -0.004317616109662775,
+        "ciLo": -0.004317616109662775,
+        "ciHi": -0.004317616109662775,
+        "p": 0.000006638345836608669,
+        "U": 210,
+        "test": "normal approximation, tie-corrected",
+        "probBeforeGreater": 0.9333333333333333
+      }
+    },
+    "statsMethod": "Bootstrap 95% interval of median(after) - median(before), 10,000 resamples, seed 20261216; two-sided Mann-Whitney U (exact without ties, else tie-corrected normal approximation).",
+    "filmstrip": {
+      "before": {
+        "run": "run-5.json",
+        "frames": [
+          {
+            "file": "before-00.jpg",
+            "timingMs": 375
+          },
+          {
+            "file": "before-01.jpg",
+            "timingMs": 750
+          },
+          {
+            "file": "before-02.jpg",
+            "timingMs": 1125
+          },
+          {
+            "file": "before-03.jpg",
+            "timingMs": 1500
+          },
+          {
+            "file": "before-04.jpg",
+            "timingMs": 1875
+          },
+          {
+            "file": "before-05.jpg",
+            "timingMs": 2250
+          },
+          {
+            "file": "before-06.jpg",
+            "timingMs": 2625
+          },
+          {
+            "file": "before-07.jpg",
+            "timingMs": 3000
+          }
+        ]
+      },
+      "after": {
+        "run": "run-5.json",
+        "frames": [
+          {
+            "file": "after-00.jpg",
+            "timingMs": 375
+          },
+          {
+            "file": "after-01.jpg",
+            "timingMs": 750
+          },
+          {
+            "file": "after-02.jpg",
+            "timingMs": 1125
+          },
+          {
+            "file": "after-03.jpg",
+            "timingMs": 1500
+          },
+          {
+            "file": "after-04.jpg",
+            "timingMs": 1875
+          },
+          {
+            "file": "after-05.jpg",
+            "timingMs": 2250
+          },
+          {
+            "file": "after-06.jpg",
+            "timingMs": 2625
+          },
+          {
+            "file": "after-07.jpg",
+            "timingMs": 3000
+          }
+        ]
+      }
+    }
+  },
+  "interaction": {
+    "method": "Playwright, Chromium, 412x823 @1.75x, isMobile+hasTouch, CPU 4x via CDP, no network throttle; tap select then choose option; 2s settle",
+    "selection": {
+      "size": "m",
+      "color": "teal",
+      "variation_id": 21
+    },
+    "runsPerVariant": 7,
+    "medians": {
+      "before": {
+        "shiftTotal": 0.1159,
+        "addToCartMovedPx": 133.5,
+        "imageBoxHeightChangePx": 91.7
+      },
+      "after": {
+        "shiftTotal": 0,
+        "addToCartMovedPx": 0,
+        "imageBoxHeightChangePx": 0
+      }
+    },
+    "tests": {
+      "shiftTotal": {
+        "diff": -0.1159,
+        "ciLo": -0.116,
+        "ciHi": -0.1158,
+        "p": 0.0010122752067251582,
+        "U": 49,
+        "test": "normal approximation, tie-corrected",
+        "probBeforeGreater": 1
+      },
+      "addToCartMovedPx": {
+        "diff": -133.5,
+        "ciLo": -133.5,
+        "ciHi": -133.5,
+        "p": 0.00041256229819488106,
+        "U": 49,
+        "test": "normal approximation, tie-corrected",
+        "probBeforeGreater": 1
+      },
+      "imageBoxHeightChangePx": {
+        "diff": -91.7,
+        "ciLo": -91.7,
+        "ciHi": -91.7,
+        "p": 0.00041256229819488106,
+        "U": 49,
+        "test": "normal approximation, tie-corrected",
+        "probBeforeGreater": 1
+      }
+    }
+  },
+  "clsTrace": {
+    "method": "Playwright Chromium, 412x823 @1.75x, isMobile+hasTouch, no CPU or network throttling (as Lighthouse simulate collects), layout-shift + LCP observers and a DOM/event timeline registered before any page script; 2.5 s settle after networkidle",
+    "loadsPerVariant": 5,
+    "medianCls": {
+      "before": 0.1081,
+      "after": 0.1038
+    },
+    "attribution": {
+      "before": [
+        {
+          "node": "div#product-13 > div.summary.entry-summary",
+          "total": 0.1079,
+          "entries": 5
+        },
+        {
+          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
+          "total": 0.0002,
+          "entries": 10
+        }
+      ],
+      "after": [
+        {
+          "node": "div#product-13 > div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs",
+          "total": 0.0939,
+          "entries": 5
+        },
+        {
+          "node": "div#product-13 > div.summary.entry-summary",
+          "total": 0.0078,
+          "entries": 4
+        },
+        {
+          "node": "button#site-navigation-menu-toggle",
+          "total": 0.004,
+          "entries": 1
+        },
+        {
+          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
+          "total": 0.0002,
+          "entries": 10
+        }
+      ]
+    }
+  }
+}

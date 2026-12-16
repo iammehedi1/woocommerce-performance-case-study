@@ -1,0 +1,2354 @@
+{
+  "before": [
+    {
+      "file": "run-1.json",
+      "score": 70,
+      "fcpMs": 2256.0722000000005,
+      "lcpMs": 9081.072200000002,
+      "cls": 0,
+      "tbtMs": 186,
+      "siMs": 2587.7877081091524,
+      "totalKiB": 1917.28125,
+      "imageKiB": 943.9111328125,
+      "requests": 56,
+      "observedLcpMs": 1001,
+      "observedCls": 0,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9I",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": []
+    },
+    {
+      "file": "run-2.json",
+      "score": 59,
+      "fcpMs": 2256.487,
+      "lcpMs": 9081.487000000001,
+      "cls": 0.2769644563460699,
+      "tbtMs": 0,
+      "siMs": 2442.1445171448704,
+      "totalKiB": 1917.28125,
+      "imageKiB": 943.9111328125,
+      "requests": 56,
+      "observedLcpMs": 808,
+      "observedCls": 0.2769644563460699,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9I",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1438,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            689,
+            364,
+            497
+          ],
+          "causes": []
+        },
+        {
+          "score": 0.1331,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            689,
+            364,
+            497
+          ],
+          "causes": []
+        }
+      ]
+    },
+    {
+      "file": "run-3.json",
+      "score": 59,
+      "fcpMs": 2256.6546,
+      "lcpMs": 9081.654599999998,
+      "cls": 0.2769644563460699,
+      "tbtMs": 11,
+      "siMs": 2478.0144663754672,
+      "totalKiB": 1917.28125,
+      "imageKiB": 943.9111328125,
+      "requests": 56,
+      "observedLcpMs": 795,
+      "observedCls": 0.2769644563460699,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9I",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1438,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            689,
+            364,
+            497
+          ],
+          "causes": []
+        },
+        {
+          "score": 0.1331,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            689,
+            364,
+            497
+          ],
+          "causes": []
+        }
+      ]
+    },
+    {
+      "file": "run-4.json",
+      "score": 59,
+      "fcpMs": 2255.1334,
+      "lcpMs": 9080.133399999999,
+      "cls": 0.2769644563460699,
+      "tbtMs": 0,
+      "siMs": 2511.279198484584,
+      "totalKiB": 1917.2822265625,
+      "imageKiB": 943.9111328125,
+      "requests": 56,
+      "observedLcpMs": 827,
+      "observedCls": 0.2769644563460699,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9I",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1438,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            689,
+            364,
+            497
+          ],
+          "causes": []
+        },
+        {
+          "score": 0.1331,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            689,
+            364,
+            497
+          ],
+          "causes": []
+        }
+      ]
+    },
+    {
+      "file": "run-5.json",
+      "score": 59,
+      "fcpMs": 2106.0632000000005,
+      "lcpMs": 9081.063199999999,
+      "cls": 0.2769644563460699,
+      "tbtMs": 10,
+      "siMs": 2453.445250702771,
+      "totalKiB": 1917.28125,
+      "imageKiB": 943.9111328125,
+      "requests": 56,
+      "observedLcpMs": 796,
+      "observedCls": 0.2769644563460699,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9I",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1438,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            689,
+            364,
+            497
+          ],
+          "causes": []
+        },
+        {
+          "score": 0.1331,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            689,
+            364,
+            497
+          ],
+          "causes": []
+        }
+      ]
+    },
+    {
+      "file": "run-6.json",
+      "score": 59,
+      "fcpMs": 2257.6867999999995,
+      "lcpMs": 9082.686800000001,
+      "cls": 0.2769644563460699,
+      "tbtMs": 0,
+      "siMs": 2484.8380656428158,
+      "totalKiB": 1917.2802734375,
+      "imageKiB": 943.9111328125,
+      "requests": 56,
+      "observedLcpMs": 808,
+      "observedCls": 0.2769644563460699,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9I",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1438,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            689,
+            364,
+            497
+          ],
+          "causes": []
+        },
+        {
+          "score": 0.1331,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            689,
+            364,
+            497
+          ],
+          "causes": []
+        }
+      ]
+    },
+    {
+      "file": "run-7.json",
+      "score": 59,
+      "fcpMs": 2256.9276,
+      "lcpMs": 9081.927599999999,
+      "cls": 0.2769644563460699,
+      "tbtMs": 0,
+      "siMs": 2489.408741045565,
+      "totalKiB": 1917.28125,
+      "imageKiB": 943.9111328125,
+      "requests": 56,
+      "observedLcpMs": 805,
+      "observedCls": 0.2769644563460699,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9I",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1438,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            689,
+            364,
+            497
+          ],
+          "causes": []
+        },
+        {
+          "score": 0.1331,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            689,
+            364,
+            497
+          ],
+          "causes": []
+        }
+      ]
+    },
+    {
+      "file": "run-8.json",
+      "score": 59,
+      "fcpMs": 2255.091,
+      "lcpMs": 9080.091000000002,
+      "cls": 0.2769644563460699,
+      "tbtMs": 1,
+      "siMs": 2418.775705770207,
+      "totalKiB": 1917.28125,
+      "imageKiB": 943.9111328125,
+      "requests": 56,
+      "observedLcpMs": 778,
+      "observedCls": 0.2769644563460699,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9I",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1438,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            689,
+            364,
+            497
+          ],
+          "causes": []
+        },
+        {
+          "score": 0.1331,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            689,
+            364,
+            497
+          ],
+          "causes": []
+        }
+      ]
+    },
+    {
+      "file": "run-9.json",
+      "score": 59,
+      "fcpMs": 2255.21,
+      "lcpMs": 9080.21,
+      "cls": 0.2769644563460699,
+      "tbtMs": 0,
+      "siMs": 2474.9850510163005,
+      "totalKiB": 1917.28125,
+      "imageKiB": 943.9111328125,
+      "requests": 56,
+      "observedLcpMs": 810,
+      "observedCls": 0.2769644563460699,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9I",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1438,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            689,
+            364,
+            497
+          ],
+          "causes": []
+        },
+        {
+          "score": 0.1331,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            689,
+            364,
+            497
+          ],
+          "causes": []
+        }
+      ]
+    },
+    {
+      "file": "run-10.json",
+      "score": 59,
+      "fcpMs": 2256.6530000000002,
+      "lcpMs": 9081.653000000002,
+      "cls": 0.2769644563460699,
+      "tbtMs": 1,
+      "siMs": 2430.3439287988735,
+      "totalKiB": 1917.2822265625,
+      "imageKiB": 943.9111328125,
+      "requests": 56,
+      "observedLcpMs": 763,
+      "observedCls": 0.2769644563460699,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9I",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1438,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            689,
+            364,
+            497
+          ],
+          "causes": []
+        },
+        {
+          "score": 0.1331,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            689,
+            364,
+            497
+          ],
+          "causes": []
+        }
+      ]
+    },
+    {
+      "file": "run-11.json",
+      "score": 59,
+      "fcpMs": 2257.0914,
+      "lcpMs": 9082.091400000001,
+      "cls": 0.2769644563460699,
+      "tbtMs": 6,
+      "siMs": 2444.119513946404,
+      "totalKiB": 1917.28125,
+      "imageKiB": 943.9111328125,
+      "requests": 56,
+      "observedLcpMs": 767,
+      "observedCls": 0.2769644563460699,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9I",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1438,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            689,
+            364,
+            497
+          ],
+          "causes": []
+        },
+        {
+          "score": 0.1331,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            689,
+            364,
+            497
+          ],
+          "causes": [
+            {
+              "cause": "Web font loaded",
+              "extra": "http://127.0.0.1:11000/wp-content/themes/ipsum/assets/fonts/inter/inter-var-italic.woff2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "run-12.json",
+      "score": 59,
+      "fcpMs": 2257.1085999999996,
+      "lcpMs": 9082.1086,
+      "cls": 0.2769644563460699,
+      "tbtMs": 6,
+      "siMs": 2452.3927049597282,
+      "totalKiB": 1917.2822265625,
+      "imageKiB": 943.9111328125,
+      "requests": 56,
+      "observedLcpMs": 778,
+      "observedCls": 0.2769644563460699,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9I",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1438,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            689,
+            364,
+            497
+          ],
+          "causes": []
+        },
+        {
+          "score": 0.1331,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            689,
+            364,
+            497
+          ],
+          "causes": []
+        }
+      ]
+    },
+    {
+      "file": "run-13.json",
+      "score": 59,
+      "fcpMs": 2256.1189999999997,
+      "lcpMs": 9081.119,
+      "cls": 0.2769644563460699,
+      "tbtMs": 0,
+      "siMs": 2492.7172865726943,
+      "totalKiB": 1917.28125,
+      "imageKiB": 943.9111328125,
+      "requests": 56,
+      "observedLcpMs": 818,
+      "observedCls": 0.2769644563460699,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9I",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1438,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            689,
+            364,
+            497
+          ],
+          "causes": []
+        },
+        {
+          "score": 0.1331,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            689,
+            364,
+            497
+          ],
+          "causes": []
+        }
+      ]
+    },
+    {
+      "file": "run-14.json",
+      "score": 59,
+      "fcpMs": 2255.5658,
+      "lcpMs": 9080.5658,
+      "cls": 0.2769644563460699,
+      "tbtMs": 0,
+      "siMs": 2470.425240058799,
+      "totalKiB": 1917.28125,
+      "imageKiB": 943.9111328125,
+      "requests": 56,
+      "observedLcpMs": 798,
+      "observedCls": 0.2769644563460699,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9I",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1438,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            689,
+            364,
+            497
+          ],
+          "causes": []
+        },
+        {
+          "score": 0.1331,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            689,
+            364,
+            497
+          ],
+          "causes": []
+        }
+      ]
+    },
+    {
+      "file": "run-15.json",
+      "score": 59,
+      "fcpMs": 2257.8584,
+      "lcpMs": 9082.858400000001,
+      "cls": 0.2769644563460699,
+      "tbtMs": 0,
+      "siMs": 2448.6968327175,
+      "totalKiB": 1917.2802734375,
+      "imageKiB": 943.9111328125,
+      "requests": 56,
+      "observedLcpMs": 775,
+      "observedCls": 0.2769644563460699,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9I",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1438,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            689,
+            364,
+            497
+          ],
+          "causes": []
+        },
+        {
+          "score": 0.1331,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            689,
+            364,
+            497
+          ],
+          "causes": []
+        }
+      ]
+    }
+  ],
+  "after": [
+    {
+      "file": "run-1.json",
+      "score": 71,
+      "fcpMs": 2108.2034,
+      "lcpMs": 7958.2033999999985,
+      "cls": 0.10731018980400556,
+      "tbtMs": 0,
+      "siMs": 2108.2034,
+      "totalKiB": 1249.908203125,
+      "imageKiB": 276.123046875,
+      "requests": 55,
+      "observedLcpMs": 347,
+      "observedCls": 0.10731018980400556,
+      "images": [
+        {
+          "file": "tee-main-600x600.jpg",
+          "kib": 26
+        },
+        {
+          "file": "tee-detail-600x600.jpg",
+          "kib": 27.2
+        },
+        {
+          "file": "tee-back-600x600.jpg",
+          "kib": 25.3
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9I",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.0812,
+          "node": "div.wp-block-column > div.wp-block-woocommerce-product-image-gallery > div.woocommerce-product-gallery > ol.flex-control-nav",
+          "label": "Synthetic placeholder photo: tee main",
+          "snippet": "<ol class=\"flex-control-nav flex-control-thumbs\">",
+          "rect": [
+            24,
+            629,
+            364,
+            91
+          ],
+          "causes": []
+        },
+        {
+          "score": 0.0261,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            780,
+            364,
+            583
+          ],
+          "causes": []
+        }
+      ]
+    },
+    {
+      "file": "run-2.json",
+      "score": 70,
+      "fcpMs": 2256.5707999999995,
+      "lcpMs": 7956.5707999999995,
+      "cls": 0.10731018980400556,
+      "tbtMs": 0,
+      "siMs": 2256.5707999999995,
+      "totalKiB": 1249.908203125,
+      "imageKiB": 276.123046875,
+      "requests": 55,
+      "observedLcpMs": 324,
+      "observedCls": 0.10731018980400556,
+      "images": [
+        {
+          "file": "tee-main-600x600.jpg",
+          "kib": 26
+        },
+        {
+          "file": "tee-detail-600x600.jpg",
+          "kib": 27.2
+        },
+        {
+          "file": "tee-back-600x600.jpg",
+          "kib": 25.3
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9I",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.0812,
+          "node": "div.wp-block-column > div.wp-block-woocommerce-product-image-gallery > div.woocommerce-product-gallery > ol.flex-control-nav",
+          "label": "Synthetic placeholder photo: tee main",
+          "snippet": "<ol class=\"flex-control-nav flex-control-thumbs\">",
+          "rect": [
+            24,
+            629,
+            364,
+            91
+          ],
+          "causes": []
+        },
+        {
+          "score": 0.0261,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            780,
+            364,
+            583
+          ],
+          "causes": []
+        }
+      ]
+    },
+    {
+      "file": "run-3.json",
+      "score": 70,
+      "fcpMs": 2258.354,
+      "lcpMs": 7958.353999999999,
+      "cls": 0.10731018980400556,
+      "tbtMs": 1,
+      "siMs": 2258.354,
+      "totalKiB": 1249.908203125,
+      "imageKiB": 276.123046875,
+      "requests": 55,
+      "observedLcpMs": 378,
+      "observedCls": 0.10731018980400556,
+      "images": [
+        {
+          "file": "tee-main-600x600.jpg",
+          "kib": 26
+        },
+        {
+          "file": "tee-detail-600x600.jpg",
+          "kib": 27.2
+        },
+        {
+          "file": "tee-back-600x600.jpg",
+          "kib": 25.3
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9I",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.0812,
+          "node": "div.wp-block-column > div.wp-block-woocommerce-product-image-gallery > div.woocommerce-product-gallery > ol.flex-control-nav",
+          "label": "Synthetic placeholder photo: tee main",
+          "snippet": "<ol class=\"flex-control-nav flex-control-thumbs\">",
+          "rect": [
+            24,
+            629,
+            364,
+            91
+          ],
+          "causes": []
+        },
+        {
+          "score": 0.0261,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            780,
+            364,
+            583
+          ],
+          "causes": []
+        }
+      ]
+    },
+    {
+      "file": "run-4.json",
+      "score": 70,
+      "fcpMs": 2256.0366,
+      "lcpMs": 7956.0366,
+      "cls": 0.10731018980400556,
+      "tbtMs": 0,
+      "siMs": 2256.0366,
+      "totalKiB": 1249.9091796875,
+      "imageKiB": 276.123046875,
+      "requests": 55,
+      "observedLcpMs": 358,
+      "observedCls": 0.10731018980400556,
+      "images": [
+        {
+          "file": "tee-main-600x600.jpg",
+          "kib": 26
+        },
+        {
+          "file": "tee-detail-600x600.jpg",
+          "kib": 27.2
+        },
+        {
+          "file": "tee-back-600x600.jpg",
+          "kib": 25.3
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9I",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.0812,
+          "node": "div.wp-block-column > div.wp-block-woocommerce-product-image-gallery > div.woocommerce-product-gallery > ol.flex-control-nav",
+          "label": "Synthetic placeholder photo: tee main",
+          "snippet": "<ol class=\"flex-control-nav flex-control-thumbs\">",
+          "rect": [
+            24,
+            629,
+            364,
+            91
+          ],
+          "causes": []
+        },
+        {
+          "score": 0.0261,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            780,
+            364,
+            583
+          ],
+          "causes": []
+        }
+      ]
+    },
+    {
+      "file": "run-5.json",
+      "score": 70,
+      "fcpMs": 2255.4408,
+      "lcpMs": 7955.4408,
+      "cls": 0.10731018980400556,
+      "tbtMs": 0,
+      "siMs": 2255.4408,
+      "totalKiB": 1249.908203125,
+      "imageKiB": 276.123046875,
+      "requests": 55,
+      "observedLcpMs": 338,
+      "observedCls": 0.10731018980400556,
+      "images": [
+        {
+          "file": "tee-main-600x600.jpg",
+          "kib": 26
+        },
+        {
+          "file": "tee-detail-600x600.jpg",
+          "kib": 27.2
+        },
+        {
+          "file": "tee-back-600x600.jpg",
+          "kib": 25.3
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9I",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.0812,
+          "node": "div.wp-block-column > div.wp-block-woocommerce-product-image-gallery > div.woocommerce-product-gallery > ol.flex-control-nav",
+          "label": "Synthetic placeholder photo: tee main",
+          "snippet": "<ol class=\"flex-control-nav flex-control-thumbs\">",
+          "rect": [
+            24,
+            629,
+            364,
+            91
+          ],
+          "causes": []
+        },
+        {
+          "score": 0.0261,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            780,
+            364,
+            583
+          ],
+          "causes": []
+        }
+      ]
+    },
+    {
+      "file": "run-6.json",
+      "score": 75,
+      "fcpMs": 2254.5447999999997,
+      "lcpMs": 5404.544799999999,
+      "cls": 0.10731018980400556,
+      "tbtMs": 0,
+      "siMs": 2254.5447999999997,
+      "totalKiB": 1249.908203125,
+      "imageKiB": 276.123046875,
+      "requests": 55,
+      "observedLcpMs": 251,
+      "observedCls": 0.10731018980400556,
+      "images": [
+        {
+          "file": "tee-main-600x600.jpg",
+          "kib": 26
+        },
+        {
+          "file": "tee-detail-600x600.jpg",
+          "kib": 27.2
+        },
+        {
+          "file": "tee-back-600x600.jpg",
+          "kib": 25.3
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9I",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.0812,
+          "node": "div.wp-block-column > div.wp-block-woocommerce-product-image-gallery > div.woocommerce-product-gallery > ol.flex-control-nav",
+          "label": "Synthetic placeholder photo: tee main",
+          "snippet": "<ol class=\"flex-control-nav flex-control-thumbs\">",
+          "rect": [
+            24,
+            629,
+            364,
+            91
+          ],
+          "causes": []
+        },
+        {
+          "score": 0.0261,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            780,
+            364,
+            583
+          ],
+          "causes": []
+        }
+      ]
+    },
+    {
+      "file": "run-7.json",
+      "score": 70,
+      "fcpMs": 2257.8199999999997,
+      "lcpMs": 7957.82,
+      "cls": 0.10731018980400556,
+      "tbtMs": 2,
+      "siMs": 2257.8199999999997,
+      "totalKiB": 1249.908203125,
+      "imageKiB": 276.123046875,
+      "requests": 55,
+      "observedLcpMs": 365,
+      "observedCls": 0.10731018980400556,
+      "images": [
+        {
+          "file": "tee-main-600x600.jpg",
+          "kib": 26
+        },
+        {
+          "file": "tee-detail-600x600.jpg",
+          "kib": 27.2
+        },
+        {
+          "file": "tee-back-600x600.jpg",
+          "kib": 25.3
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9I",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.0812,
+          "node": "div.wp-block-column > div.wp-block-woocommerce-product-image-gallery > div.woocommerce-product-gallery > ol.flex-control-nav",
+          "label": "Synthetic placeholder photo: tee main",
+          "snippet": "<ol class=\"flex-control-nav flex-control-thumbs\">",
+          "rect": [
+            24,
+            629,
+            364,
+            91
+          ],
+          "causes": []
+        },
+        {
+          "score": 0.0261,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            780,
+            364,
+            583
+          ],
+          "causes": []
+        }
+      ]
+    },
+    {
+      "file": "run-8.json",
+      "score": 70,
+      "fcpMs": 2254.5959999999995,
+      "lcpMs": 7954.596,
+      "cls": 0.10731018980400556,
+      "tbtMs": 0,
+      "siMs": 2254.5959999999995,
+      "totalKiB": 1249.908203125,
+      "imageKiB": 276.123046875,
+      "requests": 55,
+      "observedLcpMs": 328,
+      "observedCls": 0.10731018980400556,
+      "images": [
+        {
+          "file": "tee-main-600x600.jpg",
+          "kib": 26
+        },
+        {
+          "file": "tee-detail-600x600.jpg",
+          "kib": 27.2
+        },
+        {
+          "file": "tee-back-600x600.jpg",
+          "kib": 25.3
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9I",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.0812,
+          "node": "div.wp-block-column > div.wp-block-woocommerce-product-image-gallery > div.woocommerce-product-gallery > ol.flex-control-nav",
+          "label": "Synthetic placeholder photo: tee main",
+          "snippet": "<ol class=\"flex-control-nav flex-control-thumbs\">",
+          "rect": [
+            24,
+            629,
+            364,
+            91
+          ],
+          "causes": []
+        },
+        {
+          "score": 0.0261,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            780,
+            364,
+            583
+          ],
+          "causes": []
+        }
+      ]
+    },
+    {
+      "file": "run-9.json",
+      "score": 70,
+      "fcpMs": 2256.2438,
+      "lcpMs": 7956.2438,
+      "cls": 0.10731018980400556,
+      "tbtMs": 3,
+      "siMs": 2256.2438,
+      "totalKiB": 1249.908203125,
+      "imageKiB": 276.123046875,
+      "requests": 55,
+      "observedLcpMs": 350,
+      "observedCls": 0.10731018980400556,
+      "images": [
+        {
+          "file": "tee-main-600x600.jpg",
+          "kib": 26
+        },
+        {
+          "file": "tee-detail-600x600.jpg",
+          "kib": 27.2
+        },
+        {
+          "file": "tee-back-600x600.jpg",
+          "kib": 25.3
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9I",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.0812,
+          "node": "div.wp-block-column > div.wp-block-woocommerce-product-image-gallery > div.woocommerce-product-gallery > ol.flex-control-nav",
+          "label": "Synthetic placeholder photo: tee main",
+          "snippet": "<ol class=\"flex-control-nav flex-control-thumbs\">",
+          "rect": [
+            24,
+            629,
+            364,
+            91
+          ],
+          "causes": []
+        },
+        {
+          "score": 0.0261,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            780,
+            364,
+            583
+          ],
+          "causes": []
+        }
+      ]
+    },
+    {
+      "file": "run-10.json",
+      "score": 70,
+      "fcpMs": 2257.0771999999997,
+      "lcpMs": 7957.0772,
+      "cls": 0.10731018980400556,
+      "tbtMs": 1,
+      "siMs": 2257.0771999999997,
+      "totalKiB": 1249.908203125,
+      "imageKiB": 276.123046875,
+      "requests": 55,
+      "observedLcpMs": 335,
+      "observedCls": 0.10731018980400556,
+      "images": [
+        {
+          "file": "tee-main-600x600.jpg",
+          "kib": 26
+        },
+        {
+          "file": "tee-detail-600x600.jpg",
+          "kib": 27.2
+        },
+        {
+          "file": "tee-back-600x600.jpg",
+          "kib": 25.3
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9I",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.0812,
+          "node": "div.wp-block-column > div.wp-block-woocommerce-product-image-gallery > div.woocommerce-product-gallery > ol.flex-control-nav",
+          "label": "Synthetic placeholder photo: tee main",
+          "snippet": "<ol class=\"flex-control-nav flex-control-thumbs\">",
+          "rect": [
+            24,
+            629,
+            364,
+            91
+          ],
+          "causes": []
+        },
+        {
+          "score": 0.0261,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            780,
+            364,
+            583
+          ],
+          "causes": []
+        }
+      ]
+    },
+    {
+      "file": "run-11.json",
+      "score": 70,
+      "fcpMs": 2257.7676,
+      "lcpMs": 7957.7676,
+      "cls": 0.10731018980400556,
+      "tbtMs": 18,
+      "siMs": 2257.7676,
+      "totalKiB": 1249.908203125,
+      "imageKiB": 276.123046875,
+      "requests": 55,
+      "observedLcpMs": 319,
+      "observedCls": 0.10731018980400556,
+      "images": [
+        {
+          "file": "tee-main-600x600.jpg",
+          "kib": 26
+        },
+        {
+          "file": "tee-detail-600x600.jpg",
+          "kib": 27.2
+        },
+        {
+          "file": "tee-back-600x600.jpg",
+          "kib": 25.3
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9I",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.0812,
+          "node": "div.wp-block-column > div.wp-block-woocommerce-product-image-gallery > div.woocommerce-product-gallery > ol.flex-control-nav",
+          "label": "Synthetic placeholder photo: tee main",
+          "snippet": "<ol class=\"flex-control-nav flex-control-thumbs\">",
+          "rect": [
+            24,
+            629,
+            364,
+            91
+          ],
+          "causes": []
+        },
+        {
+          "score": 0.0261,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            780,
+            364,
+            583
+          ],
+          "causes": []
+        }
+      ]
+    },
+    {
+      "file": "run-12.json",
+      "score": 70,
+      "fcpMs": 2256.785,
+      "lcpMs": 7881.785,
+      "cls": 0.10731018980400556,
+      "tbtMs": 0,
+      "siMs": 2256.785,
+      "totalKiB": 1249.908203125,
+      "imageKiB": 276.123046875,
+      "requests": 55,
+      "observedLcpMs": 245,
+      "observedCls": 0.10731018980400556,
+      "images": [
+        {
+          "file": "tee-main-600x600.jpg",
+          "kib": 26
+        },
+        {
+          "file": "tee-detail-600x600.jpg",
+          "kib": 27.2
+        },
+        {
+          "file": "tee-back-600x600.jpg",
+          "kib": 25.3
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9I",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.0812,
+          "node": "div.wp-block-column > div.wp-block-woocommerce-product-image-gallery > div.woocommerce-product-gallery > ol.flex-control-nav",
+          "label": "Synthetic placeholder photo: tee main",
+          "snippet": "<ol class=\"flex-control-nav flex-control-thumbs\">",
+          "rect": [
+            24,
+            629,
+            364,
+            91
+          ],
+          "causes": []
+        },
+        {
+          "score": 0.0261,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            780,
+            364,
+            583
+          ],
+          "causes": []
+        }
+      ]
+    },
+    {
+      "file": "run-13.json",
+      "score": 70,
+      "fcpMs": 2260.0518,
+      "lcpMs": 7885.051799999999,
+      "cls": 0.10731018980400556,
+      "tbtMs": 0,
+      "siMs": 2260.0518,
+      "totalKiB": 1249.908203125,
+      "imageKiB": 276.123046875,
+      "requests": 55,
+      "observedLcpMs": 275,
+      "observedCls": 0.10731018980400556,
+      "images": [
+        {
+          "file": "tee-main-600x600.jpg",
+          "kib": 26
+        },
+        {
+          "file": "tee-detail-600x600.jpg",
+          "kib": 27.2
+        },
+        {
+          "file": "tee-back-600x600.jpg",
+          "kib": 25.3
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9I",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.0812,
+          "node": "div.wp-block-column > div.wp-block-woocommerce-product-image-gallery > div.woocommerce-product-gallery > ol.flex-control-nav",
+          "label": "Synthetic placeholder photo: tee main",
+          "snippet": "<ol class=\"flex-control-nav flex-control-thumbs\">",
+          "rect": [
+            24,
+            629,
+            364,
+            91
+          ],
+          "causes": []
+        },
+        {
+          "score": 0.0261,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            780,
+            364,
+            583
+          ],
+          "causes": []
+        }
+      ]
+    },
+    {
+      "file": "run-14.json",
+      "score": 70,
+      "fcpMs": 2256.3437999999996,
+      "lcpMs": 7956.3438000000015,
+      "cls": 0.10731018980400556,
+      "tbtMs": 4,
+      "siMs": 2256.3437999999996,
+      "totalKiB": 1249.908203125,
+      "imageKiB": 276.123046875,
+      "requests": 55,
+      "observedLcpMs": 340,
+      "observedCls": 0.10731018980400556,
+      "images": [
+        {
+          "file": "tee-main-600x600.jpg",
+          "kib": 26
+        },
+        {
+          "file": "tee-detail-600x600.jpg",
+          "kib": 27.2
+        },
+        {
+          "file": "tee-back-600x600.jpg",
+          "kib": 25.3
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9I",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.0812,
+          "node": "div.wp-block-column > div.wp-block-woocommerce-product-image-gallery > div.woocommerce-product-gallery > ol.flex-control-nav",
+          "label": "Synthetic placeholder photo: tee main",
+          "snippet": "<ol class=\"flex-control-nav flex-control-thumbs\">",
+          "rect": [
+            24,
+            629,
+            364,
+            91
+          ],
+          "causes": []
+        },
+        {
+          "score": 0.0261,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            780,
+            364,
+            583
+          ],
+          "causes": []
+        }
+      ]
+    },
+    {
+      "file": "run-15.json",
+      "score": 70,
+      "fcpMs": 2257.6584000000003,
+      "lcpMs": 7957.6584,
+      "cls": 0.10731018980400556,
+      "tbtMs": 0,
+      "siMs": 2257.6584000000003,
+      "totalKiB": 1249.908203125,
+      "imageKiB": 276.123046875,
+      "requests": 55,
+      "observedLcpMs": 349,
+      "observedCls": 0.10731018980400556,
+      "images": [
+        {
+          "file": "tee-main-600x600.jpg",
+          "kib": 26
+        },
+        {
+          "file": "tee-detail-600x600.jpg",
+          "kib": 27.2
+        },
+        {
+          "file": "tee-back-600x600.jpg",
+          "kib": 25.3
+        },
+        {
+          "file": "svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9I",
+          "kib": 0
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.0812,
+          "node": "div.wp-block-column > div.wp-block-woocommerce-product-image-gallery > div.woocommerce-product-gallery > ol.flex-control-nav",
+          "label": "Synthetic placeholder photo: tee main",
+          "snippet": "<ol class=\"flex-control-nav flex-control-thumbs\">",
+          "rect": [
+            24,
+            629,
+            364,
+            91
+          ],
+          "causes": []
+        },
+        {
+          "score": 0.0261,
+          "node": "div.wp-block-group > main#wp--skip-link--target > div.wp-block-columns > div.wp-block-column",
+          "label": "Ridgeline Merino Tee\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynthe…",
+          "snippet": "<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">",
+          "rect": [
+            24,
+            780,
+            364,
+            583
+          ],
+          "causes": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,49 @@
 # Release notes
 
+## 2026-12-16: v2.0.0, two themes, traced CLS, statistics
+
+Lab commit (code that produced the committed numbers): `cf5818c` on branch `lab-r2`, merged to `main` unchanged in plugin, fixtures, lab and benchmark scripts.
+Lab run: https://github.com/iammehedi1/woocommerce-performance-case-study/actions/runs/49790536781 (success: `lab (storefront)`, `lab (ipsum)`, 15 Lighthouse / 7 interaction / 5 traced loads per variant).
+Later commits change only the page, README, CI checks, CHANGELOG and version; the release commit SHA and its CI run are in the GitHub release.
+
+### Correction to round 1
+
+The 2026-12-09 numbers were labelled Storefront but measured on Ipsum (WordPress's default block theme). `wp theme install storefront` exited 0 without installing anything on WordPress 7.2 + WP-CLI 2.12, and nothing checked the active theme. The lab now installs Storefront 4.6.2 from its zip, pins WordPress 7.2.0, WP-CLI 2.12.0 and WooCommerce 11.3.2, and fails when the active theme is not `LAB_THEME`. Round-1 files are in `benchmarks/results/archive/2026-12-09-round1/`.
+
+### CLS: traced, partly fixed (honest outcome)
+
+- Trace (`benchmarks/cls-trace.mjs`, sums match Lighthouse CLS): the load shift came from FlexSlider's init. It widens the slide container to `(slides × 200)%` and sizes slides in a `setTimeout(…, 100)`; for 100 ms the image box is container-wide and the content below leaves the viewport and returns.
+- Fix: gallery is an inline-size container, slides get `width: 100cqi`; thumbnail row reserved with theme-aware geometry via `::after` padding.
+- Result (medians, 15 runs, Mann-Whitney p < 0.001 on both): Ipsum 0.277 to 0.107; Storefront 0.108 to 0.104. Both still just above 0.1.
+- What remains: the thumbnail row FlexSlider inserts (`ol.flex-control-thumbs`) still registers as a shift (about 0.08 to 0.09 per load). Not fixed in this round.
+- Storefront simulated LCP is slightly worse after (3.77 s to 3.84 s, p < 0.001); image transfer drops 894 to 268 KiB. Ipsum LCP 9.08 s to 7.96 s.
+- Add to cart movement while choosing a variation: 134 px to 0 (Storefront), 144 px to 0 (Ipsum).
+
+### Checks run
+
+Locally (macOS, Node 23, PHP 8.6, no Docker):
+- `npm run test:unit`: 14/14 (statistics vs scipy/NumPy reference values, page helpers)
+- `php tests/php/thumbnail-row-test.php`: 7/7; `php -l` on the plugin
+- `.venv/bin/shellcheck scripts/*.sh benchmarks/*.sh`, `.venv/bin/actionlint` (pip `shellcheck-py`, `actionlint-py`)
+- `node site/build.mjs` from the committed results; `node scripts/verify-site.mjs http://127.0.0.1:11002/woocommerce-performance-case-study/`: desktop 1440x900 and mobile 390x844 ok (assets, no horizontal overflow, skip link first, theme and before/after switches by arrow keys with a 3 px focus ring, alt text with numbers, named scroll regions)
+
+In CI only (GitHub Actions `ubuntu-latest`, Docker Compose), Lab run 49790536781:
+- WordPress 7.2.0 + WooCommerce 11.3.2 + Storefront 4.6.2 or Ipsum 1.0, active theme asserted
+- Playwright purchase path in before and after modes (keyboard, touch, Clear, 44 px targets)
+- Markup check, CLS trace, Lighthouse CI 15 interleaved runs per variant, interaction benchmark 7 runs per variant, summarizer equal-conditions gate
+
+Failed runs during the round (fixed): CI 49773046458 (shellcheck SC2129 in `lab-up.sh`), Lab 49773046320 storefront cell (the new active-theme assert caught the silent Storefront install failure).
+
+### Publication and verification
+
+- Identity checked as `iammehedi1` before every push; scrub grep run (hits are loopback, placeholders and the lab-only DB password).
+- Pages: recorded in the final report after the release commit deploys.
+
+### Next
+
+- Remove the remaining thumbnail-row shift (reserve the row inside FlexSlider's viewport build, or render the thumbnails server-side).
+- Real-device timing (WebPageTest or a throttled device) next to Lighthouse's simulation.
+
 ## 2026-12-09: first published case study
 
 Benchmark commit (lab run that produced the committed numbers): `3484ff3c67a6e086eeeb78e687cc05bba72decf8`

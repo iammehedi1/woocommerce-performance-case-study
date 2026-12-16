@@ -60,7 +60,7 @@ section { padding: 3.5rem 0 1rem; }
 .mast-text > :last-child { margin-bottom: 0; }
 .glance { margin: 0; }
 .glance table { min-width: 0; }
-.glance td.num, .glance thead th { font-size: 0.85rem; text-align: left; }
+.glance td.num, .glance thead th { font-size: 0.85rem; text-align: left; white-space: normal; }
 .glance td strong { font-weight: 500; }
 .glance tbody th { font-size: 0.95rem; }
 @media (min-width: 68rem) {
@@ -93,14 +93,21 @@ section:has(input[value="before"]:checked) .compare,
 section:has(input[value="after"]:checked) .compare { grid-template-columns: minmax(0, 26rem); }
 
 /* Theme switch: one radio group drives every theme panel (no script). */
-.theme-bar { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--paper) 94%, transparent); backdrop-filter: blur(6px); border-bottom: 1px solid var(--rule); padding-block: 0.5rem; max-width: none; }
+.theme-bar { z-index: 5; background: color-mix(in srgb, var(--paper) 94%, transparent); backdrop-filter: blur(6px); border-bottom: 1px solid var(--rule); padding-block: 0.5rem; max-width: none; }
 .theme-switch { margin: 0 auto; max-width: 68rem; padding-inline: 1.25rem; }
 .theme-switch .kind { font-size: 0.85rem; color: var(--ink-2); }
 .theme-switch label:has(:checked) .kind { color: #d9d6cf; }
 .theme-panel { display: none; }
 body:has(input[name="theme"][value="storefront"]:checked) .t-storefront,
 body:has(input[name="theme"][value="ipsum"]:checked) .t-ipsum { display: block; }
-html { scroll-padding-top: 5rem; }
+@media (min-width: 48rem) {
+  .theme-bar { position: sticky; top: 0; }
+  html { scroll-padding-top: 5rem; }
+}
+@media (max-width: 40rem) {
+  .theme-switch .kind { display: none; }
+  .theme-switch legend { float: none; width: 100%; margin-bottom: 0.25rem; }
+}
 
 .key { display: inline-block; width: 0.7rem; height: 0.7rem; border-radius: 50%; margin-right: 0.4rem; vertical-align: -0.05rem; }
 .key.before { background: var(--mark-before); }
@@ -124,6 +131,7 @@ html { scroll-padding-top: 5rem; }
 /* reference line spans both lanes; positioned on the track area (label column offset) */
 .ref-layer { position: absolute; top: 0; bottom: 0; left: calc(4.75rem + 6px); right: 6px; pointer-events: none; }
 .ref { position: absolute; top: 0; bottom: 0; width: 0; border-left: 1.5px dashed var(--ink-2); }
+.ref.flip > span { left: auto; right: 4px; }
 .ref > span { position: absolute; top: -0.1rem; left: 4px; font: 0.75rem/1 var(--mono); color: var(--ink-2); white-space: nowrap; }
 .strip-axis { position: relative; height: 1.4rem; margin-left: calc(4.75rem + 6px); margin-right: 6px; border-top: 1px solid var(--rule); font: 0.75rem/1 var(--mono); color: var(--ink-2); }
 .strip-axis span { position: absolute; top: 0.35rem; transform: translateX(-50%); white-space: nowrap; }
@@ -152,7 +160,7 @@ table.attr code { background: none; padding: 0; font-size: 0.8rem; overflow-wrap
 .table-wrap { overflow-x: auto; margin: 1rem 0 1.5rem; border: 1px solid var(--rule); border-radius: 8px; background: var(--panel); }
 .table-wrap:focus-visible { outline-offset: 2px; }
 table { border-collapse: collapse; width: 100%; min-width: 32rem; }
-caption { text-align: left; padding: 0.85rem 1rem; color: var(--ink-2); font-size: 0.95rem; caption-side: top; }
+caption { position: sticky; left: 0; max-width: calc(100vw - 2.5rem - 2px); text-align: left; padding: 0.85rem 1rem; color: var(--ink-2); font-size: 0.95rem; caption-side: top; }
 th, td { padding: 0.6rem 1rem; border-top: 1px solid var(--rule); text-align: left; vertical-align: baseline; }
 thead th { font-weight: 600; font-size: 0.9rem; color: var(--ink-2); background: var(--paper); }
 tbody th { font-weight: 400; }

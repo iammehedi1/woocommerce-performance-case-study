@@ -59,7 +59,7 @@ export function stripPlot({ id, metric, label, before, after, ref }) {
     return `<div class="lane"><span class="lane-label"><i class="key ${v}"></i>${v === 'before' ? 'Before' : 'After'}</span><div class="lane-track">${dots}<span class="median" style="left:${x(median(vals))}%" title="${v === 'before' ? 'Before' : 'After'} median ${esc(f(median(vals)))}"></span></div></div>`;
   }).join('');
   const tickMarks = ticks(lo, hi).filter((t) => t >= lo && t <= hi).map((t) => `<span style="left:${x(t)}%">${esc(f(t))}</span>`).join('');
-  const refLine = ref ? `<div class="ref-layer"><span class="ref" style="left:${x(ref.value)}%"><span>${esc(ref.label)}</span></span></div>` : '';
+  const refLine = ref ? `<div class="ref-layer"><span class="ref${x(ref.value) > 55 ? ' flip' : ''}" style="left:${x(ref.value)}%"><span>${esc(ref.label)}</span></span></div>` : '';
   const desc = rows.map(([v, vals]) => `${v} median ${f(median(vals))}, ${vals.length} runs from ${f(Math.min(...vals))} to ${f(Math.max(...vals))}`).join('; ');
   return `<div class="strip" id="${esc(id)}" role="img" aria-label="${esc(`${label}: ${desc}`)}"><div class="strip-plot">${refLine}${lanes}</div><div class="strip-axis" aria-hidden="true">${tickMarks}</div></div>`;
 }

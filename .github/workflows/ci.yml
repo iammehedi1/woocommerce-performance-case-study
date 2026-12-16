@@ -30,8 +30,8 @@ jobs:
         run: shellcheck scripts/*.sh benchmarks/*.sh
       - name: Unit tests (statistics, equal-conditions key, site helpers)
         run: npm run test:unit
-      - name: Site builds from committed results
-        run: npm run build:site
+      - name: Site builds from committed results; README results block is current
+        run: npm run build:site && git diff --exit-code README.md
       - name: Compose file is valid
         run: docker compose config -q
       - run: npx playwright install --with-deps chromium
