@@ -9,8 +9,8 @@
     {
       "run": 1,
       "variant": "before",
-      "shiftTotal": 0.116,
-      "shiftEntries": 9,
+      "shiftTotal": 0.1146,
+      "shiftEntries": 8,
       "shiftSources": [
         "summary entry-summary",
         "woocommerce-tabs wc-tabs-wrapper",
@@ -41,8 +41,8 @@
     {
       "run": 2,
       "variant": "before",
-      "shiftTotal": 0.116,
-      "shiftEntries": 9,
+      "shiftTotal": 0.1145,
+      "shiftEntries": 8,
       "shiftSources": [
         "summary entry-summary",
         "woocommerce-tabs wc-tabs-wrapper",
@@ -87,8 +87,8 @@
     {
       "run": 4,
       "variant": "before",
-      "shiftTotal": 0.1158,
-      "shiftEntries": 9,
+      "shiftTotal": 0.1145,
+      "shiftEntries": 8,
       "shiftSources": [
         "summary entry-summary",
         "woocommerce-tabs wc-tabs-wrapper",
@@ -100,40 +100,40 @@
     },
     {
       "run": 5,
+      "variant": "before",
+      "shiftTotal": 0.1145,
+      "shiftEntries": 8,
+      "shiftSources": [
+        "summary entry-summary",
+        "woocommerce-tabs wc-tabs-wrapper",
+        "woocommerce-variation-add-to-cart variations_button woocommerce-variation-add-to-cart-enabled",
+        "product_meta"
+      ],
+      "addToCartMovedPx": 133.5,
+      "imageBoxHeightChangePx": 91.7
+    },
+    {
+      "run": 5,
+      "variant": "after",
+      "shiftTotal": 0,
+      "shiftEntries": 0,
+      "shiftSources": [],
+      "addToCartMovedPx": 0,
+      "imageBoxHeightChangePx": 0
+    },
+    {
+      "run": 6,
+      "variant": "after",
+      "shiftTotal": 0,
+      "shiftEntries": 0,
+      "shiftSources": [],
+      "addToCartMovedPx": 0,
+      "imageBoxHeightChangePx": 0
+    },
+    {
+      "run": 6,
       "variant": "before",
       "shiftTotal": 0.1159,
-      "shiftEntries": 9,
-      "shiftSources": [
-        "summary entry-summary",
-        "woocommerce-tabs wc-tabs-wrapper",
-        "woocommerce-variation-add-to-cart variations_button woocommerce-variation-add-to-cart-enabled",
-        "product_meta"
-      ],
-      "addToCartMovedPx": 133.5,
-      "imageBoxHeightChangePx": 91.7
-    },
-    {
-      "run": 5,
-      "variant": "after",
-      "shiftTotal": 0,
-      "shiftEntries": 0,
-      "shiftSources": [],
-      "addToCartMovedPx": 0,
-      "imageBoxHeightChangePx": 0
-    },
-    {
-      "run": 6,
-      "variant": "after",
-      "shiftTotal": 0,
-      "shiftEntries": 0,
-      "shiftSources": [],
-      "addToCartMovedPx": 0,
-      "imageBoxHeightChangePx": 0
-    },
-    {
-      "run": 6,
-      "variant": "before",
-      "shiftTotal": 0.1158,
       "shiftEntries": 9,
       "shiftSources": [
         "summary entry-summary",
@@ -147,8 +147,8 @@
     {
       "run": 7,
       "variant": "before",
-      "shiftTotal": 0.1144,
-      "shiftEntries": 8,
+      "shiftTotal": 0.1159,
+      "shiftEntries": 9,
       "shiftSources": [
         "summary entry-summary",
         "woocommerce-tabs wc-tabs-wrapper",

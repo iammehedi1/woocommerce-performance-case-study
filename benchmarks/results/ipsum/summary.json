@@ -1,14 +1,14 @@
 {
   "label": "Lab measurements on a synthetic WooCommerce fixture. Not field data.",
   "theme": "ipsum",
-  "generatedAt": "2026-12-16T12:06:37.781Z",
+  "generatedAt": "2026-12-16T17:37:29.804Z",
   "environment": {
     "runner": "GitHub Actions ubuntu26 (Linux)",
-    "ciRun": "https://github.com/iammehedi1/woocommerce-performance-case-study/actions/runs/49790536781",
-    "commit": "cf5818c9bd9bb65786ba35d5a2a78450b256751b",
+    "ciRun": "https://github.com/iammehedi1/woocommerce-performance-case-study/actions/runs/49858797684",
+    "commit": "d7c28fc6eea27a2d97e139f36cc63479fa31e859",
     "lighthouseVersion": "13.6.0",
-    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
-    "benchmarkIndexMedian": 3460.5,
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "benchmarkIndexMedian": 2957.5,
     "stack": [
       "WordPress version: 7.2",
       "Database revision: 64486",
@@ -47,43 +47,43 @@
     "medians": {
       "before": {
         "score": 59,
-        "fcpMs": 2256.487,
-        "lcpMs": 9081.487,
+        "fcpMs": 2256.4742,
+        "lcpMs": 9081.4742,
         "cls": 0.277,
-        "tbtMs": 0,
-        "siMs": 2470.4252,
+        "tbtMs": 6,
+        "siMs": 2490.6063,
         "totalKiB": 1917.2813,
         "imageKiB": 943.9111,
         "requests": 56,
-        "observedLcpMs": 798,
+        "observedLcpMs": 821,
         "observedCls": 0.277
       },
       "after": {
-        "score": 70,
-        "fcpMs": 2256.5708,
-        "lcpMs": 7956.3438,
-        "cls": 0.1073,
-        "tbtMs": 0,
-        "siMs": 2256.5708,
-        "totalKiB": 1249.9082,
+        "score": 73,
+        "fcpMs": 2256.4936,
+        "lcpMs": 8105.0298,
+        "cls": 0,
+        "tbtMs": 8,
+        "siMs": 2256.4936,
+        "totalKiB": 1249.9199,
         "imageKiB": 276.123,
         "requests": 55,
-        "observedLcpMs": 338,
-        "observedCls": 0.1073
+        "observedLcpMs": 366,
+        "observedCls": 0
       }
     },
     "deltaPct": {
-      "score": 18.6,
+      "score": 23.7,
       "fcpMs": 0,
-      "lcpMs": -12.4,
-      "cls": -61.3,
-      "tbtMs": null,
-      "siMs": -8.7,
+      "lcpMs": -10.8,
+      "cls": -100,
+      "tbtMs": 33.3,
+      "siMs": -9.4,
       "totalKiB": -34.8,
       "imageKiB": -70.7,
       "requests": -1.8,
-      "observedLcpMs": -57.6,
-      "observedCls": -61.3
+      "observedLcpMs": -55.4,
+      "observedCls": -100
     },
     "distributions": {
       "before": {
@@ -91,49 +91,49 @@
           "median": 59,
           "q1": 59,
           "q3": 59,
-          "min": 59,
-          "max": 70
+          "min": 27,
+          "max": 59
         },
         "fcpMs": {
-          "median": 2256.487,
-          "q1": 2255.3878999999997,
-          "q3": 2257.0095,
-          "min": 2106.0632000000005,
-          "max": 2257.8584
+          "median": 2256.4741999999997,
+          "q1": 2255.6697000000004,
+          "q3": 2257.4803,
+          "min": 2254.7814,
+          "max": 2472.0223999999994
         },
         "lcpMs": {
-          "median": 9081.487000000001,
-          "q1": 9080.8145,
-          "q3": 9082.0095,
-          "min": 9080.091000000002,
-          "max": 9082.858400000001
+          "median": 9081.474199999997,
+          "q1": 9080.669700000002,
+          "q3": 9082.4803,
+          "min": 9079.781399999996,
+          "max": 9084.960999999998
         },
         "cls": {
           "median": 0.2769644563460699,
           "q1": 0.2769644563460699,
           "q3": 0.2769644563460699,
-          "min": 0,
+          "min": 0.2769644563460699,
           "max": 0.2769644563460699
         },
         "tbtMs": {
-          "median": 0,
-          "q1": 0,
-          "q3": 6,
+          "median": 6,
+          "q1": 2,
+          "q3": 7.5,
           "min": 0,
-          "max": 186
+          "max": 2074.4887999999987
         },
         "siMs": {
-          "median": 2470.425240058799,
-          "q1": 2446.4081733319517,
-          "q3": 2487.1234033441906,
-          "min": 2418.775705770207,
-          "max": 2587.7877081091524
+          "median": 2490.606348870303,
+          "q1": 2474.9902144918615,
+          "q3": 2500.768190200446,
+          "min": 2454.1729379823146,
+          "max": 4507.66436726374
         },
         "totalKiB": {
           "median": 1917.28125,
           "q1": 1917.28125,
-          "q3": 1917.28125,
-          "min": 1917.2802734375,
+          "q3": 1917.2822265625,
+          "min": 1917.28125,
           "max": 1917.2822265625
         },
         "imageKiB": {
@@ -151,69 +151,69 @@
           "max": 56
         },
         "observedLcpMs": {
-          "median": 798,
-          "q1": 778,
-          "q3": 809,
-          "min": 763,
-          "max": 1001
+          "median": 821,
+          "q1": 806,
+          "q3": 831,
+          "min": 777,
+          "max": 2368
         },
         "observedCls": {
           "median": 0.2769644563460699,
           "q1": 0.2769644563460699,
           "q3": 0.2769644563460699,
-          "min": 0,
+          "min": 0.2769644563460699,
           "max": 0.2769644563460699
         }
       },
       "after": {
         "score": {
-          "median": 70,
-          "q1": 70,
-          "q3": 70,
-          "min": 70,
-          "max": 75
+          "median": 73,
+          "q1": 73,
+          "q3": 73.5,
+          "min": 73,
+          "max": 91
         },
         "fcpMs": {
-          "median": 2256.5707999999995,
-          "q1": 2255.7387,
-          "q3": 2257.713,
-          "min": 2108.2034,
-          "max": 2260.0518
+          "median": 2256.4936,
+          "q1": 2255.436,
+          "q3": 2258.3723999999997,
+          "min": 2149.9062,
+          "max": 2260.7416
         },
         "lcpMs": {
-          "median": 7956.3438000000015,
-          "q1": 7955.0184,
-          "q3": 7957.713,
-          "min": 5404.544799999999,
-          "max": 7958.353999999999
+          "median": 8105.0298,
+          "q1": 7731.8716,
+          "q3": 8106.6278,
+          "min": 3164.8593,
+          "max": 8110.741599999998
         },
         "cls": {
-          "median": 0.10731018980400556,
-          "q1": 0.10731018980400556,
-          "q3": 0.10731018980400556,
-          "min": 0.10731018980400556,
-          "max": 0.10731018980400556
-        },
-        "tbtMs": {
           "median": 0,
           "q1": 0,
-          "q3": 1.5,
+          "q3": 0,
           "min": 0,
-          "max": 18
+          "max": 0
+        },
+        "tbtMs": {
+          "median": 8,
+          "q1": 3,
+          "q3": 11,
+          "min": 0,
+          "max": 22
         },
         "siMs": {
-          "median": 2256.5707999999995,
-          "q1": 2255.7387,
-          "q3": 2257.713,
-          "min": 2108.2034,
-          "max": 2260.0518
+          "median": 2256.4936,
+          "q1": 2255.436,
+          "q3": 2258.3723999999997,
+          "min": 2149.9062,
+          "max": 2260.7416
         },
         "totalKiB": {
-          "median": 1249.908203125,
-          "q1": 1249.908203125,
-          "q3": 1249.908203125,
-          "min": 1249.908203125,
-          "max": 1249.9091796875
+          "median": 1249.919921875,
+          "q1": 1249.9189453125,
+          "q3": 1249.919921875,
+          "min": 1249.9189453125,
+          "max": 1249.919921875
         },
         "imageKiB": {
           "median": 276.123046875,
@@ -230,81 +230,81 @@
           "max": 55
         },
         "observedLcpMs": {
-          "median": 338,
-          "q1": 321.5,
-          "q3": 349.5,
-          "min": 245,
-          "max": 378
+          "median": 366,
+          "q1": 267,
+          "q3": 379,
+          "min": 247,
+          "max": 414
         },
         "observedCls": {
-          "median": 0.10731018980400556,
-          "q1": 0.10731018980400556,
-          "q3": 0.10731018980400556,
-          "min": 0.10731018980400556,
-          "max": 0.10731018980400556
+          "median": 0,
+          "q1": 0,
+          "q3": 0,
+          "min": 0,
+          "max": 0
         }
       }
     },
     "tests": {
       "score": {
-        "diff": 11,
-        "ciLo": 11,
-        "ciHi": 11,
-        "p": 9.600055952239328e-7,
-        "U": 6.5,
+        "diff": 14,
+        "ciLo": 14,
+        "ciHi": 15,
+        "p": 4.6640974077533046e-7,
+        "U": 0,
         "test": "normal approximation, tie-corrected",
-        "probBeforeGreater": 0.028888888888888888
+        "probBeforeGreater": 0
       },
       "fcpMs": {
-        "diff": 0.08379999999942811,
-        "ciLo": -0.847599999999602,
-        "ciHi": 1.5861999999997352,
-        "p": 0.5948839305837278,
-        "U": 99,
+        "diff": 0.019400000000132422,
+        "ciLo": -1.2074000000002343,
+        "ciHi": 1.9269999999996799,
+        "p": 0.9674172975431788,
+        "U": 111,
         "test": "exact",
-        "probBeforeGreater": 0.44
+        "probBeforeGreater": 0.49333333333333335
       },
       "lcpMs": {
-        "diff": -1125.1431999999995,
-        "ciLo": -1126.4867999999988,
-        "ciHi": -1123.413800000002,
+        "diff": -976.4443999999967,
+        "ciLo": -1202.2663999999986,
+        "ciHi": -974.6013999999959,
         "p": 1.28934500757877e-8,
         "U": 225,
         "test": "exact",
         "probBeforeGreater": 1
       },
       "cls": {
-        "diff": -0.16965426654206436,
-        "ciLo": -0.16965426654206436,
-        "ciHi": -0.16965426654206436,
-        "p": 0.000004821378523525899,
-        "U": 210,
+        "diff": -0.2769644563460699,
+        "ciLo": -0.2769644563460699,
+        "ciHi": -0.2769644563460699,
+        "p": 8.283852921607524e-8,
+        "U": 225,
         "test": "normal approximation, tie-corrected",
-        "probBeforeGreater": 0.9333333333333333
+        "probBeforeGreater": 1
       },
       "tbtMs": {
-        "diff": 0,
-        "ciLo": -6,
-        "ciHi": 1,
-        "p": 0.5203337160989533,
-        "U": 127,
+        "diff": 2,
+        "ciLo": -3,
+        "ciHi": 7,
+        "p": 0.21950556804002552,
+        "U": 82.5,
         "test": "normal approximation, tie-corrected",
-        "probBeforeGreater": 0.5644444444444444
+        "probBeforeGreater": 0.36666666666666664
       },
       "siMs": {
-        "diff": -213.85444005879936,
-        "ciLo": -231.7503410455647,
-        "ciHi": -188.67871394640406,
+        "diff": -234.11274887030322,
+        "ciLo": -244.23133521219233,
+        "ciHi": -212.50850864057975,
         "p": 1.28934500757877e-8,
         "U": 225,
         "test": "exact",
         "probBeforeGreater": 1
       },
       "totalKiB": {
-        "diff": -667.373046875,
-        "ciLo": -667.373046875,
-        "ciHi": -667.373046875,
-        "p": 5.547808983300048e-7,
+        "diff": -667.361328125,
+        "ciLo": -667.36328125,
+        "ciHi": -667.361328125,
+        "p": 0.0000015423992343058418,
         "U": 225,
         "test": "normal approximation, tie-corrected",
         "probBeforeGreater": 1
@@ -328,28 +328,28 @@
         "probBeforeGreater": 1
       },
       "observedLcpMs": {
-        "diff": -460,
-        "ciLo": -484,
-        "ciHi": -438,
-        "p": 0.00000337856206930658,
+        "diff": -455,
+        "ciLo": -556,
+        "ciHi": -434,
+        "p": 0.000003370108020432715,
         "U": 225,
         "test": "normal approximation, tie-corrected",
         "probBeforeGreater": 1
       },
       "observedCls": {
-        "diff": -0.16965426654206436,
-        "ciLo": -0.16965426654206436,
-        "ciHi": -0.16965426654206436,
-        "p": 0.000004821378523525899,
-        "U": 210,
+        "diff": -0.2769644563460699,
+        "ciLo": -0.2769644563460699,
+        "ciHi": -0.2769644563460699,
+        "p": 8.283852921607524e-8,
+        "U": 225,
         "test": "normal approximation, tie-corrected",
-        "probBeforeGreater": 0.9333333333333333
+        "probBeforeGreater": 1
       }
     },
     "statsMethod": "Bootstrap 95% interval of median(after) - median(before), 10,000 resamples, seed 20261216; two-sided Mann-Whitney U (exact without ties, else tie-corrected normal approximation).",
     "filmstrip": {
       "before": {
-        "run": "run-2.json",
+        "run": "run-4.json",
         "frames": [
           {
             "file": "before-00.jpg",
@@ -434,7 +434,7 @@
     "runsPerVariant": 7,
     "medians": {
       "before": {
-        "shiftTotal": 0.0241,
+        "shiftTotal": 0.0228,
         "addToCartMovedPx": 143.8,
         "imageBoxHeightChangePx": 91
       },
@@ -446,10 +446,10 @@
     },
     "tests": {
       "shiftTotal": {
-        "diff": -0.005899999999999999,
-        "ciLo": -0.005899999999999999,
-        "ciHi": -0.003100000000000002,
-        "p": 0.0019296506117870275,
+        "diff": -0.0046,
+        "ciLo": -0.006200000000000001,
+        "ciHi": -0.0032000000000000015,
+        "p": 0.001818239397502473,
         "U": 49,
         "test": "normal approximation, tie-corrected",
         "probBeforeGreater": 1
@@ -479,7 +479,7 @@
     "loadsPerVariant": 5,
     "medianCls": {
       "before": 0.277,
-      "after": 0.1073
+      "after": 0
     },
     "attribution": {
       "before": [
@@ -489,18 +489,7 @@
           "entries": 10
         }
       ],
-      "after": [
-        {
-          "node": "div.wp-block-column.wp-block-column-is-layout-flow > div.wp-block-woocommerce-product-image-gallery > div.woocommerce-product-gallery.woocommerce-product-gallery--with-images > ol.flex-control-nav.flex-control-thumbs",
-          "total": 0.0812,
-          "entries": 5
-        },
-        {
-          "node": "main#wp--skip-link--target > div.wp-block-columns.alignwide > div.wp-block-column.wp-block-column-is-layout-flow",
-          "total": 0.0261,
-          "entries": 5
-        }
-      ]
+      "after": []
     }
   }
 }

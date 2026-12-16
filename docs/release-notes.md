@@ -1,8 +1,8 @@
 # Release notes
 
-## Unreleased: reserve the thumbnail row until FlexSlider inserts it
+## v2.1.0: load CLS under 0.1 on both themes
 
-Lab commit: pending review (working tree). The committed evidence results are still from CI run 49790536781; no measured numbers were edited by hand.
+Lab run [49858797684](https://github.com/iammehedi1/woocommerce-performance-case-study/actions/runs/49858797684) on commit d7c28fc. The committed `benchmarks/results/` are that run's artifacts, copied unchanged; README tables are generated from them.
 
 ### Root cause
 
@@ -17,7 +17,7 @@ Lab commit: pending review (working tree). The committed evidence results are st
 
 ### Honest outcome
 
-- Not measured yet: the committed benchmarks/results/ and README tables remain the previous Lab run (Storefront 0.104, Ipsum 0.107). The [Lab workflow](.github/workflows/lab.yml) triggers on `mu-plugins/**` and `tests/**` changes, runs both themes, and uploads `benchmark-evidence-*`; that artifact is the next measurement to commit, after which `npm run build:site` regenerates the README results block.
+- Measured (Lighthouse medians, same Lab method): Storefront 0.108 to 0.0001, Ipsum 0.277 to 0. Load CLS is now under 0.1 on both themes.
 - The existing Ipsum interaction benchmark shift while changing a variation (0.0166 to 0.0197 shift total, add to cart moved 0 px) is a `hadRecentInput` entry outside load CLS and is not addressed here.
 
 ### Checks run

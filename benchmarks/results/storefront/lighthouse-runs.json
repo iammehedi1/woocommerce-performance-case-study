@@ -2,1503 +2,17 @@
   "before": [
     {
       "file": "run-1.json",
-      "score": 82,
-      "fcpMs": 1908.299,
-      "lcpMs": 3771.2827499999994,
-      "cls": 0,
-      "tbtMs": 271.29349999999977,
-      "siMs": 2612.800595247045,
-      "totalKiB": 1197.4931640625,
-      "imageKiB": 894.283203125,
-      "requests": 48,
-      "observedLcpMs": 682,
-      "observedCls": 0,
-      "images": [
-        {
-          "file": "tee-main-768x768.jpg",
-          "kib": 39.8
-        },
-        {
-          "file": "tee-detail-768x768.jpg",
-          "kib": 41.3
-        },
-        {
-          "file": "tee-back-768x768.jpg",
-          "kib": 39.1
-        },
-        {
-          "file": "basecamp-canvas-tote-768x768.jpg",
-          "kib": 49.3
-        },
-        {
-          "file": "tee-main.jpg",
-          "kib": 626.1
-        },
-        {
-          "file": "trail-socks-2-pack-768x768.jpg",
-          "kib": 48.5
-        },
-        {
-          "file": "fieldnote-cap-768x768.jpg",
-          "kib": 50.1
-        }
-      ],
-      "lcpElement": null,
-      "layoutShifts": []
-    },
-    {
-      "file": "run-2.json",
       "score": 85,
-      "fcpMs": 1803.4743000000003,
-      "lcpMs": 3776.637149999999,
-      "cls": 0.10804406979563376,
-      "tbtMs": 2,
-      "siMs": 1992.8672246263645,
-      "totalKiB": 1198.5439453125,
-      "imageKiB": 895.361328125,
-      "requests": 48,
-      "observedLcpMs": 309,
-      "observedCls": 0.10804406979563376,
-      "images": [
-        {
-          "file": "tee-main-768x768.jpg",
-          "kib": 39.8
-        },
-        {
-          "file": "tee-detail-768x768.jpg",
-          "kib": 41.3
-        },
-        {
-          "file": "tee-back-768x768.jpg",
-          "kib": 39.1
-        },
-        {
-          "file": "fieldnote-cap-768x768.jpg",
-          "kib": 50.1
-        },
-        {
-          "file": "tee-main.jpg",
-          "kib": 626.1
-        },
-        {
-          "file": "summit-wool-beanie-768x768.jpg",
-          "kib": 49.6
-        },
-        {
-          "file": "basecamp-canvas-tote-768x768.jpg",
-          "kib": 49.3
-        }
-      ],
-      "lcpElement": null,
-      "layoutShifts": [
-        {
-          "score": 0.1079,
-          "node": "div#primary > main#main > div#product-13 > div.summary",
-          "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
-          "snippet": "<div class=\"summary entry-summary\">",
-          "rect": [
-            23,
-            724,
-            367,
-            542
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
-        {
-          "score": 0.0001,
-          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
-          "label": "/",
-          "snippet": "<span class=\"breadcrumb-separator\">",
-          "rect": [
-            181,
-            146,
-            15,
-            23
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img width=\"416\" height=\"416\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" class=\"wp-post-image\" alt=\"Synthetic placeholder photo: tee main\" data-caption=\"\" data-src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main.jpg\" data-large_image=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main.jpg\" data-large_image_width=\"2000\" data-large_image_height=\"2000\" decoding=\"async\" fetchpriority=\"high\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-416x416.jpg 416…\" sizes=\"(max-width: 416px) 100vw, 416px\" …>"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "file": "run-3.json",
-      "score": 84,
-      "fcpMs": 1848.53825,
-      "lcpMs": 3772.8554999999997,
-      "cls": 0.10804406979563376,
-      "tbtMs": 9,
-      "siMs": 2108.4007070205444,
-      "totalKiB": 1197.04296875,
-      "imageKiB": 893.8212890625,
-      "requests": 48,
-      "observedLcpMs": 327,
-      "observedCls": 0.10804406979563376,
-      "images": [
-        {
-          "file": "tee-main-768x768.jpg",
-          "kib": 39.8
-        },
-        {
-          "file": "tee-detail-768x768.jpg",
-          "kib": 41.3
-        },
-        {
-          "file": "tee-back-768x768.jpg",
-          "kib": 39.1
-        },
-        {
-          "file": "trail-socks-2-pack-768x768.jpg",
-          "kib": 48.5
-        },
-        {
-          "file": "tee-main.jpg",
-          "kib": 626.1
-        },
-        {
-          "file": "summit-wool-beanie-768x768.jpg",
-          "kib": 49.6
-        },
-        {
-          "file": "basecamp-canvas-tote-768x768.jpg",
-          "kib": 49.3
-        }
-      ],
-      "lcpElement": null,
-      "layoutShifts": [
-        {
-          "score": 0.1079,
-          "node": "div#primary > main#main > div#product-13 > div.summary",
-          "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
-          "snippet": "<div class=\"summary entry-summary\">",
-          "rect": [
-            23,
-            724,
-            367,
-            542
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
-        {
-          "score": 0.0001,
-          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
-          "label": "/",
-          "snippet": "<span class=\"breadcrumb-separator\">",
-          "rect": [
-            181,
-            146,
-            15,
-            23
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img width=\"416\" height=\"416\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" class=\"wp-post-image\" alt=\"Synthetic placeholder photo: tee main\" data-caption=\"\" data-src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main.jpg\" data-large_image=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main.jpg\" data-large_image_width=\"2000\" data-large_image_height=\"2000\" decoding=\"async\" fetchpriority=\"high\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-416x416.jpg 416…\" sizes=\"(max-width: 416px) 100vw, 416px\" …>"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "file": "run-4.json",
-      "score": 84,
-      "fcpMs": 1848.23895,
-      "lcpMs": 3770.601599999999,
-      "cls": 0.10804406979563376,
-      "tbtMs": 13,
-      "siMs": 2114.4998232992493,
-      "totalKiB": 1197.7841796875,
+      "fcpMs": 1802.38575,
+      "lcpMs": 3792.23625,
+      "cls": 0.0003270294392507222,
+      "tbtMs": 167,
+      "siMs": 2093.1073921437396,
+      "totalKiB": 1197.78125,
       "imageKiB": 894.5908203125,
       "requests": 48,
-      "observedLcpMs": 336,
-      "observedCls": 0.10804406979563376,
-      "images": [
-        {
-          "file": "tee-main-768x768.jpg",
-          "kib": 39.8
-        },
-        {
-          "file": "tee-detail-768x768.jpg",
-          "kib": 41.3
-        },
-        {
-          "file": "tee-back-768x768.jpg",
-          "kib": 39.1
-        },
-        {
-          "file": "summit-wool-beanie-768x768.jpg",
-          "kib": 49.6
-        },
-        {
-          "file": "tee-main.jpg",
-          "kib": 626.1
-        },
-        {
-          "file": "fieldnote-cap-768x768.jpg",
-          "kib": 50.1
-        },
-        {
-          "file": "trail-socks-2-pack-768x768.jpg",
-          "kib": 48.5
-        }
-      ],
-      "lcpElement": null,
-      "layoutShifts": [
-        {
-          "score": 0.1079,
-          "node": "div#primary > main#main > div#product-13 > div.summary",
-          "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
-          "snippet": "<div class=\"summary entry-summary\">",
-          "rect": [
-            23,
-            724,
-            367,
-            542
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
-        {
-          "score": 0.0001,
-          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
-          "label": "/",
-          "snippet": "<span class=\"breadcrumb-separator\">",
-          "rect": [
-            181,
-            146,
-            15,
-            23
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img width=\"416\" height=\"416\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" class=\"wp-post-image\" alt=\"Synthetic placeholder photo: tee main\" data-caption=\"\" data-src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main.jpg\" data-large_image=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main.jpg\" data-large_image_width=\"2000\" data-large_image_height=\"2000\" decoding=\"async\" fetchpriority=\"high\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-416x416.jpg 416…\" sizes=\"(max-width: 416px) 100vw, 416px\" …>"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "file": "run-5.json",
-      "score": 85,
-      "fcpMs": 1804.9017000000001,
-      "lcpMs": 3770.569349999999,
-      "cls": 0.10804406979563376,
-      "tbtMs": 9,
-      "siMs": 1971.785229797928,
-      "totalKiB": 1197.779296875,
-      "imageKiB": 894.5908203125,
-      "requests": 48,
-      "observedLcpMs": 290,
-      "observedCls": 0.10804406979563376,
-      "images": [
-        {
-          "file": "tee-main-768x768.jpg",
-          "kib": 39.8
-        },
-        {
-          "file": "tee-detail-768x768.jpg",
-          "kib": 41.3
-        },
-        {
-          "file": "tee-back-768x768.jpg",
-          "kib": 39.1
-        },
-        {
-          "file": "trail-socks-2-pack-768x768.jpg",
-          "kib": 48.5
-        },
-        {
-          "file": "tee-main.jpg",
-          "kib": 626.1
-        },
-        {
-          "file": "summit-wool-beanie-768x768.jpg",
-          "kib": 49.6
-        },
-        {
-          "file": "fieldnote-cap-768x768.jpg",
-          "kib": 50.1
-        }
-      ],
-      "lcpElement": null,
-      "layoutShifts": [
-        {
-          "score": 0.1079,
-          "node": "div#primary > main#main > div#product-13 > div.summary",
-          "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
-          "snippet": "<div class=\"summary entry-summary\">",
-          "rect": [
-            23,
-            724,
-            367,
-            542
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
-        {
-          "score": 0.0001,
-          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
-          "label": "/",
-          "snippet": "<span class=\"breadcrumb-separator\">",
-          "rect": [
-            181,
-            146,
-            15,
-            23
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img width=\"416\" height=\"416\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" class=\"wp-post-image\" alt=\"Synthetic placeholder photo: tee main\" data-caption=\"\" data-src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main.jpg\" data-large_image=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main.jpg\" data-large_image_width=\"2000\" data-large_image_height=\"2000\" decoding=\"async\" fetchpriority=\"high\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-416x416.jpg 416…\" sizes=\"(max-width: 416px) 100vw, 416px\" …>"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "file": "run-6.json",
-      "score": 85,
-      "fcpMs": 1806.0672,
-      "lcpMs": 3770.9920999999977,
-      "cls": 0.10804406979563376,
-      "tbtMs": 11,
-      "siMs": 2061.0485187027707,
-      "totalKiB": 1197.0478515625,
-      "imageKiB": 893.8212890625,
-      "requests": 48,
-      "observedLcpMs": 296,
-      "observedCls": 0.10804406979563376,
-      "images": [
-        {
-          "file": "tee-main-768x768.jpg",
-          "kib": 39.8
-        },
-        {
-          "file": "tee-detail-768x768.jpg",
-          "kib": 41.3
-        },
-        {
-          "file": "tee-back-768x768.jpg",
-          "kib": 39.1
-        },
-        {
-          "file": "summit-wool-beanie-768x768.jpg",
-          "kib": 49.6
-        },
-        {
-          "file": "tee-main.jpg",
-          "kib": 626.1
-        },
-        {
-          "file": "trail-socks-2-pack-768x768.jpg",
-          "kib": 48.5
-        },
-        {
-          "file": "basecamp-canvas-tote-768x768.jpg",
-          "kib": 49.3
-        }
-      ],
-      "lcpElement": null,
-      "layoutShifts": [
-        {
-          "score": 0.1079,
-          "node": "div#primary > main#main > div#product-13 > div.summary",
-          "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
-          "snippet": "<div class=\"summary entry-summary\">",
-          "rect": [
-            23,
-            724,
-            367,
-            542
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
-        {
-          "score": 0.0001,
-          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
-          "label": "/",
-          "snippet": "<span class=\"breadcrumb-separator\">",
-          "rect": [
-            181,
-            146,
-            15,
-            23
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img width=\"416\" height=\"416\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" class=\"wp-post-image\" alt=\"Synthetic placeholder photo: tee main\" data-caption=\"\" data-src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main.jpg\" data-large_image=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main.jpg\" data-large_image_width=\"2000\" data-large_image_height=\"2000\" decoding=\"async\" fetchpriority=\"high\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-416x416.jpg 416…\" sizes=\"(max-width: 416px) 100vw, 416px\" …>"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "file": "run-7.json",
-      "score": 84,
-      "fcpMs": 1849.04665,
-      "lcpMs": 3769.92195,
-      "cls": 0.10804406979563376,
-      "tbtMs": 7,
-      "siMs": 2086.473375263495,
-      "totalKiB": 1197.4921875,
-      "imageKiB": 894.283203125,
-      "requests": 48,
-      "observedLcpMs": 304,
-      "observedCls": 0.10804406979563376,
-      "images": [
-        {
-          "file": "tee-main-768x768.jpg",
-          "kib": 39.8
-        },
-        {
-          "file": "tee-detail-768x768.jpg",
-          "kib": 41.3
-        },
-        {
-          "file": "tee-back-768x768.jpg",
-          "kib": 39.1
-        },
-        {
-          "file": "trail-socks-2-pack-768x768.jpg",
-          "kib": 48.5
-        },
-        {
-          "file": "tee-main.jpg",
-          "kib": 626.1
-        },
-        {
-          "file": "fieldnote-cap-768x768.jpg",
-          "kib": 50.1
-        },
-        {
-          "file": "basecamp-canvas-tote-768x768.jpg",
-          "kib": 49.3
-        }
-      ],
-      "lcpElement": null,
-      "layoutShifts": [
-        {
-          "score": 0.1079,
-          "node": "div#primary > main#main > div#product-13 > div.summary",
-          "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
-          "snippet": "<div class=\"summary entry-summary\">",
-          "rect": [
-            23,
-            724,
-            367,
-            542
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
-        {
-          "score": 0.0001,
-          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
-          "label": "/",
-          "snippet": "<span class=\"breadcrumb-separator\">",
-          "rect": [
-            181,
-            146,
-            15,
-            23
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img width=\"416\" height=\"416\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" class=\"wp-post-image\" alt=\"Synthetic placeholder photo: tee main\" data-caption=\"\" data-src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main.jpg\" data-large_image=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main.jpg\" data-large_image_width=\"2000\" data-large_image_height=\"2000\" decoding=\"async\" fetchpriority=\"high\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-416x416.jpg 416…\" sizes=\"(max-width: 416px) 100vw, 416px\" …>"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "file": "run-8.json",
-      "score": 84,
-      "fcpMs": 1850.225,
-      "lcpMs": 3767.5325000000003,
-      "cls": 0.10804406979563376,
-      "tbtMs": 13,
-      "siMs": 2018.0047778713392,
-      "totalKiB": 1197.7783203125,
-      "imageKiB": 894.5908203125,
-      "requests": 48,
-      "observedLcpMs": 327,
-      "observedCls": 0.10804406979563376,
-      "images": [
-        {
-          "file": "tee-main-768x768.jpg",
-          "kib": 39.8
-        },
-        {
-          "file": "tee-detail-768x768.jpg",
-          "kib": 41.3
-        },
-        {
-          "file": "tee-back-768x768.jpg",
-          "kib": 39.1
-        },
-        {
-          "file": "trail-socks-2-pack-768x768.jpg",
-          "kib": 48.5
-        },
-        {
-          "file": "tee-main.jpg",
-          "kib": 626.1
-        },
-        {
-          "file": "summit-wool-beanie-768x768.jpg",
-          "kib": 49.6
-        },
-        {
-          "file": "fieldnote-cap-768x768.jpg",
-          "kib": 50.1
-        }
-      ],
-      "lcpElement": null,
-      "layoutShifts": [
-        {
-          "score": 0.1079,
-          "node": "div#primary > main#main > div#product-13 > div.summary",
-          "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
-          "snippet": "<div class=\"summary entry-summary\">",
-          "rect": [
-            23,
-            724,
-            367,
-            542
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
-        {
-          "score": 0.0001,
-          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
-          "label": "/",
-          "snippet": "<span class=\"breadcrumb-separator\">",
-          "rect": [
-            181,
-            146,
-            15,
-            23
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img width=\"416\" height=\"416\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" class=\"wp-post-image\" alt=\"Synthetic placeholder photo: tee main\" data-caption=\"\" data-src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main.jpg\" data-large_image=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main.jpg\" data-large_image_width=\"2000\" data-large_image_height=\"2000\" decoding=\"async\" fetchpriority=\"high\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-416x416.jpg 416…\" sizes=\"(max-width: 416px) 100vw, 416px\" …>"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "file": "run-9.json",
-      "score": 85,
-      "fcpMs": 1849.85995,
-      "lcpMs": 3768.9033499999987,
-      "cls": 0.10804406979563376,
-      "tbtMs": 5,
-      "siMs": 1936.6832393474115,
-      "totalKiB": 1197.046875,
-      "imageKiB": 893.8212890625,
-      "requests": 48,
-      "observedLcpMs": 298,
-      "observedCls": 0.10804406979563376,
-      "images": [
-        {
-          "file": "tee-main-768x768.jpg",
-          "kib": 39.8
-        },
-        {
-          "file": "tee-detail-768x768.jpg",
-          "kib": 41.3
-        },
-        {
-          "file": "tee-back-768x768.jpg",
-          "kib": 39.1
-        },
-        {
-          "file": "summit-wool-beanie-768x768.jpg",
-          "kib": 49.6
-        },
-        {
-          "file": "tee-main.jpg",
-          "kib": 626.1
-        },
-        {
-          "file": "trail-socks-2-pack-768x768.jpg",
-          "kib": 48.5
-        },
-        {
-          "file": "basecamp-canvas-tote-768x768.jpg",
-          "kib": 49.3
-        }
-      ],
-      "lcpElement": null,
-      "layoutShifts": [
-        {
-          "score": 0.1079,
-          "node": "div#primary > main#main > div#product-13 > div.summary",
-          "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
-          "snippet": "<div class=\"summary entry-summary\">",
-          "rect": [
-            23,
-            724,
-            367,
-            542
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
-        {
-          "score": 0.0001,
-          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
-          "label": "/",
-          "snippet": "<span class=\"breadcrumb-separator\">",
-          "rect": [
-            181,
-            146,
-            15,
-            23
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img width=\"416\" height=\"416\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" class=\"wp-post-image\" alt=\"Synthetic placeholder photo: tee main\" data-caption=\"\" data-src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main.jpg\" data-large_image=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main.jpg\" data-large_image_width=\"2000\" data-large_image_height=\"2000\" decoding=\"async\" fetchpriority=\"high\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-416x416.jpg 416…\" sizes=\"(max-width: 416px) 100vw, 416px\" …>"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "file": "run-10.json",
-      "score": 85,
-      "fcpMs": 1805.0199000000002,
-      "lcpMs": 3775.0392,
-      "cls": 0.10804406979563376,
-      "tbtMs": 5,
-      "siMs": 2118.2426555086327,
-      "totalKiB": 1197.046875,
-      "imageKiB": 893.8212890625,
-      "requests": 48,
-      "observedLcpMs": 344,
-      "observedCls": 0.10804406979563376,
-      "images": [
-        {
-          "file": "tee-main-768x768.jpg",
-          "kib": 39.8
-        },
-        {
-          "file": "tee-detail-768x768.jpg",
-          "kib": 41.3
-        },
-        {
-          "file": "tee-back-768x768.jpg",
-          "kib": 39.1
-        },
-        {
-          "file": "summit-wool-beanie-768x768.jpg",
-          "kib": 49.6
-        },
-        {
-          "file": "tee-main.jpg",
-          "kib": 626.1
-        },
-        {
-          "file": "basecamp-canvas-tote-768x768.jpg",
-          "kib": 49.3
-        },
-        {
-          "file": "trail-socks-2-pack-768x768.jpg",
-          "kib": 48.5
-        }
-      ],
-      "lcpElement": null,
-      "layoutShifts": [
-        {
-          "score": 0.1079,
-          "node": "div#primary > main#main > div#product-13 > div.summary",
-          "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
-          "snippet": "<div class=\"summary entry-summary\">",
-          "rect": [
-            23,
-            724,
-            367,
-            542
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
-        {
-          "score": 0.0001,
-          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
-          "label": "/",
-          "snippet": "<span class=\"breadcrumb-separator\">",
-          "rect": [
-            181,
-            146,
-            15,
-            23
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img width=\"416\" height=\"416\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" class=\"wp-post-image\" alt=\"Synthetic placeholder photo: tee main\" data-caption=\"\" data-src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main.jpg\" data-large_image=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main.jpg\" data-large_image_width=\"2000\" data-large_image_height=\"2000\" decoding=\"async\" fetchpriority=\"high\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-416x416.jpg 416…\" sizes=\"(max-width: 416px) 100vw, 416px\" …>"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "file": "run-11.json",
-      "score": 85,
-      "fcpMs": 1807.6973999999998,
-      "lcpMs": 3771.448949999999,
-      "cls": 0.10804406979563376,
-      "tbtMs": 9,
-      "siMs": 2039.1925519837507,
-      "totalKiB": 1198.5439453125,
-      "imageKiB": 895.361328125,
-      "requests": 48,
-      "observedLcpMs": 343,
-      "observedCls": 0.10804406979563376,
-      "images": [
-        {
-          "file": "tee-main-768x768.jpg",
-          "kib": 39.8
-        },
-        {
-          "file": "tee-detail-768x768.jpg",
-          "kib": 41.3
-        },
-        {
-          "file": "tee-back-768x768.jpg",
-          "kib": 39.1
-        },
-        {
-          "file": "basecamp-canvas-tote-768x768.jpg",
-          "kib": 49.3
-        },
-        {
-          "file": "tee-main.jpg",
-          "kib": 626.1
-        },
-        {
-          "file": "fieldnote-cap-768x768.jpg",
-          "kib": 50.1
-        },
-        {
-          "file": "summit-wool-beanie-768x768.jpg",
-          "kib": 49.6
-        }
-      ],
-      "lcpElement": null,
-      "layoutShifts": [
-        {
-          "score": 0.1079,
-          "node": "div#primary > main#main > div#product-13 > div.summary",
-          "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
-          "snippet": "<div class=\"summary entry-summary\">",
-          "rect": [
-            23,
-            724,
-            367,
-            542
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
-        {
-          "score": 0.0001,
-          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
-          "label": "/",
-          "snippet": "<span class=\"breadcrumb-separator\">",
-          "rect": [
-            181,
-            146,
-            15,
-            23
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img width=\"416\" height=\"416\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" class=\"wp-post-image\" alt=\"Synthetic placeholder photo: tee main\" data-caption=\"\" data-src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main.jpg\" data-large_image=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main.jpg\" data-large_image_width=\"2000\" data-large_image_height=\"2000\" decoding=\"async\" fetchpriority=\"high\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-416x416.jpg 416…\" sizes=\"(max-width: 416px) 100vw, 416px\" …>"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "file": "run-12.json",
-      "score": 85,
-      "fcpMs": 1804.6337999999998,
-      "lcpMs": 3768.37465,
-      "cls": 0.10804406979563376,
-      "tbtMs": 9,
-      "siMs": 2051.498092137047,
-      "totalKiB": 1197.046875,
-      "imageKiB": 893.8212890625,
-      "requests": 48,
-      "observedLcpMs": 295,
-      "observedCls": 0.10804406979563376,
-      "images": [
-        {
-          "file": "tee-main-768x768.jpg",
-          "kib": 39.8
-        },
-        {
-          "file": "tee-detail-768x768.jpg",
-          "kib": 41.3
-        },
-        {
-          "file": "tee-back-768x768.jpg",
-          "kib": 39.1
-        },
-        {
-          "file": "summit-wool-beanie-768x768.jpg",
-          "kib": 49.6
-        },
-        {
-          "file": "tee-main.jpg",
-          "kib": 626.1
-        },
-        {
-          "file": "trail-socks-2-pack-768x768.jpg",
-          "kib": 48.5
-        },
-        {
-          "file": "basecamp-canvas-tote-768x768.jpg",
-          "kib": 49.3
-        }
-      ],
-      "lcpElement": null,
-      "layoutShifts": [
-        {
-          "score": 0.1079,
-          "node": "div#primary > main#main > div#product-13 > div.summary",
-          "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
-          "snippet": "<div class=\"summary entry-summary\">",
-          "rect": [
-            23,
-            724,
-            367,
-            542
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
-        {
-          "score": 0.0001,
-          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
-          "label": "/",
-          "snippet": "<span class=\"breadcrumb-separator\">",
-          "rect": [
-            181,
-            146,
-            15,
-            23
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img width=\"416\" height=\"416\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" class=\"wp-post-image\" alt=\"Synthetic placeholder photo: tee main\" data-caption=\"\" data-src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main.jpg\" data-large_image=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main.jpg\" data-large_image_width=\"2000\" data-large_image_height=\"2000\" decoding=\"async\" fetchpriority=\"high\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-416x416.jpg 416…\" sizes=\"(max-width: 416px) 100vw, 416px\" …>"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "file": "run-13.json",
-      "score": 85,
-      "fcpMs": 1854.6863500000002,
-      "lcpMs": 3769.6990499999993,
-      "cls": 0.10804406979563376,
-      "tbtMs": 0,
-      "siMs": 1945.7934986816363,
-      "totalKiB": 1198.544921875,
-      "imageKiB": 895.361328125,
-      "requests": 48,
-      "observedLcpMs": 318,
-      "observedCls": 0.10804406979563376,
-      "images": [
-        {
-          "file": "tee-main-768x768.jpg",
-          "kib": 39.8
-        },
-        {
-          "file": "tee-detail-768x768.jpg",
-          "kib": 41.3
-        },
-        {
-          "file": "tee-back-768x768.jpg",
-          "kib": 39.1
-        },
-        {
-          "file": "summit-wool-beanie-768x768.jpg",
-          "kib": 49.6
-        },
-        {
-          "file": "tee-main.jpg",
-          "kib": 626.1
-        },
-        {
-          "file": "fieldnote-cap-768x768.jpg",
-          "kib": 50.1
-        },
-        {
-          "file": "basecamp-canvas-tote-768x768.jpg",
-          "kib": 49.3
-        }
-      ],
-      "lcpElement": null,
-      "layoutShifts": [
-        {
-          "score": 0.1079,
-          "node": "div#primary > main#main > div#product-13 > div.summary",
-          "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
-          "snippet": "<div class=\"summary entry-summary\">",
-          "rect": [
-            23,
-            724,
-            367,
-            542
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
-        {
-          "score": 0.0001,
-          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
-          "label": "/",
-          "snippet": "<span class=\"breadcrumb-separator\">",
-          "rect": [
-            181,
-            146,
-            15,
-            23
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img width=\"416\" height=\"416\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" class=\"wp-post-image\" alt=\"Synthetic placeholder photo: tee main\" data-caption=\"\" data-src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main.jpg\" data-large_image=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main.jpg\" data-large_image_width=\"2000\" data-large_image_height=\"2000\" decoding=\"async\" fetchpriority=\"high\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-416x416.jpg 416…\" sizes=\"(max-width: 416px) 100vw, 416px\" …>"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "file": "run-14.json",
-      "score": 84,
-      "fcpMs": 1849.5511500000002,
-      "lcpMs": 3770.4446999999996,
-      "cls": 0.10804406979563376,
-      "tbtMs": 0,
-      "siMs": 2014.5603647166572,
-      "totalKiB": 1197.490234375,
-      "imageKiB": 894.283203125,
-      "requests": 48,
-      "observedLcpMs": 325,
-      "observedCls": 0.10804406979563376,
-      "images": [
-        {
-          "file": "tee-main-768x768.jpg",
-          "kib": 39.8
-        },
-        {
-          "file": "tee-detail-768x768.jpg",
-          "kib": 41.3
-        },
-        {
-          "file": "tee-back-768x768.jpg",
-          "kib": 39.1
-        },
-        {
-          "file": "trail-socks-2-pack-768x768.jpg",
-          "kib": 48.5
-        },
-        {
-          "file": "tee-main.jpg",
-          "kib": 626.1
-        },
-        {
-          "file": "basecamp-canvas-tote-768x768.jpg",
-          "kib": 49.3
-        },
-        {
-          "file": "fieldnote-cap-768x768.jpg",
-          "kib": 50.1
-        }
-      ],
-      "lcpElement": null,
-      "layoutShifts": [
-        {
-          "score": 0.1079,
-          "node": "div#primary > main#main > div#product-13 > div.summary",
-          "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
-          "snippet": "<div class=\"summary entry-summary\">",
-          "rect": [
-            23,
-            724,
-            367,
-            542
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
-        {
-          "score": 0.0001,
-          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
-          "label": "/",
-          "snippet": "<span class=\"breadcrumb-separator\">",
-          "rect": [
-            181,
-            146,
-            15,
-            23
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img width=\"416\" height=\"416\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" class=\"wp-post-image\" alt=\"Synthetic placeholder photo: tee main\" data-caption=\"\" data-src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main.jpg\" data-large_image=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main.jpg\" data-large_image_width=\"2000\" data-large_image_height=\"2000\" decoding=\"async\" fetchpriority=\"high\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-416x416.jpg 416…\" sizes=\"(max-width: 416px) 100vw, 416px\" …>"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "file": "run-15.json",
-      "score": 85,
-      "fcpMs": 1803.6784500000003,
-      "lcpMs": 3769.5373499999996,
-      "cls": 0.10804406979563376,
-      "tbtMs": 6,
-      "siMs": 1956.884653007646,
-      "totalKiB": 1197.783203125,
-      "imageKiB": 894.5908203125,
-      "requests": 48,
-      "observedLcpMs": 326,
-      "observedCls": 0.10804406979563376,
-      "images": [
-        {
-          "file": "tee-main-768x768.jpg",
-          "kib": 39.8
-        },
-        {
-          "file": "tee-detail-768x768.jpg",
-          "kib": 41.3
-        },
-        {
-          "file": "tee-back-768x768.jpg",
-          "kib": 39.1
-        },
-        {
-          "file": "summit-wool-beanie-768x768.jpg",
-          "kib": 49.6
-        },
-        {
-          "file": "tee-main.jpg",
-          "kib": 626.1
-        },
-        {
-          "file": "fieldnote-cap-768x768.jpg",
-          "kib": 50.1
-        },
-        {
-          "file": "trail-socks-2-pack-768x768.jpg",
-          "kib": 48.5
-        }
-      ],
-      "lcpElement": null,
-      "layoutShifts": [
-        {
-          "score": 0.1079,
-          "node": "div#primary > main#main > div#product-13 > div.summary",
-          "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
-          "snippet": "<div class=\"summary entry-summary\">",
-          "rect": [
-            23,
-            724,
-            367,
-            542
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
-        {
-          "score": 0.0001,
-          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
-          "label": "/",
-          "snippet": "<span class=\"breadcrumb-separator\">",
-          "rect": [
-            181,
-            146,
-            15,
-            23
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img width=\"416\" height=\"416\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" class=\"wp-post-image\" alt=\"Synthetic placeholder photo: tee main\" data-caption=\"\" data-src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main.jpg\" data-large_image=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main.jpg\" data-large_image_width=\"2000\" data-large_image_height=\"2000\" decoding=\"async\" fetchpriority=\"high\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-416x416.jpg 416…\" sizes=\"(max-width: 416px) 100vw, 416px\" …>"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
-            }
-          ]
-        }
-      ]
-    }
-  ],
-  "after": [
-    {
-      "file": "run-1.json",
-      "score": 87,
-      "fcpMs": 1860.47655,
-      "lcpMs": 3844.7854000000007,
-      "cls": 0.010095678295426036,
-      "tbtMs": 19,
-      "siMs": 1860.47655,
-      "totalKiB": 572.8681640625,
-      "imageKiB": 269.2421875,
-      "requests": 47,
-      "observedLcpMs": 378,
-      "observedCls": 0.010095678295426036,
+      "observedLcpMs": 377,
+      "observedCls": 0.0003270294392507222,
       "images": [
         {
           "file": "tee-main-768x768.jpg",
@@ -1517,8 +31,12 @@
           "kib": 50.1
         },
         {
-          "file": "basecamp-canvas-tote-768x768.jpg",
-          "kib": 49.3
+          "file": "tee-main.jpg",
+          "kib": 626.1
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
         },
         {
           "file": "summit-wool-beanie-768x768.jpg",
@@ -1527,24 +45,6 @@
       ],
       "lcpElement": null,
       "layoutShifts": [
-        {
-          "score": 0.0097,
-          "node": "div#primary > main#main > div#product-13 > div.summary",
-          "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
-          "snippet": "<div class=\"summary entry-summary\">",
-          "rect": [
-            23,
-            815,
-            367,
-            629
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
         {
           "score": 0.0002,
           "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
@@ -1568,6 +68,10 @@
             {
               "cause": "Web font loaded",
               "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
             }
           ]
         },
@@ -1586,10 +90,6 @@
             {
               "cause": "Web font loaded",
               "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
             }
           ]
         }
@@ -1597,17 +97,17 @@
     },
     {
       "file": "run-2.json",
-      "score": 85,
-      "fcpMs": 1807.09935,
-      "lcpMs": 3845.2085499999985,
-      "cls": 0.10372645368597098,
-      "tbtMs": 15,
-      "siMs": 1807.09935,
-      "totalKiB": 571.8193359375,
-      "imageKiB": 268.1640625,
-      "requests": 47,
-      "observedLcpMs": 313,
-      "observedCls": 0.10372645368597098,
+      "score": 83,
+      "fcpMs": 1802.7049499999994,
+      "lcpMs": 4053.1526999999987,
+      "cls": 0.10804406979563376,
+      "tbtMs": 0,
+      "siMs": 1943.2673589243084,
+      "totalKiB": 1197.0205078125,
+      "imageKiB": 893.8212890625,
+      "requests": 48,
+      "observedLcpMs": 299,
+      "observedCls": 0.10804406979563376,
       "images": [
         {
           "file": "tee-main-768x768.jpg",
@@ -1622,48 +122,34 @@
           "kib": 39.1
         },
         {
-          "file": "fieldnote-cap-768x768.jpg",
-          "kib": 50.1
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
         },
         {
           "file": "trail-socks-2-pack-768x768.jpg",
           "kib": 48.5
         },
         {
-          "file": "basecamp-canvas-tote-768x768.jpg",
-          "kib": 49.3
+          "file": "tee-main.jpg",
+          "kib": 626.1
         }
       ],
       "lcpElement": null,
       "layoutShifts": [
         {
-          "score": 0.0939,
-          "node": "main#main > div#product-13 > div.woocommerce-product-gallery > ol.flex-control-nav",
-          "label": "Synthetic placeholder photo: tee main",
-          "snippet": "<ol class=\"flex-control-nav flex-control-thumbs\">",
-          "rect": [
-            23,
-            695,
-            367,
-            78
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
-        {
-          "score": 0.0097,
+          "score": 0.1079,
           "node": "div#primary > main#main > div#product-13 > div.summary",
           "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
           "snippet": "<div class=\"summary entry-summary\">",
           "rect": [
             23,
-            815,
+            724,
             367,
-            629
+            542
           ],
           "causes": [
             {
@@ -1684,6 +170,10 @@
             23
           ],
           "causes": [
+            {
+              "cause": "Media element lacking an explicit size",
+              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+            },
             {
               "cause": "Web font loaded",
               "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
@@ -1710,17 +200,17 @@
     },
     {
       "file": "run-3.json",
-      "score": 85,
-      "fcpMs": 1806.2005500000005,
-      "lcpMs": 3756.7680000000005,
-      "cls": 0.10372645368597098,
-      "tbtMs": 19,
-      "siMs": 1806.2005500000005,
-      "totalKiB": 571.3720703125,
-      "imageKiB": 267.7021484375,
-      "requests": 47,
-      "observedLcpMs": 277,
-      "observedCls": 0.10372645368597098,
+      "score": 83,
+      "fcpMs": 1803.22905,
+      "lcpMs": 3936.428650000001,
+      "cls": 0.10804406979563376,
+      "tbtMs": 0,
+      "siMs": 1871.2117855208828,
+      "totalKiB": 1197.4931640625,
+      "imageKiB": 894.283203125,
+      "requests": 48,
+      "observedLcpMs": 259,
+      "observedCls": 0.10804406979563376,
       "images": [
         {
           "file": "tee-main-768x768.jpg",
@@ -1739,44 +229,30 @@
           "kib": 49.3
         },
         {
-          "file": "summit-wool-beanie-768x768.jpg",
-          "kib": 49.6
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
         },
         {
           "file": "trail-socks-2-pack-768x768.jpg",
           "kib": 48.5
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
         }
       ],
       "lcpElement": null,
       "layoutShifts": [
         {
-          "score": 0.0939,
-          "node": "main#main > div#product-13 > div.woocommerce-product-gallery > ol.flex-control-nav",
-          "label": "Synthetic placeholder photo: tee main",
-          "snippet": "<ol class=\"flex-control-nav flex-control-thumbs\">",
-          "rect": [
-            23,
-            695,
-            367,
-            78
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
-        {
-          "score": 0.0097,
+          "score": 0.1079,
           "node": "div#primary > main#main > div#product-13 > div.summary",
           "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
           "snippet": "<div class=\"summary entry-summary\">",
           "rect": [
             23,
-            815,
+            724,
             367,
-            629
+            542
           ],
           "causes": [
             {
@@ -1797,6 +273,10 @@
             23
           ],
           "causes": [
+            {
+              "cause": "Media element lacking an explicit size",
+              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+            },
             {
               "cause": "Web font loaded",
               "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
@@ -1823,17 +303,17 @@
     },
     {
       "file": "run-4.json",
-      "score": 85,
-      "fcpMs": 1806.6946499999997,
-      "lcpMs": 3845.6754499999997,
-      "cls": 0.10372645368597098,
-      "tbtMs": 11,
-      "siMs": 1806.6946499999997,
-      "totalKiB": 572.10546875,
-      "imageKiB": 268.4716796875,
-      "requests": 47,
-      "observedLcpMs": 309,
-      "observedCls": 0.10372645368597098,
+      "score": 83,
+      "fcpMs": 1802.7271499999997,
+      "lcpMs": 3939.41945,
+      "cls": 0.10826743218081902,
+      "tbtMs": 0,
+      "siMs": 1906.3995254551578,
+      "totalKiB": 1198.5849609375,
+      "imageKiB": 895.361328125,
+      "requests": 48,
+      "observedLcpMs": 271,
+      "observedCls": 0.10826743218081902,
       "images": [
         {
           "file": "tee-main-768x768.jpg",
@@ -1848,8 +328,238 @@
           "kib": 39.1
         },
         {
-          "file": "trail-socks-2-pack-768x768.jpg",
-          "kib": 48.5
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1079,
+          "node": "div#primary > main#main > div#product-13 > div.summary",
+          "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
+          "snippet": "<div class=\"summary entry-summary\">",
+          "rect": [
+            23,
+            724,
+            367,
+            542
+          ],
+          "causes": [
+            {
+              "cause": "Media element lacking an explicit size",
+              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+            }
+          ]
+        },
+        {
+          "score": 0.0002,
+          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
+          "label": "/",
+          "snippet": "<span class=\"breadcrumb-separator\">",
+          "rect": [
+            181,
+            146,
+            15,
+            23
+          ],
+          "causes": [
+            {
+              "cause": "Media element lacking an explicit size",
+              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
+            }
+          ]
+        },
+        {
+          "score": 0.0001,
+          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
+          "label": "/",
+          "snippet": "<span class=\"breadcrumb-separator\">",
+          "rect": [
+            181,
+            146,
+            15,
+            23
+          ],
+          "causes": [
+            {
+              "cause": "Web font loaded",
+              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "run-5.json",
+      "score": 83,
+      "fcpMs": 1802.6585999999993,
+      "lcpMs": 4053.1805999999997,
+      "cls": 0.10826743218081902,
+      "tbtMs": 0,
+      "siMs": 1955.7211362532348,
+      "totalKiB": 1198.5830078125,
+      "imageKiB": 895.361328125,
+      "requests": 48,
+      "observedLcpMs": 256,
+      "observedCls": 0.10826743218081902,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1079,
+          "node": "div#primary > main#main > div#product-13 > div.summary",
+          "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
+          "snippet": "<div class=\"summary entry-summary\">",
+          "rect": [
+            23,
+            724,
+            367,
+            542
+          ],
+          "causes": [
+            {
+              "cause": "Media element lacking an explicit size",
+              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+            }
+          ]
+        },
+        {
+          "score": 0.0002,
+          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
+          "label": "/",
+          "snippet": "<span class=\"breadcrumb-separator\">",
+          "rect": [
+            181,
+            146,
+            15,
+            23
+          ],
+          "causes": [
+            {
+              "cause": "Media element lacking an explicit size",
+              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
+            }
+          ]
+        },
+        {
+          "score": 0.0001,
+          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
+          "label": "/",
+          "snippet": "<span class=\"breadcrumb-separator\">",
+          "rect": [
+            181,
+            146,
+            15,
+            23
+          ],
+          "causes": [
+            {
+              "cause": "Web font loaded",
+              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "run-6.json",
+      "score": 84,
+      "fcpMs": 1802.4162000000006,
+      "lcpMs": 3785.784600000001,
+      "cls": 0.10804406979563376,
+      "tbtMs": 0,
+      "siMs": 1839.9893674802497,
+      "totalKiB": 1197.7822265625,
+      "imageKiB": 894.5908203125,
+      "requests": 48,
+      "observedLcpMs": 232,
+      "observedCls": 0.10804406979563376,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
         },
         {
           "file": "summit-wool-beanie-768x768.jpg",
@@ -1858,151 +568,28 @@
         {
           "file": "fieldnote-cap-768x768.jpg",
           "kib": 50.1
-        }
-      ],
-      "lcpElement": null,
-      "layoutShifts": [
-        {
-          "score": 0.0939,
-          "node": "main#main > div#product-13 > div.woocommerce-product-gallery > ol.flex-control-nav",
-          "label": "Synthetic placeholder photo: tee main",
-          "snippet": "<ol class=\"flex-control-nav flex-control-thumbs\">",
-          "rect": [
-            23,
-            695,
-            367,
-            78
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
-        {
-          "score": 0.0097,
-          "node": "div#primary > main#main > div#product-13 > div.summary",
-          "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
-          "snippet": "<div class=\"summary entry-summary\">",
-          "rect": [
-            23,
-            815,
-            367,
-            629
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
-        {
-          "score": 0.0001,
-          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
-          "label": "/",
-          "snippet": "<span class=\"breadcrumb-separator\">",
-          "rect": [
-            181,
-            146,
-            15,
-            23
-          ],
-          "causes": [
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "file": "run-5.json",
-      "score": 85,
-      "fcpMs": 1845.55865,
-      "lcpMs": 3844.76445,
-      "cls": 0.10372645368597098,
-      "tbtMs": 6,
-      "siMs": 1845.55865,
-      "totalKiB": 571.369140625,
-      "imageKiB": 267.7021484375,
-      "requests": 47,
-      "observedLcpMs": 373,
-      "observedCls": 0.10372645368597098,
-      "images": [
-        {
-          "file": "tee-main-768x768.jpg",
-          "kib": 39.8
-        },
-        {
-          "file": "tee-detail-768x768.jpg",
-          "kib": 41.3
-        },
-        {
-          "file": "tee-back-768x768.jpg",
-          "kib": 39.1
         },
         {
           "file": "trail-socks-2-pack-768x768.jpg",
           "kib": 48.5
         },
         {
-          "file": "summit-wool-beanie-768x768.jpg",
-          "kib": 49.6
-        },
-        {
-          "file": "basecamp-canvas-tote-768x768.jpg",
-          "kib": 49.3
+          "file": "tee-main.jpg",
+          "kib": 626.1
         }
       ],
       "lcpElement": null,
       "layoutShifts": [
         {
-          "score": 0.0939,
-          "node": "main#main > div#product-13 > div.woocommerce-product-gallery > ol.flex-control-nav",
-          "label": "Synthetic placeholder photo: tee main",
-          "snippet": "<ol class=\"flex-control-nav flex-control-thumbs\">",
-          "rect": [
-            23,
-            695,
-            367,
-            78
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
-        {
-          "score": 0.0097,
+          "score": 0.1079,
           "node": "div#primary > main#main > div#product-13 > div.summary",
           "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
           "snippet": "<div class=\"summary entry-summary\">",
           "rect": [
             23,
-            815,
+            724,
             367,
-            629
+            542
           ],
           "causes": [
             {
@@ -2024,118 +611,9 @@
           ],
           "causes": [
             {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
-            },
-            {
-              "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "file": "run-6.json",
-      "score": 85,
-      "fcpMs": 1805.5463999999997,
-      "lcpMs": 3846.104199999998,
-      "cls": 0.10372645368597098,
-      "tbtMs": 8,
-      "siMs": 1805.5463999999997,
-      "totalKiB": 571.373046875,
-      "imageKiB": 267.7021484375,
-      "requests": 47,
-      "observedLcpMs": 274,
-      "observedCls": 0.10372645368597098,
-      "images": [
-        {
-          "file": "tee-main-768x768.jpg",
-          "kib": 39.8
-        },
-        {
-          "file": "tee-detail-768x768.jpg",
-          "kib": 41.3
-        },
-        {
-          "file": "tee-back-768x768.jpg",
-          "kib": 39.1
-        },
-        {
-          "file": "summit-wool-beanie-768x768.jpg",
-          "kib": 49.6
-        },
-        {
-          "file": "basecamp-canvas-tote-768x768.jpg",
-          "kib": 49.3
-        },
-        {
-          "file": "trail-socks-2-pack-768x768.jpg",
-          "kib": 48.5
-        }
-      ],
-      "lcpElement": null,
-      "layoutShifts": [
-        {
-          "score": 0.0939,
-          "node": "main#main > div#product-13 > div.woocommerce-product-gallery > ol.flex-control-nav",
-          "label": "Synthetic placeholder photo: tee main",
-          "snippet": "<ol class=\"flex-control-nav flex-control-thumbs\">",
-          "rect": [
-            23,
-            695,
-            367,
-            78
-          ],
-          "causes": [
-            {
               "cause": "Media element lacking an explicit size",
               "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
-        {
-          "score": 0.0097,
-          "node": "div#primary > main#main > div#product-13 > div.summary",
-          "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
-          "snippet": "<div class=\"summary entry-summary\">",
-          "rect": [
-            23,
-            815,
-            367,
-            629
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
-        {
-          "score": 0.0001,
-          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
-          "label": "/",
-          "snippet": "<span class=\"breadcrumb-separator\">",
-          "rect": [
-            181,
-            146,
-            15,
-            23
-          ],
-          "causes": [
+            },
             {
               "cause": "Web font loaded",
               "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
@@ -2163,16 +641,16 @@
     {
       "file": "run-7.json",
       "score": 85,
-      "fcpMs": 1846.1507,
-      "lcpMs": 3844.0418500000005,
-      "cls": 0.10372645368597098,
-      "tbtMs": 3,
-      "siMs": 1846.1507,
-      "totalKiB": 572.8701171875,
-      "imageKiB": 269.2421875,
-      "requests": 47,
-      "observedLcpMs": 304,
-      "observedCls": 0.10372645368597098,
+      "fcpMs": 1802.688,
+      "lcpMs": 3784.317249999999,
+      "cls": 0.10803894432148227,
+      "tbtMs": 0,
+      "siMs": 1931.9761899885168,
+      "totalKiB": 1197.4912109375,
+      "imageKiB": 894.283203125,
+      "requests": 48,
+      "observedLcpMs": 241,
+      "observedCls": 0.10803894432148227,
       "images": [
         {
           "file": "tee-main-768x768.jpg",
@@ -2187,48 +665,34 @@
           "kib": 39.1
         },
         {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
           "file": "fieldnote-cap-768x768.jpg",
           "kib": 50.1
         },
         {
-          "file": "summit-wool-beanie-768x768.jpg",
-          "kib": 49.6
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
         },
         {
-          "file": "basecamp-canvas-tote-768x768.jpg",
-          "kib": 49.3
+          "file": "tee-main.jpg",
+          "kib": 626.1
         }
       ],
       "lcpElement": null,
       "layoutShifts": [
         {
-          "score": 0.0939,
-          "node": "main#main > div#product-13 > div.woocommerce-product-gallery > ol.flex-control-nav",
-          "label": "Synthetic placeholder photo: tee main",
-          "snippet": "<ol class=\"flex-control-nav flex-control-thumbs\">",
-          "rect": [
-            23,
-            695,
-            367,
-            78
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
-        {
-          "score": 0.0097,
+          "score": 0.1079,
           "node": "div#primary > main#main > div#product-13 > div.summary",
           "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
           "snippet": "<div class=\"summary entry-summary\">",
           "rect": [
             23,
-            815,
+            724,
             367,
-            629
+            542
           ],
           "causes": [
             {
@@ -2259,11 +723,29 @@
             },
             {
               "cause": "Web font loaded",
-              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
+              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
+            }
+          ]
+        },
+        {
+          "score": 0,
+          "node": "div.storefront-primary-navigation > div.col-full > nav#site-navigation > button#site-navigation-menu-toggle",
+          "label": "Menu",
+          "snippet": "<button id=\"site-navigation-menu-toggle\" class=\"menu-toggle\" aria-controls=\"site-navigation\" aria-expanded=\"false\">",
+          "rect": [
+            303,
+            26,
+            86,
+            44
+          ],
+          "causes": [
+            {
+              "cause": "Media element lacking an explicit size",
+              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
             },
             {
               "cause": "Web font loaded",
-              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
             },
             {
               "cause": "Web font loaded",
@@ -2275,17 +757,17 @@
     },
     {
       "file": "run-8.json",
-      "score": 85,
-      "fcpMs": 1805.6775,
-      "lcpMs": 3844.3157500000007,
-      "cls": 0.10372645368597098,
-      "tbtMs": 14,
-      "siMs": 1805.6775,
-      "totalKiB": 572.10546875,
-      "imageKiB": 268.4716796875,
-      "requests": 47,
-      "observedLcpMs": 286,
-      "observedCls": 0.10372645368597098,
+      "score": 83,
+      "fcpMs": 1802.6769000000004,
+      "lcpMs": 4053.3473999999997,
+      "cls": 0.10804406979563376,
+      "tbtMs": 0,
+      "siMs": 1930.0384731457293,
+      "totalKiB": 1198.5810546875,
+      "imageKiB": 895.361328125,
+      "requests": 48,
+      "observedLcpMs": 292,
+      "observedCls": 0.10804406979563376,
       "images": [
         {
           "file": "tee-main-768x768.jpg",
@@ -2300,48 +782,34 @@
           "kib": 39.1
         },
         {
-          "file": "trail-socks-2-pack-768x768.jpg",
-          "kib": 48.5
-        },
-        {
           "file": "fieldnote-cap-768x768.jpg",
           "kib": 50.1
         },
         {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
           "file": "summit-wool-beanie-768x768.jpg",
           "kib": 49.6
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
         }
       ],
       "lcpElement": null,
       "layoutShifts": [
         {
-          "score": 0.0939,
-          "node": "main#main > div#product-13 > div.woocommerce-product-gallery > ol.flex-control-nav",
-          "label": "Synthetic placeholder photo: tee main",
-          "snippet": "<ol class=\"flex-control-nav flex-control-thumbs\">",
-          "rect": [
-            23,
-            695,
-            367,
-            78
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
-        {
-          "score": 0.0097,
+          "score": 0.1079,
           "node": "div#primary > main#main > div#product-13 > div.summary",
           "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
           "snippet": "<div class=\"summary entry-summary\">",
           "rect": [
             23,
-            815,
+            724,
             367,
-            629
+            542
           ],
           "causes": [
             {
@@ -2362,6 +830,10 @@
             23
           ],
           "causes": [
+            {
+              "cause": "Media element lacking an explicit size",
+              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+            },
             {
               "cause": "Web font loaded",
               "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
@@ -2388,17 +860,17 @@
     },
     {
       "file": "run-9.json",
-      "score": 85,
-      "fcpMs": 1806.2904,
-      "lcpMs": 3846.289450000001,
-      "cls": 0.10372645368597098,
-      "tbtMs": 7,
-      "siMs": 1806.2904,
-      "totalKiB": 572.1083984375,
-      "imageKiB": 268.4716796875,
-      "requests": 47,
-      "observedLcpMs": 300,
-      "observedCls": 0.10372645368597098,
+      "score": 83,
+      "fcpMs": 1803.0147,
+      "lcpMs": 4053.5411999999997,
+      "cls": 0.10804406979563376,
+      "tbtMs": 0,
+      "siMs": 2008.112168971736,
+      "totalKiB": 1197.78125,
+      "imageKiB": 894.5908203125,
+      "requests": 48,
+      "observedLcpMs": 294,
+      "observedCls": 0.10804406979563376,
       "images": [
         {
           "file": "tee-main-768x768.jpg",
@@ -2413,48 +885,34 @@
           "kib": 39.1
         },
         {
-          "file": "fieldnote-cap-768x768.jpg",
-          "kib": 50.1
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
         },
         {
           "file": "summit-wool-beanie-768x768.jpg",
           "kib": 49.6
         },
         {
-          "file": "trail-socks-2-pack-768x768.jpg",
-          "kib": 48.5
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
         }
       ],
       "lcpElement": null,
       "layoutShifts": [
         {
-          "score": 0.0939,
-          "node": "main#main > div#product-13 > div.woocommerce-product-gallery > ol.flex-control-nav",
-          "label": "Synthetic placeholder photo: tee main",
-          "snippet": "<ol class=\"flex-control-nav flex-control-thumbs\">",
-          "rect": [
-            23,
-            695,
-            367,
-            78
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
-        {
-          "score": 0.0097,
+          "score": 0.1079,
           "node": "div#primary > main#main > div#product-13 > div.summary",
           "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
           "snippet": "<div class=\"summary entry-summary\">",
           "rect": [
             23,
-            815,
+            724,
             367,
-            629
+            542
           ],
           "causes": [
             {
@@ -2475,6 +933,10 @@
             23
           ],
           "causes": [
+            {
+              "cause": "Media element lacking an explicit size",
+              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+            },
             {
               "cause": "Web font loaded",
               "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
@@ -2501,17 +963,17 @@
     },
     {
       "file": "run-10.json",
-      "score": 85,
-      "fcpMs": 1805.5044,
-      "lcpMs": 3772.2604499999998,
-      "cls": 0.10372645368597098,
-      "tbtMs": 13,
-      "siMs": 1805.5044,
-      "totalKiB": 572.8701171875,
-      "imageKiB": 269.2421875,
-      "requests": 47,
-      "observedLcpMs": 308,
-      "observedCls": 0.10372645368597098,
+      "score": 83,
+      "fcpMs": 1802.9106000000002,
+      "lcpMs": 4053.4551000000006,
+      "cls": 0.10804406979563376,
+      "tbtMs": 0,
+      "siMs": 1965.9035836308667,
+      "totalKiB": 1197.0205078125,
+      "imageKiB": 893.8212890625,
+      "requests": 48,
+      "observedLcpMs": 260,
+      "observedCls": 0.10804406979563376,
       "images": [
         {
           "file": "tee-main-768x768.jpg",
@@ -2530,44 +992,30 @@
           "kib": 49.3
         },
         {
-          "file": "fieldnote-cap-768x768.jpg",
-          "kib": 50.1
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
         },
         {
           "file": "summit-wool-beanie-768x768.jpg",
           "kib": 49.6
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
         }
       ],
       "lcpElement": null,
       "layoutShifts": [
         {
-          "score": 0.0939,
-          "node": "main#main > div#product-13 > div.woocommerce-product-gallery > ol.flex-control-nav",
-          "label": "Synthetic placeholder photo: tee main",
-          "snippet": "<ol class=\"flex-control-nav flex-control-thumbs\">",
-          "rect": [
-            23,
-            695,
-            367,
-            78
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
-        {
-          "score": 0.0097,
+          "score": 0.1079,
           "node": "div#primary > main#main > div#product-13 > div.summary",
           "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
           "snippet": "<div class=\"summary entry-summary\">",
           "rect": [
             23,
-            815,
+            724,
             367,
-            629
+            542
           ],
           "causes": [
             {
@@ -2588,6 +1036,10 @@
             23
           ],
           "causes": [
+            {
+              "cause": "Media element lacking an explicit size",
+              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+            },
             {
               "cause": "Web font loaded",
               "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
@@ -2614,17 +1066,17 @@
     },
     {
       "file": "run-11.json",
-      "score": 85,
-      "fcpMs": 1806.72255,
-      "lcpMs": 3845.224649999999,
-      "cls": 0.10372645368597098,
-      "tbtMs": 11,
-      "siMs": 1806.72255,
-      "totalKiB": 572.8681640625,
-      "imageKiB": 269.2421875,
-      "requests": 47,
-      "observedLcpMs": 278,
-      "observedCls": 0.10372645368597098,
+      "score": 83,
+      "fcpMs": 1802.51775,
+      "lcpMs": 4053.023999999999,
+      "cls": 0.10804406979563376,
+      "tbtMs": 0,
+      "siMs": 1964.2456767984,
+      "totalKiB": 1198.5830078125,
+      "imageKiB": 895.361328125,
+      "requests": 48,
+      "observedLcpMs": 263,
+      "observedCls": 0.10804406979563376,
       "images": [
         {
           "file": "tee-main-768x768.jpg",
@@ -2649,38 +1101,24 @@
         {
           "file": "summit-wool-beanie-768x768.jpg",
           "kib": 49.6
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
         }
       ],
       "lcpElement": null,
       "layoutShifts": [
         {
-          "score": 0.0939,
-          "node": "main#main > div#product-13 > div.woocommerce-product-gallery > ol.flex-control-nav",
-          "label": "Synthetic placeholder photo: tee main",
-          "snippet": "<ol class=\"flex-control-nav flex-control-thumbs\">",
-          "rect": [
-            23,
-            695,
-            367,
-            78
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
-        {
-          "score": 0.0097,
+          "score": 0.1079,
           "node": "div#primary > main#main > div#product-13 > div.summary",
           "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
           "snippet": "<div class=\"summary entry-summary\">",
           "rect": [
             23,
-            815,
+            724,
             367,
-            629
+            542
           ],
           "causes": [
             {
@@ -2701,6 +1139,10 @@
             23
           ],
           "causes": [
+            {
+              "cause": "Media element lacking an explicit size",
+              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+            },
             {
               "cause": "Web font loaded",
               "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
@@ -2727,17 +1169,17 @@
     },
     {
       "file": "run-12.json",
-      "score": 85,
-      "fcpMs": 1805.4025500000007,
-      "lcpMs": 3843.503900000001,
-      "cls": 0.10372645368597098,
-      "tbtMs": 7,
-      "siMs": 1805.4025500000007,
-      "totalKiB": 571.81640625,
-      "imageKiB": 268.1640625,
-      "requests": 47,
-      "observedLcpMs": 362,
-      "observedCls": 0.10372645368597098,
+      "score": 83,
+      "fcpMs": 1802.67705,
+      "lcpMs": 3936.8926500000016,
+      "cls": 0.10804406979563376,
+      "tbtMs": 0,
+      "siMs": 1873.0719999279286,
+      "totalKiB": 1197.0205078125,
+      "imageKiB": 893.8212890625,
+      "requests": 48,
+      "observedLcpMs": 259,
+      "observedCls": 0.10804406979563376,
       "images": [
         {
           "file": "tee-main-768x768.jpg",
@@ -2752,48 +1194,34 @@
           "kib": 39.1
         },
         {
-          "file": "trail-socks-2-pack-768x768.jpg",
-          "kib": 48.5
-        },
-        {
           "file": "basecamp-canvas-tote-768x768.jpg",
           "kib": 49.3
         },
         {
-          "file": "fieldnote-cap-768x768.jpg",
-          "kib": 50.1
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
         }
       ],
       "lcpElement": null,
       "layoutShifts": [
         {
-          "score": 0.0939,
-          "node": "main#main > div#product-13 > div.woocommerce-product-gallery > ol.flex-control-nav",
-          "label": "Synthetic placeholder photo: tee main",
-          "snippet": "<ol class=\"flex-control-nav flex-control-thumbs\">",
-          "rect": [
-            23,
-            695,
-            367,
-            78
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
-        {
-          "score": 0.0097,
+          "score": 0.1079,
           "node": "div#primary > main#main > div#product-13 > div.summary",
           "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
           "snippet": "<div class=\"summary entry-summary\">",
           "rect": [
             23,
-            815,
+            724,
             367,
-            629
+            542
           ],
           "causes": [
             {
@@ -2814,6 +1242,10 @@
             23
           ],
           "causes": [
+            {
+              "cause": "Media element lacking an explicit size",
+              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+            },
             {
               "cause": "Web font loaded",
               "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
@@ -2840,17 +1272,342 @@
     },
     {
       "file": "run-13.json",
-      "score": 89,
-      "fcpMs": 1807.5091500000003,
-      "lcpMs": 3255.4859,
-      "cls": 0.10372645368597098,
-      "tbtMs": 13,
-      "siMs": 1807.5091500000003,
-      "totalKiB": 572.8701171875,
+      "score": 83,
+      "fcpMs": 1802.7964500000003,
+      "lcpMs": 4054.0091999999986,
+      "cls": 0.10804406979563376,
+      "tbtMs": 0,
+      "siMs": 1960.0973626872087,
+      "totalKiB": 1197.017578125,
+      "imageKiB": 893.8212890625,
+      "requests": 48,
+      "observedLcpMs": 263,
+      "observedCls": 0.10804406979563376,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1079,
+          "node": "div#primary > main#main > div#product-13 > div.summary",
+          "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
+          "snippet": "<div class=\"summary entry-summary\">",
+          "rect": [
+            23,
+            724,
+            367,
+            542
+          ],
+          "causes": [
+            {
+              "cause": "Media element lacking an explicit size",
+              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+            }
+          ]
+        },
+        {
+          "score": 0.0001,
+          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
+          "label": "/",
+          "snippet": "<span class=\"breadcrumb-separator\">",
+          "rect": [
+            181,
+            146,
+            15,
+            23
+          ],
+          "causes": [
+            {
+              "cause": "Media element lacking an explicit size",
+              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "run-14.json",
+      "score": 83,
+      "fcpMs": 1802.9514,
+      "lcpMs": 4054.1843999999987,
+      "cls": 0.10804406979563376,
+      "tbtMs": 1,
+      "siMs": 1907.200938181847,
+      "totalKiB": 1197.4931640625,
+      "imageKiB": 894.283203125,
+      "requests": 48,
+      "observedLcpMs": 287,
+      "observedCls": 0.10804406979563376,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1079,
+          "node": "div#primary > main#main > div#product-13 > div.summary",
+          "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
+          "snippet": "<div class=\"summary entry-summary\">",
+          "rect": [
+            23,
+            724,
+            367,
+            542
+          ],
+          "causes": [
+            {
+              "cause": "Media element lacking an explicit size",
+              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+            }
+          ]
+        },
+        {
+          "score": 0.0001,
+          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
+          "label": "/",
+          "snippet": "<span class=\"breadcrumb-separator\">",
+          "rect": [
+            181,
+            146,
+            15,
+            23
+          ],
+          "causes": [
+            {
+              "cause": "Media element lacking an explicit size",
+              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "run-15.json",
+      "score": 83,
+      "fcpMs": 1802.78055,
+      "lcpMs": 3934.990899999999,
+      "cls": 0.10826743218081902,
+      "tbtMs": 0,
+      "siMs": 1953.5866991420003,
+      "totalKiB": 1197.017578125,
+      "imageKiB": 893.8212890625,
+      "requests": 48,
+      "observedLcpMs": 262,
+      "observedCls": 0.10826743218081902,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "tee-main.jpg",
+          "kib": 626.1
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.1079,
+          "node": "div#primary > main#main > div#product-13 > div.summary",
+          "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
+          "snippet": "<div class=\"summary entry-summary\">",
+          "rect": [
+            23,
+            724,
+            367,
+            542
+          ],
+          "causes": [
+            {
+              "cause": "Media element lacking an explicit size",
+              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+            }
+          ]
+        },
+        {
+          "score": 0.0002,
+          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
+          "label": "/",
+          "snippet": "<span class=\"breadcrumb-separator\">",
+          "rect": [
+            181,
+            146,
+            15,
+            23
+          ],
+          "causes": [
+            {
+              "cause": "Media element lacking an explicit size",
+              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
+            }
+          ]
+        },
+        {
+          "score": 0.0001,
+          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
+          "label": "/",
+          "snippet": "<span class=\"breadcrumb-separator\">",
+          "rect": [
+            181,
+            146,
+            15,
+            23
+          ],
+          "causes": [
+            {
+              "cause": "Web font loaded",
+              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "after": [
+    {
+      "file": "run-1.json",
+      "score": 87,
+      "fcpMs": 1803.2902500000002,
+      "lcpMs": 3937.657000000001,
+      "cls": 0.0003270294392507222,
+      "tbtMs": 0,
+      "siMs": 1803.2902500000002,
+      "totalKiB": 572.9228515625,
       "imageKiB": 269.2421875,
       "requests": 47,
-      "observedLcpMs": 284,
-      "observedCls": 0.10372645368597098,
+      "observedLcpMs": 295,
+      "observedCls": 0.0003270294392507222,
       "images": [
         {
           "file": "tee-main-768x768.jpg",
@@ -2880,38 +1637,32 @@
       "lcpElement": null,
       "layoutShifts": [
         {
-          "score": 0.0939,
-          "node": "main#main > div#product-13 > div.woocommerce-product-gallery > ol.flex-control-nav",
-          "label": "Synthetic placeholder photo: tee main",
-          "snippet": "<ol class=\"flex-control-nav flex-control-thumbs\">",
+          "score": 0.0002,
+          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
+          "label": "/",
+          "snippet": "<span class=\"breadcrumb-separator\">",
           "rect": [
-            23,
-            695,
-            367,
-            78
+            181,
+            146,
+            15,
+            23
           ],
           "causes": [
             {
               "cause": "Media element lacking an explicit size",
               "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
-        {
-          "score": 0.0097,
-          "node": "div#primary > main#main > div#product-13 > div.summary",
-          "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
-          "snippet": "<div class=\"summary entry-summary\">",
-          "rect": [
-            23,
-            815,
-            367,
-            629
-          ],
-          "causes": [
+            },
             {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
             }
           ]
         },
@@ -2927,6 +1678,75 @@
             23
           ],
           "causes": [
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "run-2.json",
+      "score": 87,
+      "fcpMs": 1802.7361499999995,
+      "lcpMs": 3940.188949999998,
+      "cls": 0.0001036670540654642,
+      "tbtMs": 0,
+      "siMs": 1802.7361499999995,
+      "totalKiB": 571.3603515625,
+      "imageKiB": 267.7021484375,
+      "requests": 47,
+      "observedLcpMs": 291,
+      "observedCls": 0.0001036670540654642,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.0001,
+          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
+          "label": "/",
+          "snippet": "<span class=\"breadcrumb-separator\">",
+          "rect": [
+            181,
+            146,
+            15,
+            23
+          ],
+          "causes": [
+            {
+              "cause": "Media element lacking an explicit size",
+              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+            },
             {
               "cause": "Web font loaded",
               "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
@@ -2952,18 +1772,898 @@
       ]
     },
     {
-      "file": "run-14.json",
-      "score": 85,
-      "fcpMs": 1806.1881,
-      "lcpMs": 3845.5178,
-      "cls": 0.10372645368597098,
-      "tbtMs": 12,
-      "siMs": 1806.1881,
-      "totalKiB": 572.109375,
+      "file": "run-3.json",
+      "score": 87,
+      "fcpMs": 1802.3339999999998,
+      "lcpMs": 3941.9015000000004,
+      "cls": 0.0003270294392507222,
+      "tbtMs": 0,
+      "siMs": 1802.3339999999998,
+      "totalKiB": 571.830078125,
+      "imageKiB": 268.1640625,
+      "requests": 47,
+      "observedLcpMs": 268,
+      "observedCls": 0.0003270294392507222,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.0002,
+          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
+          "label": "/",
+          "snippet": "<span class=\"breadcrumb-separator\">",
+          "rect": [
+            181,
+            146,
+            15,
+            23
+          ],
+          "causes": [
+            {
+              "cause": "Media element lacking an explicit size",
+              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
+            }
+          ]
+        },
+        {
+          "score": 0.0001,
+          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
+          "label": "/",
+          "snippet": "<span class=\"breadcrumb-separator\">",
+          "rect": [
+            181,
+            146,
+            15,
+            23
+          ],
+          "causes": [
+            {
+              "cause": "Web font loaded",
+              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "run-4.json",
+      "score": 87,
+      "fcpMs": 1802.1836999999996,
+      "lcpMs": 3943.0995999999996,
+      "cls": 0.0001036670540654642,
+      "tbtMs": 0,
+      "siMs": 1802.1836999999996,
+      "totalKiB": 572.9228515625,
+      "imageKiB": 269.2421875,
+      "requests": 47,
+      "observedLcpMs": 299,
+      "observedCls": 0.0001036670540654642,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.0001,
+          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
+          "label": "/",
+          "snippet": "<span class=\"breadcrumb-separator\">",
+          "rect": [
+            181,
+            146,
+            15,
+            23
+          ],
+          "causes": [
+            {
+              "cause": "Media element lacking an explicit size",
+              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "run-5.json",
+      "score": 87,
+      "fcpMs": 1802.70075,
+      "lcpMs": 3934.8127499999987,
+      "cls": 0.0001036670540654642,
+      "tbtMs": 0,
+      "siMs": 1802.70075,
+      "totalKiB": 572.923828125,
+      "imageKiB": 269.2421875,
+      "requests": 47,
+      "observedLcpMs": 282,
+      "observedCls": 0.0001036670540654642,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.0001,
+          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
+          "label": "/",
+          "snippet": "<span class=\"breadcrumb-separator\">",
+          "rect": [
+            181,
+            146,
+            15,
+            23
+          ],
+          "causes": [
+            {
+              "cause": "Media element lacking an explicit size",
+              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "run-6.json",
+      "score": 87,
+      "fcpMs": 1803.4585499999998,
+      "lcpMs": 3937.2359000000006,
+      "cls": 0.0001036670540654642,
+      "tbtMs": 0,
+      "siMs": 1803.4585499999998,
+      "totalKiB": 572.921875,
+      "imageKiB": 269.2421875,
+      "requests": 47,
+      "observedLcpMs": 260,
+      "observedCls": 0.0001036670540654642,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.0001,
+          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
+          "label": "/",
+          "snippet": "<span class=\"breadcrumb-separator\">",
+          "rect": [
+            181,
+            146,
+            15,
+            23
+          ],
+          "causes": [
+            {
+              "cause": "Media element lacking an explicit size",
+              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "run-7.json",
+      "score": 87,
+      "fcpMs": 1802.2875000000004,
+      "lcpMs": 3937.4480000000017,
+      "cls": 0.0003270294392507222,
+      "tbtMs": 0,
+      "siMs": 1802.2875000000004,
+      "totalKiB": 572.1181640625,
       "imageKiB": 268.4716796875,
       "requests": 47,
-      "observedLcpMs": 399,
-      "observedCls": 0.10372645368597098,
+      "observedLcpMs": 294,
+      "observedCls": 0.0003270294392507222,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.0002,
+          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
+          "label": "/",
+          "snippet": "<span class=\"breadcrumb-separator\">",
+          "rect": [
+            181,
+            146,
+            15,
+            23
+          ],
+          "causes": [
+            {
+              "cause": "Media element lacking an explicit size",
+              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
+            }
+          ]
+        },
+        {
+          "score": 0.0001,
+          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
+          "label": "/",
+          "snippet": "<span class=\"breadcrumb-separator\">",
+          "rect": [
+            181,
+            146,
+            15,
+            23
+          ],
+          "causes": [
+            {
+              "cause": "Web font loaded",
+              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "run-8.json",
+      "score": 87,
+      "fcpMs": 1803.5404500000002,
+      "lcpMs": 3937.3976000000002,
+      "cls": 0.0003270294392507222,
+      "tbtMs": 0,
+      "siMs": 1803.5404500000002,
+      "totalKiB": 571.8330078125,
+      "imageKiB": 268.1640625,
+      "requests": 47,
+      "observedLcpMs": 287,
+      "observedCls": 0.0003270294392507222,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.0002,
+          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
+          "label": "/",
+          "snippet": "<span class=\"breadcrumb-separator\">",
+          "rect": [
+            181,
+            146,
+            15,
+            23
+          ],
+          "causes": [
+            {
+              "cause": "Media element lacking an explicit size",
+              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
+            }
+          ]
+        },
+        {
+          "score": 0.0001,
+          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
+          "label": "/",
+          "snippet": "<span class=\"breadcrumb-separator\">",
+          "rect": [
+            181,
+            146,
+            15,
+            23
+          ],
+          "causes": [
+            {
+              "cause": "Web font loaded",
+              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "run-9.json",
+      "score": 87,
+      "fcpMs": 1802.6147999999998,
+      "lcpMs": 3932.382399999998,
+      "cls": 0.0001036670540654642,
+      "tbtMs": 0,
+      "siMs": 1802.6147999999998,
+      "totalKiB": 571.830078125,
+      "imageKiB": 268.1640625,
+      "requests": 47,
+      "observedLcpMs": 293,
+      "observedCls": 0.0001036670540654642,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.0001,
+          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
+          "label": "/",
+          "snippet": "<span class=\"breadcrumb-separator\">",
+          "rect": [
+            181,
+            146,
+            15,
+            23
+          ],
+          "causes": [
+            {
+              "cause": "Media element lacking an explicit size",
+              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "run-10.json",
+      "score": 87,
+      "fcpMs": 1802.2621499999998,
+      "lcpMs": 3939.6384500000004,
+      "cls": 0.00009854157991397592,
+      "tbtMs": 0,
+      "siMs": 1802.2621499999998,
+      "totalKiB": 572.9208984375,
+      "imageKiB": 269.2421875,
+      "requests": 47,
+      "observedLcpMs": 345,
+      "observedCls": 0.00009854157991397592,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.0001,
+          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
+          "label": "/",
+          "snippet": "<span class=\"breadcrumb-separator\">",
+          "rect": [
+            181,
+            146,
+            15,
+            23
+          ],
+          "causes": [
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
+            }
+          ]
+        },
+        {
+          "score": 0,
+          "node": "div.storefront-primary-navigation > div.col-full > nav#site-navigation > button#site-navigation-menu-toggle",
+          "label": "Menu",
+          "snippet": "<button id=\"site-navigation-menu-toggle\" class=\"menu-toggle\" aria-controls=\"site-navigation\" aria-expanded=\"false\">",
+          "rect": [
+            303,
+            26,
+            86,
+            44
+          ],
+          "causes": [
+            {
+              "cause": "Media element lacking an explicit size",
+              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "run-11.json",
+      "score": 87,
+      "fcpMs": 1802.5019999999997,
+      "lcpMs": 3939.2084999999993,
+      "cls": 0.0003270294392507222,
+      "tbtMs": 0,
+      "siMs": 1802.5019999999997,
+      "totalKiB": 572.921875,
+      "imageKiB": 269.2421875,
+      "requests": 47,
+      "observedLcpMs": 300,
+      "observedCls": 0.0003270294392507222,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.0002,
+          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
+          "label": "/",
+          "snippet": "<span class=\"breadcrumb-separator\">",
+          "rect": [
+            181,
+            146,
+            15,
+            23
+          ],
+          "causes": [
+            {
+              "cause": "Media element lacking an explicit size",
+              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
+            }
+          ]
+        },
+        {
+          "score": 0.0001,
+          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
+          "label": "/",
+          "snippet": "<span class=\"breadcrumb-separator\">",
+          "rect": [
+            181,
+            146,
+            15,
+            23
+          ],
+          "causes": [
+            {
+              "cause": "Web font loaded",
+              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "run-12.json",
+      "score": 87,
+      "fcpMs": 1802.9028000000005,
+      "lcpMs": 3938.394650000001,
+      "cls": 0.0001036670540654642,
+      "tbtMs": 0,
+      "siMs": 1802.9028000000005,
+      "totalKiB": 572.1181640625,
+      "imageKiB": 268.4716796875,
+      "requests": 47,
+      "observedLcpMs": 313,
+      "observedCls": 0.0001036670540654642,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "summit-wool-beanie-768x768.jpg",
+          "kib": 49.6
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.0001,
+          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
+          "label": "/",
+          "snippet": "<span class=\"breadcrumb-separator\">",
+          "rect": [
+            181,
+            146,
+            15,
+            23
+          ],
+          "causes": [
+            {
+              "cause": "Media element lacking an explicit size",
+              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "run-13.json",
+      "score": 87,
+      "fcpMs": 1802.4587999999999,
+      "lcpMs": 3934.490149999999,
+      "cls": 0.0003270294392507222,
+      "tbtMs": 0,
+      "siMs": 1802.4587999999999,
+      "totalKiB": 571.3603515625,
+      "imageKiB": 267.7021484375,
+      "requests": 47,
+      "observedLcpMs": 283,
+      "observedCls": 0.0003270294392507222,
       "images": [
         {
           "file": "tee-main-768x768.jpg",
@@ -2982,49 +2682,43 @@
           "kib": 49.6
         },
         {
-          "file": "trail-socks-2-pack-768x768.jpg",
-          "kib": 48.5
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
         },
         {
-          "file": "fieldnote-cap-768x768.jpg",
-          "kib": 50.1
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
         }
       ],
       "lcpElement": null,
       "layoutShifts": [
         {
-          "score": 0.0939,
-          "node": "main#main > div#product-13 > div.woocommerce-product-gallery > ol.flex-control-nav",
-          "label": "Synthetic placeholder photo: tee main",
-          "snippet": "<ol class=\"flex-control-nav flex-control-thumbs\">",
+          "score": 0.0002,
+          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
+          "label": "/",
+          "snippet": "<span class=\"breadcrumb-separator\">",
           "rect": [
-            23,
-            695,
-            367,
-            78
+            181,
+            146,
+            15,
+            23
           ],
           "causes": [
             {
               "cause": "Media element lacking an explicit size",
               "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
-        {
-          "score": 0.0097,
-          "node": "div#primary > main#main > div#product-13 > div.summary",
-          "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
-          "snippet": "<div class=\"summary entry-summary\">",
-          "rect": [
-            23,
-            815,
-            367,
-            629
-          ],
-          "causes": [
+            },
             {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdu3cOWxw.woff2"
             }
           ]
         },
@@ -3040,6 +2734,75 @@
             23
           ],
           "causes": [
+            {
+              "cause": "Web font loaded",
+              "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdu3cOWxw.woff2"
+            },
+            {
+              "cause": "Web font loaded",
+              "extra": "http://127.0.0.1:11000/wp-content/themes/storefront/assets/fonts/fa-solid-900.woff2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "run-14.json",
+      "score": 87,
+      "fcpMs": 1803.4931999999997,
+      "lcpMs": 3937.6691000000005,
+      "cls": 0.0001036670540654642,
+      "tbtMs": 0,
+      "siMs": 1803.4931999999997,
+      "totalKiB": 571.83203125,
+      "imageKiB": 268.1640625,
+      "requests": 47,
+      "observedLcpMs": 341,
+      "observedCls": 0.0001036670540654642,
+      "images": [
+        {
+          "file": "tee-main-768x768.jpg",
+          "kib": 39.8
+        },
+        {
+          "file": "tee-detail-768x768.jpg",
+          "kib": 41.3
+        },
+        {
+          "file": "tee-back-768x768.jpg",
+          "kib": 39.1
+        },
+        {
+          "file": "fieldnote-cap-768x768.jpg",
+          "kib": 50.1
+        },
+        {
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
+        }
+      ],
+      "lcpElement": null,
+      "layoutShifts": [
+        {
+          "score": 0.0001,
+          "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
+          "label": "/",
+          "snippet": "<span class=\"breadcrumb-separator\">",
+          "rect": [
+            181,
+            146,
+            15,
+            23
+          ],
+          "causes": [
+            {
+              "cause": "Media element lacking an explicit size",
+              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+            },
             {
               "cause": "Web font loaded",
               "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
@@ -3066,17 +2829,17 @@
     },
     {
       "file": "run-15.json",
-      "score": 85,
-      "fcpMs": 1844.8093,
-      "lcpMs": 3830.347950000001,
-      "cls": 0.10372645368597098,
+      "score": 87,
+      "fcpMs": 1803.8185500000002,
+      "lcpMs": 3931.5516499999994,
+      "cls": 0.0001036670540654642,
       "tbtMs": 0,
-      "siMs": 1844.8093,
-      "totalKiB": 572.109375,
-      "imageKiB": 268.4716796875,
+      "siMs": 1803.8185500000002,
+      "totalKiB": 571.830078125,
+      "imageKiB": 268.1640625,
       "requests": 47,
-      "observedLcpMs": 298,
-      "observedCls": 0.10372645368597098,
+      "observedLcpMs": 294,
+      "observedCls": 0.0001036670540654642,
       "images": [
         {
           "file": "tee-main-768x768.jpg",
@@ -3091,56 +2854,20 @@
           "kib": 39.1
         },
         {
-          "file": "summit-wool-beanie-768x768.jpg",
-          "kib": 49.6
+          "file": "trail-socks-2-pack-768x768.jpg",
+          "kib": 48.5
+        },
+        {
+          "file": "basecamp-canvas-tote-768x768.jpg",
+          "kib": 49.3
         },
         {
           "file": "fieldnote-cap-768x768.jpg",
           "kib": 50.1
-        },
-        {
-          "file": "trail-socks-2-pack-768x768.jpg",
-          "kib": 48.5
         }
       ],
       "lcpElement": null,
       "layoutShifts": [
-        {
-          "score": 0.0939,
-          "node": "main#main > div#product-13 > div.woocommerce-product-gallery > ol.flex-control-nav",
-          "label": "Synthetic placeholder photo: tee main",
-          "snippet": "<ol class=\"flex-control-nav flex-control-thumbs\">",
-          "rect": [
-            23,
-            695,
-            367,
-            78
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
-        {
-          "score": 0.0097,
-          "node": "div#primary > main#main > div#product-13 > div.summary",
-          "label": "Ridgeline Merino Tee\n\n$32.00 – $38.00\nPrice range: $32.00 through $38.00\n\nSynth…",
-          "snippet": "<div class=\"summary entry-summary\">",
-          "rect": [
-            23,
-            815,
-            367,
-            629
-          ],
-          "causes": [
-            {
-              "cause": "Media element lacking an explicit size",
-              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
-            }
-          ]
-        },
         {
           "score": 0.0001,
           "node": "div.storefront-breadcrumb > div.col-full > nav.woocommerce-breadcrumb > span.breadcrumb-separator",
@@ -3153,6 +2880,10 @@
             23
           ],
           "causes": [
+            {
+              "cause": "Media element lacking an explicit size",
+              "extra": "<img onload=\"this.width = this.naturalWidth; this.height = this.naturalHeight\" src=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-768x768.jpg\" srcset=\"http://127.0.0.1:11000/wp-content/uploads/2026/12/tee-main-100x100.jpg 100…\" sizes=\"(max-width: 100px) 100vw, 100px\" alt=\"Synthetic placeholder photo: tee main\" class=\"flex-active\" draggable=\"false\" width=\"100\" height=\"100\">"
+            },
             {
               "cause": "Web font loaded",
               "extra": "https://fonts.gstatic.com/s/sourcesanspro/v24/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7lujVj9w.woff2"
