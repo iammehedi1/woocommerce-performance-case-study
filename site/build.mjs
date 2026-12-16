@@ -297,7 +297,7 @@ const html = `<!doctype html>
     </ul>
     <p>The mu-plugin is off unless <code>wcpcs_optimize</code> is <code>1</code>. When on, it fixes the image box at the product's tallest image ratio, keeps a slot for the price block and the thumbnail row, gives images a <code>sizes</code> value that matches the real layout, fetches the main image first, and skips zoom on touch or narrow screens.</p>
     ${codeBlock('Image box at the tallest ratio', excerpt('function wcpcs_tallest_ratio', 'return round'))}
-    ${codeBlock('Reserved space', excerpt("$g      = 'body.single-product", "</style>"))}
+    ${codeBlock('Gallery CSS: image box, thumbnail row, slide layout', excerpt('function wcpcs_gallery_css', 'return $css;'))}
     ${codeBlock('No full-size zoom download on phones', excerpt("'wc-single-product',", "'before'"))}
   </section>
 

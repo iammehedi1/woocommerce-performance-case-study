@@ -34,4 +34,9 @@ add_filter( 'wcpcs_thumbnail_row', fn() => array( '1em}</style><script>x()</scri
 check( 'filter output cannot leave the style element', preg_match( '/[<>{};:"\']/', implode( '', wcpcs_thumbnail_row( 4 ) ) ), 0 );
 add_filter( 'wcpcs_thumbnail_row', fn() => array() );
 check( 'empty filter output falls back to defaults', wcpcs_thumbnail_row( 4 ), array( '0px', '25%' ) );
+$css = wcpcs_gallery_css( 1.25, 2, array( '1.618em', '14.2857142857% + 1.618em' ) );
+check( 'gallery css sizes and floats slides before the init timeout', strpos( $css, '.flex-viewport .woocommerce-product-gallery__image{float:left;width:100cqi}' ) !== false, true );
+check( 'gallery css fixes the image box ratio', strpos( $css, '.woocommerce-product-gallery__image>a{display:block;aspect-ratio:1/1.25}' ) !== false, true );
+check( 'thumbnail row is reserved until FlexSlider inserts it', strpos( $css, ':not(:has(.flex-control-thumbs))::after{content:"";display:block;padding-bottom:calc(1.618em + 2 * (14.2857142857% + 1.618em))}' ) !== false, true );
+check( 'no thumbnail reservation for a single image', strpos( wcpcs_gallery_css( 1.0, 0, array( '0px', '25%' ) ), '::after' ), false );
 exit( $fail ? 1 : 0 );

@@ -1,5 +1,37 @@
 # Release notes
 
+## Unreleased: reserve the thumbnail row until FlexSlider inserts it
+
+Lab commit: pending review (working tree). The committed evidence results are still from CI run 49790536781; no measured numbers were edited by hand.
+
+### Root cause
+
+- After round 2, the trace showed the remaining load CLS (Storefront 0.104, Ipsum 0.107) was still FlexSlider's init timeout: round 2 sized the slides to 100cqi before it, but FlexSlider also floats the slides inside its 100 ms timeout. Until that timeout the slides stacked vertically instead of sitting side by side, so the summary/content left the viewport and the thumbnail row and content came back about 100 ms later. The trace entries (`div.summary.entry-summary` / main column, then `ol.flex-control-thumbs`) account for nearly all of the measured CLS.
+- The thumbnail-row `::after` reservation was keyed to `:not(:has(.flex-viewport))`, so it was removed as soon as FlexSlider inserted `.flex-viewport`, before the thumbnail row was in its final layout.
+
+### Fix
+
+- Gallery CSS now gives slides `float: left` with `width: 100cqi` up front, the layout FlexSlider writes later.
+- The thumbnail-row reservation lasts until `.flex-control-thumbs` exists; theme geometry is unchanged.
+- PHP unit test covers the generated gallery CSS (slide sizing/float, reservation selector and geometry).
+
+### Honest outcome
+
+- Not measured yet: the committed benchmarks/results/ and README tables remain the previous Lab run (Storefront 0.104, Ipsum 0.107). The [Lab workflow](.github/workflows/lab.yml) triggers on `mu-plugins/**` and `tests/**` changes, runs both themes, and uploads `benchmark-evidence-*`; that artifact is the next measurement to commit, after which `npm run build:site` regenerates the README results block.
+- The existing Ipsum interaction benchmark shift while changing a variation (0.0166 to 0.0197 shift total, add to cart moved 0 px) is a `hadRecentInput` entry outside load CLS and is not addressed here.
+
+### Checks run
+
+Locally (macOS, Node 24, PHP 8.6, no Docker):
+- `npm run test:unit`: 14/14 pass
+- `php -l mu-plugins/*.php fixtures/seed.php`: no syntax errors
+- `php tests/php/thumbnail-row-test.php`: 11/11 pass
+- `.venv/bin/shellcheck scripts/*.sh benchmarks/*.sh` and `.venv/bin/actionlint`: pass
+- `npm run build:site`: built dist/index.html (storefront, ipsum); README results block unchanged
+- `node scripts/verify-site.mjs http://127.0.0.1:11001/woocommerce-performance-case-study/`: desktop 1440x900 and mobile 390x844 ok (assets, no overflow, skip link, theme and before/after switches by keyboard with focus ring, alt text)
+
+Not run locally: `docker compose config -q` (Docker is not installed; CI `static` runs it), and the CI `lab` job (Playwright purchase path, CLS trace, Lighthouse CI, interaction benchmark). Those run when the change is committed/enabled by CI.
+
 ## 2026-12-16: v2.0.0, two themes, traced CLS, statistics
 
 Lab commit (code that produced the committed numbers): `cf5818c` on branch `lab-r2`, merged to `main` unchanged in plugin, fixtures, lab and benchmark scripts.

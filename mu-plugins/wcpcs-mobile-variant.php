@@ -61,6 +61,42 @@ function wcpcs_thumbnail_row( $columns ) {
 	);
 }
 
+/**
+ * Gallery CSS for the product page. `$rows` is 0 when the gallery has only one image.
+ */
+function wcpcs_gallery_css( $ratio, $rows, $row ) {
+	$g   = 'body.single-product div.product .woocommerce-product-gallery';
+	$css = $g . ' .woocommerce-product-gallery__image>a{display:block;aspect-ratio:1/' . $ratio . '}'
+		. $g . ' .woocommerce-product-gallery__image>a>img{width:100%;height:100%;object-fit:contain}'
+		// Woo hides the gallery (inline opacity:0) until jQuery + FlexSlider run, which delays the LCP image.
+		// With the slots below the pre-JS layout already matches the slider, so show it at once.
+		. $g . '{opacity:1!important}'
+		// Price/stock block: keep its slot so Add to cart does not jump when a variation is chosen.
+		. '.single_variation_wrap .woocommerce-variation.single_variation{display:block!important;min-height:3.2em}'
+		. '.single_variation_wrap .woocommerce-variation.single_variation[style*="display: none"]>*{visibility:hidden}'
+		// Touch targets for the attribute selects (WCAG 2.5.8).
+		. '.single-product div.product table.variations select{min-height:44px}';
+	// FlexSlider widens its slide container to (slides * 200)% and only sizes and floats each slide
+	// 100 ms later (jquery.flexslider.js setup(), "init" timeout). In that window the slides stack
+	// vertically instead of sitting side by side, so the gallery is as tall as every image and the
+	// page below leaves the viewport and comes back. Give the slides the width and float FlexSlider
+	// writes later, relative to the gallery's own inline size.
+	$css .= $g . '{container-type:inline-size}'
+		. $g . ' .flex-viewport .woocommerce-product-gallery__image{float:left;width:100cqi}';
+	if ( $rows > 0 ) {
+		$pre      = $g . ':not(:has(.flex-viewport))'; // before FlexSlider has built the slider
+		$unfilled = $g . ':not(:has(.flex-control-thumbs))'; // until FlexSlider has inserted the thumbnail row
+		// Reserve the thumbnail row with a pseudo-element: padding on it never collapses with the
+		// gallery's margins, and it is not the wrapper Woo puts `transition: all` on. Keep the
+		// reservation until the real row exists; a viewport without thumbnails still needs it.
+		$css .= $pre . ' .woocommerce-product-gallery__image:nth-child(n+2){display:none}'
+			. $unfilled . '::after{content:"";display:block;padding-bottom:calc(' . $row[0] . ' + ' . $rows . ' * (' . $row[1] . '))}'
+			// Thumbnails are inserted without width/height; the default gallery thumbnail is a square crop.
+			. $g . ' .flex-control-thumbs img{aspect-ratio:1/1;object-fit:cover}';
+	}
+	return $css;
+}
+
 add_action(
 	'wp',
 	function () {
@@ -116,36 +152,14 @@ add_action(
 				}
 				$ratio  = wcpcs_tallest_ratio( $product );
 				$images = count( array_filter( array_merge( array( $product->get_image_id() ), $product->get_gallery_image_ids() ) ) );
-				$g      = 'body.single-product div.product .woocommerce-product-gallery';
-				$css    = $g . ' .woocommerce-product-gallery__image>a{display:block;aspect-ratio:1/' . $ratio . '}'
-					. $g . ' .woocommerce-product-gallery__image>a>img{width:100%;height:100%;object-fit:contain}'
-					// Woo hides the gallery (inline opacity:0) until jQuery + FlexSlider run, which delays the LCP image.
-					// With the slots below the pre-JS layout already matches the slider, so show it at once.
-					. $g . '{opacity:1!important}'
-					// Price/stock block: keep its slot so Add to cart does not jump when a variation is chosen.
-					. '.single_variation_wrap .woocommerce-variation.single_variation{display:block!important;min-height:3.2em}'
-					. '.single_variation_wrap .woocommerce-variation.single_variation[style*="display: none"]>*{visibility:hidden}'
-					// Touch targets for the attribute selects (WCAG 2.5.8).
-					. '.single-product div.product table.variations select{min-height:44px}';
-				// FlexSlider widens its slide container to (slides * 200)% and only sizes each slide 100 ms
-				// later (jquery.flexslider.js setup(), "init" timeout). In that window every slide is as
-				// wide as the container, the image box grows to match, and the page below drops off screen
-				// and comes back: the load CLS that remained in round 1. Size the slides from the gallery's
-				// own width up front; FlexSlider's inline width later sets the same value.
-				$css .= $g . '{container-type:inline-size}'
-					. $g . ' .flex-viewport .woocommerce-product-gallery__image{width:100cqi}';
+				$rows   = 0;
+				$row    = array( '0px', '25%' );
 				if ( $images > 1 ) {
 					$columns = (int) apply_filters( 'woocommerce_product_thumbnails_columns', 4 );
 					$row     = wcpcs_thumbnail_row( max( 1, $columns ) );
 					$rows    = (int) ceil( $images / max( 1, $columns ) );
-					$pre     = $g . ':not(:has(.flex-viewport))'; // before FlexSlider has built the slider
-					// Reserve the thumbnail row with a pseudo-element: padding on it never collapses with the
-					// gallery's margins, and it is not the wrapper Woo puts `transition: all` on.
-					$css .= $pre . ' .woocommerce-product-gallery__image:nth-child(n+2){display:none}'
-						. $pre . '::after{content:"";display:block;padding-bottom:calc(' . $row[0] . ' + ' . $rows . ' * (' . $row[1] . '))}'
-						// Thumbnails are inserted without width/height; the default gallery thumbnail is a square crop.
-						. $g . ' .flex-control-thumbs img{aspect-ratio:1/1;object-fit:cover}';
 				}
+				$css = wcpcs_gallery_css( $ratio, $rows, $row );
 				echo '<style id="wcpcs-mobile-variant">' . $css . "</style>\n"; // phpcs:ignore WordPress.Security.EscapeOutput -- numbers and filtered CSS lengths only.
 			}
 		);
