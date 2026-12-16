@@ -5,7 +5,7 @@
 ### Fixed
 
 - **Remaining load CLS on both themes.** After round 2 the trace showed the rest was FlexSlider's 100 ms init timeout: slides were sized before it but only floated inside it, so until then they stacked vertically, pushing the thumbnail row and content out of the viewport and back. The mu-plugin now floats slides (`width: 100cqi`, `float: left`) up front and keeps the thumbnail-row reservation until FlexSlider inserts `.flex-control-thumbs` instead of dropping it when `.flex-viewport` appears.
-- PHP unit test covers the generated gallery CSS (slide sizing/float, reservation selector and geometry). Committed results and README tables are still from the previous Lab run until the next Lab artifact is committed.
+- PHP unit test covers the generated gallery CSS (slide sizing/float, reservation selector and geometry). Lab run 49858797684 measured load CLS at 0.0001 (Storefront, was 0.108) and 0 (Ipsum, was 0.277).
 
 ## 2.0.0 (2026-12-16)
 
